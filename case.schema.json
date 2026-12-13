@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "story",
+    "ru",
+    "en",
+    "assets"
+  ],
+  "properties": {
+    "story": {
+      "$ref": "story.schema.json"
+    },
+    "ru": {
+      "description": "Русские строки без @ в ключах.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "en": {
+      "description": "Перевод тех же строк.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "assets": {
+      "description": "SHA-256 внешних снимков и портретов.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    }
+  }
+}

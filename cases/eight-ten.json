@@ -1,0 +1,391 @@
+{
+  "$schema": "../case.schema.json",
+  "_comment": "Сценарий в story. Ключи с @ ведут в ru и en. В assets указаны SHA-256 дополнительных файлов WebP.",
+  "story": {
+    "id": "eight-ten",
+    "number": 8,
+    "version": 1,
+    "scene": "eight-ten",
+    "difficultyRating": 1,
+    "difficulty": "@level",
+    "title": "@title",
+    "description": "@description",
+    "briefing": "@briefing",
+    "when": "@when",
+    "where": "@where",
+    "setting": [],
+    "allowWitnessAccusations": false,
+    "culpritId": "andrey",
+    "facts": [
+      {
+        "id": "round",
+        "label": "@round",
+        "key": true,
+        "art": "tag"
+      },
+      {
+        "id": "green",
+        "label": "@green",
+        "key": true,
+        "art": "glove"
+      },
+      {
+        "id": "shift",
+        "label": "@shift",
+        "key": true,
+        "art": "clock"
+      }
+    ],
+    "hobbies": [],
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "trace",
+        "imageId": "eight-ten",
+        "aspectRatio": 1,
+        "title": "@photo",
+        "description": "@phototext",
+        "secondaryResults": {
+          "ruler": "@ruler",
+          "microscope": "@micro",
+          "internet": "@web"
+        },
+        "observations": [
+          {
+            "id": "clock",
+            "title": "@clock",
+            "description": "@time",
+            "region": {
+              "x": 0.54,
+              "y": 0.025,
+              "width": 0.22,
+              "height": 0.23
+            }
+          }
+        ]
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "artem",
+        "portraitId": "witness-nikita",
+        "name": "@artem",
+        "age": 21,
+        "role": "@artem.job",
+        "interviewTitle": "@artem.head",
+        "introduction": "@artem.intro",
+        "questions": [
+          {
+            "id": "badge",
+            "text": "@badge.q",
+            "answer": {
+              "text": "@badge.a",
+              "factIds": [
+                "round"
+              ],
+              "summary": "@round",
+              "art": "tag"
+            }
+          }
+        ]
+      },
+      {
+        "id": "galina",
+        "portraitId": "platform-clerk",
+        "name": "@galina",
+        "age": 63,
+        "role": "@galina.job",
+        "interviewTitle": "@galina.head",
+        "introduction": "@galina.intro",
+        "questions": [
+          {
+            "id": "hands",
+            "text": "@hands.q",
+            "answer": {
+              "text": "@hands.a",
+              "factIds": [
+                "green"
+              ],
+              "summary": "@green",
+              "art": "glove"
+            }
+          },
+          {
+            "id": "pass",
+            "text": "@pass.q",
+            "answer": {
+              "text": "@pass.a",
+              "factIds": [
+                "shift"
+              ],
+              "summary": "@shift",
+              "art": "clock"
+            },
+            "requiresObservationIds": [
+              "clock"
+            ]
+          }
+        ]
+      }
+    ],
+    "suspects": [
+      {
+        "id": "dmitry",
+        "portraitId": "suspect-dmitry",
+        "name": "@person.dmitry.name",
+        "surname": "@person.dmitry.surname",
+        "profile": {
+          "age": 29,
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "occupation": "@dmitry.job",
+          "factIds": [
+            "round",
+            "green"
+          ],
+          "biography": "@dmitry.bio",
+          "details": [
+            "@round",
+            "@green",
+            "@dmitry.shift"
+          ]
+        },
+        "explanation": "@dmitry.why"
+      },
+      {
+        "id": "andrey",
+        "portraitId": "suspect-andrey",
+        "name": "@person.andrey.name",
+        "surname": "@person.andrey.surname",
+        "profile": {
+          "age": 34,
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "occupation": "@andrey.job",
+          "factIds": [
+            "round",
+            "green",
+            "shift"
+          ],
+          "biography": "@andrey.bio",
+          "details": [
+            "@round",
+            "@green",
+            "@andrey.shift"
+          ]
+        },
+        "explanation": "@andrey.why"
+      },
+      {
+        "id": "viktor",
+        "portraitId": "suspect-viktor",
+        "name": "@person.viktor.name",
+        "surname": "@person.viktor.surname",
+        "profile": {
+          "age": 42,
+          "appearance": {
+            "gender": "male",
+            "hairColor": "blonde",
+            "hairLength": "medium",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "occupation": "@viktor.job",
+          "factIds": [
+            "green",
+            "shift"
+          ],
+          "biography": "@viktor.bio",
+          "details": [
+            "@rect",
+            "@green",
+            "@viktor.shift"
+          ]
+        },
+        "explanation": "@viktor.why"
+      },
+      {
+        "id": "sergey",
+        "portraitId": "suspect-sergey",
+        "name": "@person.sergey.name",
+        "surname": "@person.sergey.surname",
+        "profile": {
+          "age": 31,
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "gray",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "occupation": "@sergey.job",
+          "factIds": [
+            "round",
+            "shift"
+          ],
+          "biography": "@sergey.bio",
+          "details": [
+            "@round",
+            "@blue",
+            "@sergey.shift"
+          ]
+        },
+        "explanation": "@sergey.why"
+      }
+    ],
+    "profileLayout": [
+      "tag",
+      "glove",
+      "whereabouts"
+    ],
+    "explanation": "@solution"
+  },
+  "ru": {
+    "level": "Лёгкое",
+    "title": "Восемь десять",
+    "description": "Со стойки вокзала исчез чемодан с нотами. Оркестр уже в поезде. Успеете найти пропажу до отправления?",
+    "briefing": "Дирижёр оставил на стойке чемодан с единственным экземпляром новой партитуры. Через минуту чемодан исчез. На платформу за это время прошли только четверо сотрудников.",
+    "when": "9 июня, 08:10",
+    "where": "Вокзал",
+    "round": "Круглый жетон",
+    "green": "Зелёные перчатки",
+    "shift": "На смене в 08:10",
+    "photo": "Снимок стойки",
+    "phototext": "Камера сработала, когда чемодан сняли со стойки. На записи нет времени.",
+    "ruler": "Масштаб неизвестен.",
+    "micro": "Доступна только фотография.",
+    "web": "Снимок сделан внутренней камерой вокзала.",
+    "clock": "Вокзальные часы",
+    "time": "Минутная стрелка на двойке. Часы показывают 08:10. Кто в эту минуту был на смене?",
+    "artem": "Артём",
+    "artem.job": "Курьер",
+    "artem.head": "Опрос Артёма",
+    "artem.intro": "Я доставил цветы к стойке. В стекле двери увидел, как кто-то подхватил чемодан и свернул в служебный проход.",
+    "badge.q": "Что вы разглядели в отражении?",
+    "badge.a": "На груди качался круглый жетон. Он блеснул в стекле, когда человек наклонился.",
+    "galina": "Галина",
+    "galina.job": "Дежурная",
+    "galina.head": "Опрос Галины",
+    "galina.intro": "Я проверяла пропуска в коридоре. Дверь на платформу открывается только по действующему пропуску.",
+    "hands.q": "Вы видели, как вынесли чемодан?",
+    "hands.a": "Да, ручку держали обеими руками в зелёных перчатках. Лица за цветами я не увидела.",
+    "pass.q": "Чемодан забрали в 08:10. Кто мог открыть дверь?",
+    "pass.a": "Только тот, кто уже был на смене. Пропуск активируется в начале смены. Сегодня все пришли вовремя.",
+    "dmitry.job": "Носильщик",
+    "dmitry.bio": "Пришёл пораньше, чтобы выпить чаю перед работой.",
+    "dmitry.shift": "Начало смены в 08:30.",
+    "person.dmitry.name": "Дмитрий",
+    "person.dmitry.surname": "Кузнецов",
+    "dmitry.why": "Его пропуск заработал только через двадцать минут после пропажи.",
+    "andrey.job": "Кладовщик",
+    "andrey.bio": "Ведёт учёт багажа. По вечерам переписывает партии для любительского оркестра.",
+    "andrey.shift": "Начало смены в 08:00.",
+    "person.andrey.name": "Андрей",
+    "person.andrey.surname": "Волков",
+    "andrey.why": "Он вынес чемодан через служебную дверь, чтобы тайком скопировать партитуру для своего оркестра.",
+    "viktor.job": "Проводник",
+    "viktor.bio": "Проверял номера вагонов перед отправлением.",
+    "rect": "Прямоугольный жетон",
+    "viktor.shift": "Начало смены в 08:00.",
+    "person.viktor.name": "Виктор",
+    "person.viktor.surname": "Орлов",
+    "viktor.why": "Жетон проводника прямоугольный. Курьер отчётливо видел круглый.",
+    "sergey.job": "Механик",
+    "sergey.bio": "По утрам проверяет двери вагонов.",
+    "blue": "Синие перчатки",
+    "sergey.shift": "Начало смены в 08:00.",
+    "person.sergey.name": "Сергей",
+    "person.sergey.surname": "Морозов",
+    "sergey.why": "Механик получил синие перчатки. Дежурная запомнила зелёные.",
+    "solution": "Круглый жетон и зелёные перчатки были у двух сотрудников. В 08:10 пройти через дверь мог только Андрей Волков. В его шкафчике нашли чемодан и первую переписанную страницу партитуры."
+  },
+  "en": {
+    "level": "Easy",
+    "title": "Eight Ten",
+    "description": "A suitcase of sheet music has vanished from the station counter. The orchestra is already aboard. Can you find it before departure?",
+    "briefing": "A conductor left a suitcase containing the only copy of a new score on the counter. A minute later it was gone. Only four staff members passed through to the platform in that time.",
+    "when": "9 June, 08:10",
+    "where": "Railway station",
+    "round": "Round badge",
+    "green": "Green gloves",
+    "shift": "On duty at 08:10",
+    "photo": "The counter",
+    "phototext": "The camera went off when the suitcase was lifted off the counter. The recording has no timestamp.",
+    "ruler": "The scale is unknown.",
+    "micro": "Only the photograph is available.",
+    "web": "The image came from a station camera.",
+    "clock": "Station clock",
+    "time": "The minute hand points to two. The time is 08:10. Who was on duty at that moment?",
+    "artem": "Artyom",
+    "artem.job": "Courier",
+    "artem.head": "Interview with Artyom",
+    "artem.intro": "I delivered flowers to the counter. In the glass door I saw someone pick up the suitcase and turn into the staff passage.",
+    "badge.q": "What did you see in the reflection?",
+    "badge.a": "A round badge swung on their chest. It flashed in the glass as they bent down.",
+    "galina": "Galina",
+    "galina.job": "Station attendant",
+    "galina.head": "Interview with Galina",
+    "galina.intro": "I was checking passes in the passage. The platform door only opens for an active pass.",
+    "hands.q": "Did you see the suitcase being carried out?",
+    "hands.a": "Yes. Both hands on the handle wore green gloves. The flowers blocked my view of the face.",
+    "pass.q": "The suitcase was taken at 08:10. Who could open the door?",
+    "pass.a": "Only someone already on duty. Passes activate when a shift starts. Everyone was on time today.",
+    "dmitry.job": "Porter",
+    "dmitry.bio": "He came early for a cup of tea before work.",
+    "dmitry.shift": "Shift starts at 08:30.",
+    "person.dmitry.name": "Dmitry",
+    "person.dmitry.surname": "Kuznetsov",
+    "dmitry.why": "His pass activated twenty minutes after the theft.",
+    "andrey.job": "Storekeeper",
+    "andrey.bio": "He keeps the baggage register. In the evenings he copies parts for an amateur orchestra.",
+    "andrey.shift": "Shift starts at 08:00.",
+    "person.andrey.name": "Andrew",
+    "person.andrey.surname": "Volkov",
+    "andrey.why": "He took the suitcase through the staff door to make a secret copy of the score for his orchestra.",
+    "viktor.job": "Train attendant",
+    "viktor.bio": "He was checking carriage numbers before departure.",
+    "rect": "Rectangular badge",
+    "viktor.shift": "Shift starts at 08:00.",
+    "person.viktor.name": "Victor",
+    "person.viktor.surname": "Orlov",
+    "viktor.why": "His badge was rectangular. The courier clearly saw a round one.",
+    "sergey.job": "Mechanic",
+    "sergey.bio": "He checks the carriage doors each morning.",
+    "blue": "Blue gloves",
+    "sergey.shift": "Shift starts at 08:00.",
+    "person.sergey.name": "Sergey",
+    "person.sergey.surname": "Morozov",
+    "sergey.why": "He was issued blue gloves. The attendant remembered green ones.",
+    "solution": "Two staff members had round badges and green gloves. At 08:10 only Andrew Volkov could open the door. His locker held the suitcase and the first copied page of the score."
+  },
+  "assets": {
+    "eight-ten": "0638afe07cd626cb20b9b3b2082ffdb110f7fbf611d6a3a54d9e8a7bef9fa145",
+    "platform-clerk": "f087defb2e66ec6a0a400ee1dfa3dfa908ed0a87bc4895b67336276a45e91991"
+  }
+}

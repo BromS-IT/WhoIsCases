@@ -1,0 +1,1214 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Дело детектива",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "number",
+    "version",
+    "scene",
+    "title",
+    "difficulty",
+    "description",
+    "briefing",
+    "when",
+    "where",
+    "setting",
+    "culpritId",
+    "explanation",
+    "facts",
+    "hobbies",
+    "evidence",
+    "witnesses",
+    "suspects",
+    "difficultyRating"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Адрес схемы для редактора."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Постоянный ключ сохранения дела."
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Порядок в меню."
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Версия содержимого от 1."
+    },
+    "allowWitnessAccusations": {
+      "type": "boolean",
+      "description": "Разрешить обвинять свидетелей."
+    },
+    "profileLayout": {
+      "description": "Роль каждого пункта profile.details по порядку, без отдельной biography.",
+      "type": "array",
+      "items": {
+        "enum": [
+          "height",
+          "shoeSize",
+          "build",
+          "tattoo",
+          "bag",
+          "glove",
+          "tag",
+          "usb",
+          "strap",
+          "key",
+          "whistle",
+          "language",
+          "badge",
+          "about",
+          "whereabouts"
+        ]
+      }
+    },
+    "inventoryRequiresQuestionIds": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/ids"
+        }
+      ],
+      "description": "Вопросы, открывающие список вещей."
+    },
+    "investigationChecks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "suspectId",
+          "title",
+          "description",
+          "art",
+          "blocksAccusation",
+          "autoExclude"
+        ],
+        "properties": {
+          "id": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/id"
+              }
+            ],
+            "description": "Уникальный постоянный ключ."
+          },
+          "suspectId": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/id"
+              }
+            ],
+            "description": "Ключ подозреваемого."
+          },
+          "title": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/text"
+              }
+            ],
+            "description": "Заголовок."
+          },
+          "description": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/text"
+              }
+            ],
+            "description": "Краткое описание."
+          },
+          "art": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/art"
+              }
+            ],
+            "description": "Ключ миниатюры из игры."
+          },
+          "blocksAccusation": {
+            "type": "boolean",
+            "description": "Запретить обвинение после проверки."
+          },
+          "autoExclude": {
+            "type": "boolean",
+            "description": "Исключить после проверки."
+          }
+        }
+      },
+      "description": "Дополнительные проверки."
+    },
+    "accusationRequirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "message"
+      ],
+      "properties": {
+        "requiresQuestionIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Необходимые вопросы."
+        },
+        "requiresCheckIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Необходимые проверки."
+        },
+        "message": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Причина недоступности."
+        }
+      },
+      "description": "Условия предъявления обвинения."
+    },
+    "scene": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+      "description": "Имя обложки без расширения."
+    },
+    "title": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Заголовок."
+    },
+    "difficulty": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Название сложности."
+    },
+    "difficultyRating": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3,
+      "description": "Число звёзд от 1 до 3."
+    },
+    "description": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Краткое описание."
+    },
+    "briefing": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Вступление к делу."
+    },
+    "when": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Дата и время."
+    },
+    "where": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Место."
+    },
+    "setting": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/definitions/text"
+      },
+      "description": "Дополнительные сведения."
+    },
+    "references": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "url"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S",
+            "description": "Заголовок."
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S",
+            "description": "Адрес источника."
+          }
+        }
+      },
+      "description": "Источники."
+    },
+    "culpritId": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/id"
+        }
+      ],
+      "description": "Ключ виновного среди подозреваемых."
+    },
+    "wrongExplanation": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "description": "Общий текст при ошибке."
+    },
+    "explanation": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/explanation"
+        }
+      ],
+      "description": "Итог обвинения."
+    },
+    "facts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "key"
+        ],
+        "properties": {
+          "id": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/id"
+              }
+            ],
+            "description": "Уникальный постоянный ключ."
+          },
+          "label": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/text"
+              }
+            ],
+            "description": "Подпись."
+          },
+          "key": {
+            "type": "boolean",
+            "description": "Используется для определения виновного."
+          },
+          "art": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/art"
+              }
+            ],
+            "description": "Ключ миниатюры из игры."
+          }
+        }
+      },
+      "description": "Факты для сопоставления."
+    },
+    "hobbies": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label"
+        ],
+        "properties": {
+          "id": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/id"
+              }
+            ],
+            "description": "Уникальный постоянный ключ."
+          },
+          "label": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/text"
+              }
+            ],
+            "description": "Подпись."
+          },
+          "art": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/art"
+              }
+            ],
+            "description": "Ключ миниатюры из игры."
+          }
+        }
+      },
+      "description": "Справочник увлечений."
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/evidence"
+      },
+      "description": "Улики для осмотра."
+    },
+    "witnesses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/witness"
+      },
+      "description": "Свидетели."
+    },
+    "suspects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/suspect"
+      },
+      "description": "Кандидаты на обвинение."
+    },
+    "saveMigrations": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "toVersion"
+        ],
+        "properties": {
+          "toVersion": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Версия после обновления."
+          },
+          "witnesses": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/definitions/id"
+            },
+            "description": "Свидетели."
+          },
+          "questions": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/definitions/id"
+            },
+            "description": "Вопросы в порядке показа."
+          },
+          "answers": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/definitions/id"
+            },
+            "description": "Замена ключей ответов при обновлении."
+          },
+          "suspects": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/definitions/id"
+            },
+            "description": "Кандидаты на обвинение."
+          },
+          "observations": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/definitions/id"
+            },
+            "description": "Находки на снимке."
+          }
+        }
+      },
+      "description": "Замены ключей старых сохранений."
+    }
+  },
+  "definitions": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9:_-]*$"
+    },
+    "ids": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/definitions/id"
+      },
+      "uniqueItems": true
+    },
+    "text": {
+      "type": "string",
+      "pattern": "^@[A-Za-z0-9._:-]+$",
+      "description": "Ключ строки в ru и en без начального @."
+    },
+    "art": {
+      "enum": [
+        "boots",
+        "bag",
+        "mask",
+        "watch",
+        "jacket",
+        "coffee",
+        "man",
+        "tube",
+        "glove",
+        "badge",
+        "clock",
+        "door",
+        "coat",
+        "cover",
+        "key",
+        "brooch",
+        "papers",
+        "tag",
+        "voice"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "imageId",
+        "kind",
+        "title",
+        "description",
+        "aspectRatio",
+        "secondaryResults",
+        "observations"
+      ],
+      "properties": {
+        "id": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Уникальный постоянный ключ."
+        },
+        "requiresQuestionIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Необходимые вопросы."
+        },
+        "imageId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+          "description": "Имя снимка без расширения."
+        },
+        "kind": {
+          "enum": [
+            "object",
+            "trace"
+          ],
+          "description": "Предмет или след."
+        },
+        "title": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Заголовок."
+        },
+        "description": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Краткое описание."
+        },
+        "aspectRatio": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Ширина снимка, делённая на высоту."
+        },
+        "miss": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Текст при промахе лупой."
+        },
+        "factIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Связанные факты."
+        },
+        "secondaryResults": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ruler",
+            "internet",
+            "microscope"
+          ],
+          "properties": {
+            "ruler": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Результат измерения."
+            },
+            "internet": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Результат поиска."
+            },
+            "microscope": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Результат работы с микроскопом."
+            }
+          },
+          "description": "Ответы остальных инструментов."
+        },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/observation"
+          },
+          "description": "Находки на снимке."
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "description",
+        "region"
+      ],
+      "properties": {
+        "id": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Уникальный постоянный ключ."
+        },
+        "title": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Заголовок."
+        },
+        "description": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Краткое описание."
+        },
+        "region": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "x",
+            "y",
+            "width",
+            "height"
+          ],
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Левая граница от 0 до 1."
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Верхняя граница от 0 до 1."
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Ширина области в долях кадра."
+            },
+            "height": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Высота области в долях кадра."
+            }
+          },
+          "description": "Область на фото от верхнего левого угла."
+        },
+        "analysis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tool",
+            "preview",
+            "details"
+          ],
+          "properties": {
+            "tool": {
+              "enum": [
+                "ruler",
+                "internet",
+                "microscope"
+              ],
+              "description": "Инструмент."
+            },
+            "previewTitle": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Заголовок предварительного результата."
+            },
+            "scaleCm": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "description": "Длина в сантиметрах."
+            },
+            "fromFloor": {
+              "type": "boolean",
+              "description": "Измерять от пола."
+            },
+            "requiresFocus": {
+              "type": "boolean",
+              "description": "Сначала найти деталь лупой."
+            },
+            "resultImageId": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+              "description": "Снимок после анализа."
+            },
+            "preview": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Предварительный результат."
+            },
+            "details": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/definitions/text"
+              },
+              "description": "Подробности по порядку."
+            }
+          },
+          "description": "Дополнительное исследование находки."
+        }
+      }
+    },
+    "witness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "portraitId",
+        "name",
+        "role",
+        "age",
+        "introduction",
+        "questions",
+        "interviewTitle"
+      ],
+      "properties": {
+        "id": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Уникальный постоянный ключ."
+        },
+        "portraitId": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Ключ портрета в игре или имя файла без расширения."
+        },
+        "surname": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Фамилия."
+        },
+        "name": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Имя."
+        },
+        "occupation": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Профессия."
+        },
+        "explanation": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/explanation"
+            }
+          ],
+          "description": "Итог обвинения."
+        },
+        "role": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Роль свидетеля."
+        },
+        "age": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Возраст в годах."
+        },
+        "introduction": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Первое показание."
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/question"
+          },
+          "description": "Вопросы в порядке показа."
+        },
+        "interviewTitle": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Заголовок опроса."
+        },
+        "roleIcon": {
+          "enum": [
+            "student",
+            "badge"
+          ],
+          "description": "Значок роли."
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "text",
+        "answer"
+      ],
+      "properties": {
+        "id": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Уникальный постоянный ключ."
+        },
+        "text": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Ключ текста в переводах."
+        },
+        "requiresQuestionIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Необходимые вопросы."
+        },
+        "requiresCheckIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Необходимые проверки."
+        },
+        "requiresObservationIds": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/ids"
+            }
+          ],
+          "description": "Необходимые находки."
+        },
+        "answer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "factIds"
+          ],
+          "properties": {
+            "text": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Ключ текста в переводах."
+            },
+            "factIds": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/ids"
+                }
+              ],
+              "description": "Связанные факты."
+            },
+            "clarifies": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/ids"
+                }
+              ],
+              "description": "Какие ответы уточняет."
+            },
+            "after": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "questionId",
+                "text"
+              ],
+              "properties": {
+                "questionId": {
+                  "allOf": [
+                    {
+                      "$ref": "#/definitions/id"
+                    }
+                  ],
+                  "description": "Ключ вопроса."
+                },
+                "text": {
+                  "allOf": [
+                    {
+                      "$ref": "#/definitions/text"
+                    }
+                  ],
+                  "description": "Ключ текста в переводах."
+                }
+              },
+              "description": "Ответ меняется после этого вопроса."
+            },
+            "summary": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Краткая зацепка для сводки."
+            },
+            "summaryGroup": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/id"
+                }
+              ],
+              "description": "Объединять похожие зацепки с этим ключом."
+            },
+            "summaryRank": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Чем больше число, тем точнее формулировка."
+            },
+            "art": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/art"
+                }
+              ],
+              "description": "Ключ миниатюры из игры."
+            }
+          },
+          "description": "Ответ свидетеля."
+        }
+      }
+    },
+    "explanation": {
+      "oneOf": [
+        {
+          "$ref": "#/definitions/text"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "grounds",
+            "motive",
+            "circumstances",
+            "conclusion"
+          ],
+          "properties": {
+            "grounds": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Основания обвинения."
+            },
+            "motive": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Мотив."
+            },
+            "circumstances": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Обстоятельства."
+            },
+            "conclusion": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Решение суда."
+            }
+          }
+        }
+      ]
+    },
+    "suspect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "portraitId",
+        "name",
+        "profile"
+      ],
+      "properties": {
+        "id": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Уникальный постоянный ключ."
+        },
+        "portraitId": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/id"
+            }
+          ],
+          "description": "Ключ портрета в игре или имя файла без расширения."
+        },
+        "surname": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Фамилия."
+        },
+        "name": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/text"
+            }
+          ],
+          "description": "Имя."
+        },
+        "explanation": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/explanation"
+            }
+          ],
+          "description": "Итог обвинения."
+        },
+        "profile": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "age",
+            "occupation",
+            "factIds",
+            "details"
+          ],
+          "properties": {
+            "age": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Возраст в годах."
+            },
+            "occupation": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Профессия."
+            },
+            "inventory": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Вещи в досье."
+            },
+            "personality": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Характер."
+            },
+            "biography": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Биография."
+            },
+            "physicalDescription": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/text"
+                }
+              ],
+              "description": "Словесный портрет."
+            },
+            "appearance": {
+              "type": "object",
+              "additionalProperties": {
+                "type": [
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "description": "Признаки внешности."
+            },
+            "hobbyIds": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/ids"
+                }
+              ],
+              "description": "Увлечения человека."
+            },
+            "factIds": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/ids"
+                }
+              ],
+              "description": "Связанные факты."
+            },
+            "details": {
+              "type": "array",
+              "minItems": 3,
+              "items": {
+                "$ref": "#/definitions/text"
+              },
+              "maxItems": 7,
+              "description": "Подробности по порядку."
+            }
+          },
+          "description": "Данные личного дела."
+        }
+      }
+    }
+  }
+}

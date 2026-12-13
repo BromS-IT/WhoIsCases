@@ -1,0 +1,33 @@
+{
+  "_comment": "Порядок карточек после встроенных дел. scene – имя обложки в images без расширения. Сложность от 1 до 3.",
+  "format": 1,
+  "cases": [
+    {
+      "id": "eight-ten",
+      "number": 8,
+      "version": 1,
+      "scene": "eight-ten",
+      "difficultyRating": 1,
+      "title": {
+        "ru": "Восемь десять",
+        "en": "Eight Ten"
+      },
+      "description": {
+        "ru": "Со стойки вокзала исчез чемодан с нотами. Оркестр уже в поезде. Успеете найти пропажу до отправления?",
+        "en": "A suitcase of sheet music has vanished from the station counter. The orchestra is already aboard. Can you find it before departure?"
+      },
+      "briefing": {
+        "ru": "Дирижёр оставил на стойке чемодан с единственным экземпляром новой партитуры. Через минуту чемодан исчез. На платформу за это время прошли только четверо сотрудников.",
+        "en": "A conductor left a suitcase containing the only copy of a new score on the counter. A minute later it was gone. Only four staff members passed through to the platform in that time."
+      },
+      "when": {
+        "ru": "9 июня, 08:10",
+        "en": "9 June, 08:10"
+      },
+      "where": {
+        "ru": "Вокзал",
+        "en": "Railway station"
+      }
+    }
+  ]
+}
