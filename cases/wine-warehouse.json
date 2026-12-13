@@ -1,0 +1,2304 @@
+{
+  "$schema": "../case.schema.json",
+  "_comment": "Копия встроенного дела. Игра отдаёт приоритет версии на устройстве.",
+  "story": {
+    "id": "wine-warehouse",
+    "number": 7,
+    "version": 1,
+    "scene": "wine-warehouse",
+    "inventoryRequiresQuestionIds": [
+      "nina:verified"
+    ],
+    "profileLayout": [
+      "height",
+      "shoeSize",
+      "build",
+      "tattoo"
+    ],
+    "difficultyRating": 3,
+    "allowWitnessAccusations": true,
+    "title": "@title",
+    "difficulty": "@difficulty",
+    "description": "@description",
+    "briefing": "@briefing",
+    "when": "@when",
+    "where": "@where",
+    "setting": [],
+    "culpritId": "ilya-serov",
+    "explanation": {
+      "grounds": "@explanation.ilya-serov.grounds",
+      "motive": "@explanation.ilya-serov.motive",
+      "circumstances": "@explanation.ilya-serov.circumstances",
+      "conclusion": "@explanation.ilya-serov.conclusion"
+    },
+    "facts": [
+      {
+        "id": "grey-door",
+        "label": "@facts.grey-door.label",
+        "key": true,
+        "art": "cover"
+      },
+      {
+        "id": "green-patch",
+        "label": "@facts.green-patch.label",
+        "key": true,
+        "art": "jacket"
+      },
+      {
+        "id": "orange-hubs",
+        "label": "@facts.orange-hubs.label",
+        "key": true,
+        "art": "tag"
+      },
+      {
+        "id": "night-window",
+        "label": "@facts.night-window.label",
+        "key": true,
+        "art": "clock"
+      },
+      {
+        "id": "bridge-pass",
+        "label": "@facts.bridge-pass.label",
+        "key": true,
+        "art": "badge"
+      }
+    ],
+    "hobbies": [
+      {
+        "id": "repair",
+        "label": "@hobbies.repair.label",
+        "art": "key"
+      },
+      {
+        "id": "fishing",
+        "label": "@hobbies.fishing.label",
+        "art": "tag"
+      },
+      {
+        "id": "coffee-lover",
+        "label": "@hobbies.coffee-lover.label",
+        "art": "coffee"
+      },
+      {
+        "id": "collector",
+        "label": "@hobbies.collector.label",
+        "art": "papers"
+      },
+      {
+        "id": "music",
+        "label": "@hobbies.music.label",
+        "art": "voice"
+      },
+      {
+        "id": "gardening",
+        "label": "@hobbies.gardening.label",
+        "art": "man"
+      }
+    ],
+    "investigationChecks": [
+      {
+        "id": "custody-record",
+        "suspectId": "roman-burov",
+        "title": "@check.custody.title",
+        "description": "@check.custody.description",
+        "art": "papers",
+        "blocksAccusation": true,
+        "autoExclude": true
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "boris",
+        "portraitId": "wine-boris",
+        "name": "@witness.boris.name",
+        "surname": "@witness.boris.surname",
+        "age": 56,
+        "role": "@witness.boris.role",
+        "occupation": "@witness.boris.occupation",
+        "introduction": "@witness.boris.introduction",
+        "interviewTitle": "@witness.boris.interviewTitle",
+        "explanation": {
+          "grounds": "@explanation.witness:boris.grounds",
+          "motive": "@explanation.witness:boris.motive",
+          "circumstances": "@explanation.witness:boris.circumstances",
+          "conclusion": "@explanation.witness:boris.conclusion"
+        },
+        "questions": [
+          {
+            "id": "boris:attack",
+            "text": "@question.boris:attack",
+            "answer": {
+              "text": "@answer.boris:attack",
+              "factIds": [],
+              "summary": "@note.boris:attack",
+              "art": "clock",
+              "summaryGroup": "boris-account",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "boris:duty",
+            "text": "@question.boris:duty",
+            "answer": {
+              "text": "@answer.boris:duty",
+              "factIds": [],
+              "summary": "@note.boris:duty",
+              "art": "clock",
+              "summaryGroup": "boris-duty",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "boris:missing",
+            "text": "@question.boris:missing",
+            "answer": {
+              "text": "@answer.boris:missing",
+              "factIds": [],
+              "summary": "@note.boris:missing",
+              "art": "papers"
+            }
+          },
+          {
+            "id": "boris:face",
+            "text": "@question.boris:face",
+            "answer": {
+              "text": "@answer.boris:face",
+              "factIds": [],
+              "summary": "@note.boris:face",
+              "art": "man",
+              "summaryGroup": "false-face",
+              "summaryRank": 0
+            },
+            "requiresQuestionIds": [
+              "boris:attack"
+            ]
+          },
+          {
+            "id": "boris:build",
+            "text": "@question.boris:build",
+            "answer": {
+              "text": "@answer.boris:build",
+              "factIds": [],
+              "summary": "@note.boris:build",
+              "art": "man",
+              "summaryGroup": "false-build",
+              "summaryRank": 0,
+              "after": {
+                "questionId": "boris:confess",
+                "text": "@retrospective.boris:build"
+              }
+            },
+            "requiresQuestionIds": [
+              "boris:face"
+            ]
+          },
+          {
+            "id": "boris:light",
+            "text": "@question.boris:light",
+            "answer": {
+              "text": "@answer.boris:light",
+              "factIds": [],
+              "after": {
+                "questionId": "boris:confess",
+                "text": "@retrospective.boris:light"
+              }
+            },
+            "requiresQuestionIds": [
+              "boris:face"
+            ]
+          },
+          {
+            "id": "boris:prison",
+            "text": "@question.boris:prison",
+            "answer": {
+              "text": "@answer.boris:prison",
+              "factIds": [],
+              "summary": "@note.boris:prison",
+              "art": "papers",
+              "summaryGroup": "false-face",
+              "summaryRank": 1
+            },
+            "requiresQuestionIds": [
+              "boris:face"
+            ],
+            "requiresCheckIds": [
+              "custody-record"
+            ]
+          },
+          {
+            "id": "boris:smell",
+            "text": "@question.boris:smell",
+            "answer": {
+              "text": "@answer.boris:smell",
+              "factIds": [],
+              "summary": "@note.boris:smell",
+              "art": "tube",
+              "after": {
+                "questionId": "boris:left",
+                "text": "@retrospective.boris:smell"
+              }
+            },
+            "requiresQuestionIds": [
+              "boris:duty"
+            ]
+          },
+          {
+            "id": "boris:left",
+            "text": "@question.boris:left",
+            "answer": {
+              "text": "@answer.boris:left",
+              "factIds": [],
+              "summary": "@note.boris:left",
+              "art": "clock",
+              "summaryGroup": "boris-duty",
+              "summaryRank": 2,
+              "clarifies": [
+                "boris:duty"
+              ]
+            },
+            "requiresQuestionIds": [
+              "boris:duty",
+              "fedot:recognize"
+            ]
+          },
+          {
+            "id": "boris:confess",
+            "text": "@question.boris:confess",
+            "answer": {
+              "text": "@answer.boris:confess",
+              "factIds": [],
+              "summary": "@note.boris:confess",
+              "art": "papers",
+              "summaryGroup": "boris-account",
+              "summaryRank": 3,
+              "clarifies": [
+                "boris:attack",
+                "boris:face",
+                "boris:build",
+                "boris:light",
+                "boris:prison"
+              ]
+            },
+            "requiresQuestionIds": [
+              "boris:prison",
+              "boris:left",
+              "nikolay:staging"
+            ]
+          },
+          {
+            "id": "boris:return",
+            "text": "@question.boris:return",
+            "answer": {
+              "text": "@answer.boris:return",
+              "factIds": [],
+              "summary": "@note.boris:return",
+              "art": "clock"
+            },
+            "requiresQuestionIds": [
+              "boris:confess"
+            ]
+          },
+          {
+            "id": "boris:receipt",
+            "text": "@question.boris:receipt",
+            "answer": {
+              "text": "@answer.boris:receipt",
+              "factIds": []
+            },
+            "requiresQuestionIds": [
+              "boris:left",
+              "nikolay:receipt"
+            ],
+            "requiresObservationIds": [
+              "wine:receipt-time"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fedot",
+        "portraitId": "wine-fedot",
+        "name": "@witness.fedot.name",
+        "surname": "@witness.fedot.surname",
+        "age": 62,
+        "role": "@witness.fedot.role",
+        "occupation": "@witness.fedot.occupation",
+        "introduction": "@witness.fedot.introduction",
+        "interviewTitle": "@witness.fedot.interviewTitle",
+        "explanation": {
+          "grounds": "@explanation.witness:fedot.grounds",
+          "motive": "@explanation.witness:fedot.motive",
+          "circumstances": "@explanation.witness:fedot.circumstances",
+          "conclusion": "@explanation.witness:fedot.conclusion"
+        },
+        "questions": [
+          {
+            "id": "fedot:saw",
+            "text": "@question.fedot:saw",
+            "answer": {
+              "text": "@answer.fedot:saw",
+              "factIds": [],
+              "summary": "@note.fedot:saw",
+              "art": "man"
+            }
+          },
+          {
+            "id": "fedot:place",
+            "text": "@question.fedot:place",
+            "answer": {
+              "text": "@answer.fedot:place",
+              "factIds": []
+            }
+          },
+          {
+            "id": "fedot:noise",
+            "text": "@question.fedot:noise",
+            "answer": {
+              "text": "@answer.fedot:noise",
+              "factIds": [],
+              "summary": "@note.fedot:noise",
+              "art": "voice"
+            }
+          },
+          {
+            "id": "fedot:time",
+            "text": "@question.fedot:time",
+            "answer": {
+              "text": "@answer.fedot:time",
+              "factIds": [],
+              "summary": "@note.fedot:time",
+              "art": "clock"
+            },
+            "requiresQuestionIds": [
+              "fedot:saw"
+            ]
+          },
+          {
+            "id": "fedot:count",
+            "text": "@question.fedot:count",
+            "answer": {
+              "text": "@answer.fedot:count",
+              "factIds": [],
+              "summary": "@note.fedot:count",
+              "art": "coat"
+            },
+            "requiresQuestionIds": [
+              "fedot:saw"
+            ]
+          },
+          {
+            "id": "fedot:recognize",
+            "text": "@question.fedot:recognize",
+            "answer": {
+              "text": "@answer.fedot:recognize",
+              "factIds": [],
+              "summary": "@note.fedot:recognize",
+              "art": "man",
+              "summaryGroup": "guards-walk",
+              "summaryRank": 2
+            },
+            "requiresQuestionIds": [
+              "fedot:count",
+              "fedot:time",
+              "boris:duty"
+            ]
+          },
+          {
+            "id": "fedot:van",
+            "text": "@question.fedot:van",
+            "answer": {
+              "text": "@answer.fedot:van",
+              "factIds": []
+            },
+            "requiresQuestionIds": [
+              "fedot:noise"
+            ]
+          },
+          {
+            "id": "fedot:stranger",
+            "text": "@question.fedot:stranger",
+            "answer": {
+              "text": "@answer.fedot:stranger",
+              "factIds": []
+            },
+            "requiresQuestionIds": [
+              "fedot:recognize",
+              "boris:confess"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nikolay",
+        "portraitId": "wine-nikolay",
+        "name": "@witness.nikolay.name",
+        "surname": "@witness.nikolay.surname",
+        "age": 51,
+        "role": "@witness.nikolay.role",
+        "occupation": "@witness.nikolay.occupation",
+        "introduction": "@witness.nikolay.introduction",
+        "interviewTitle": "@witness.nikolay.interviewTitle",
+        "explanation": {
+          "grounds": "@explanation.witness:nikolay.grounds",
+          "motive": "@explanation.witness:nikolay.motive",
+          "circumstances": "@explanation.witness:nikolay.circumstances",
+          "conclusion": "@explanation.witness:nikolay.conclusion"
+        },
+        "questions": [
+          {
+            "id": "nikolay:saw",
+            "text": "@question.nikolay:saw",
+            "answer": {
+              "text": "@answer.nikolay:saw",
+              "factIds": [],
+              "summary": "@note.nikolay:saw",
+              "art": "man",
+              "summaryGroup": "nik-account",
+              "summaryRank": 0,
+              "after": {
+                "questionId": "nikolay:staging",
+                "text": "@retrospective.nikolay:saw"
+              }
+            }
+          },
+          {
+            "id": "nikolay:duty",
+            "text": "@question.nikolay:duty",
+            "answer": {
+              "text": "@answer.nikolay:duty",
+              "factIds": [],
+              "summary": "@note.nikolay:duty",
+              "art": "clock",
+              "summaryGroup": "nik-duty",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "nikolay:relationship",
+            "text": "@question.nikolay:relationship",
+            "answer": {
+              "text": "@answer.nikolay:relationship",
+              "factIds": []
+            }
+          },
+          {
+            "id": "nikolay:scarf",
+            "text": "@question.nikolay:scarf",
+            "answer": {
+              "text": "@answer.nikolay:scarf",
+              "factIds": [],
+              "summary": "@note.nikolay:scarf",
+              "art": "coat"
+            },
+            "requiresQuestionIds": [
+              "fedot:count"
+            ]
+          },
+          {
+            "id": "nikolay:confront",
+            "text": "@question.nikolay:confront",
+            "answer": {
+              "text": "@answer.nikolay:confront",
+              "factIds": [],
+              "summary": "@note.nikolay:confront",
+              "art": "clock",
+              "summaryGroup": "nik-duty",
+              "summaryRank": 2,
+              "clarifies": [
+                "nikolay:duty"
+              ]
+            },
+            "requiresQuestionIds": [
+              "nikolay:duty",
+              "boris:left"
+            ]
+          },
+          {
+            "id": "nikolay:receipt",
+            "text": "@question.nikolay:receipt",
+            "answer": {
+              "text": "@answer.nikolay:receipt",
+              "factIds": [],
+              "summary": "@note.nikolay:receipt",
+              "art": "papers"
+            },
+            "requiresQuestionIds": [
+              "nikolay:confront"
+            ]
+          },
+          {
+            "id": "nikolay:return",
+            "text": "@question.nikolay:return",
+            "answer": {
+              "text": "@answer.nikolay:return",
+              "factIds": [],
+              "summary": "@note.nikolay:return",
+              "art": "door"
+            },
+            "requiresQuestionIds": [
+              "nikolay:confront"
+            ]
+          },
+          {
+            "id": "nikolay:staging",
+            "text": "@question.nikolay:staging",
+            "answer": {
+              "text": "@answer.nikolay:staging",
+              "factIds": [],
+              "summary": "@note.nikolay:staging",
+              "art": "papers",
+              "summaryGroup": "nik-account",
+              "summaryRank": 2,
+              "clarifies": [
+                "nikolay:saw"
+              ]
+            },
+            "requiresQuestionIds": [
+              "nikolay:return",
+              "boris:prison"
+            ]
+          },
+          {
+            "id": "nikolay:camera",
+            "text": "@question.nikolay:camera",
+            "answer": {
+              "text": "@answer.nikolay:camera",
+              "factIds": [],
+              "summary": "@note.nikolay:camera",
+              "art": "badge"
+            },
+            "requiresQuestionIds": [
+              "nikolay:staging"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nina",
+        "portraitId": "wine-nina",
+        "name": "@witness.nina.name",
+        "surname": "@witness.nina.surname",
+        "age": 44,
+        "role": "@witness.nina.role",
+        "occupation": "@witness.nina.occupation",
+        "introduction": "@witness.nina.introduction",
+        "interviewTitle": "@witness.nina.interviewTitle",
+        "explanation": {
+          "grounds": "@explanation.witness:nina.grounds",
+          "motive": "@explanation.witness:nina.motive",
+          "circumstances": "@explanation.witness:nina.circumstances",
+          "conclusion": "@explanation.witness:nina.conclusion"
+        },
+        "questions": [
+          {
+            "id": "nina:doing",
+            "text": "@question.nina:doing",
+            "answer": {
+              "text": "@answer.nina:doing",
+              "factIds": []
+            }
+          },
+          {
+            "id": "nina:traffic",
+            "text": "@question.nina:traffic",
+            "answer": {
+              "text": "@answer.nina:traffic",
+              "factIds": []
+            }
+          },
+          {
+            "id": "nina:system",
+            "text": "@question.nina:system",
+            "answer": {
+              "text": "@answer.nina:system",
+              "factIds": []
+            }
+          },
+          {
+            "id": "nina:camera",
+            "text": "@question.nina:camera",
+            "answer": {
+              "text": "@answer.nina:camera",
+              "factIds": [],
+              "summary": "@note.nina:camera",
+              "art": "papers"
+            },
+            "requiresQuestionIds": [
+              "nina:system",
+              "boris:confess",
+              "nikolay:camera"
+            ]
+          },
+          {
+            "id": "nina:clock",
+            "text": "@question.nina:clock",
+            "answer": {
+              "text": "@answer.nina:clock",
+              "factIds": [],
+              "summary": "@note.nina:clock",
+              "art": "clock"
+            },
+            "requiresQuestionIds": [
+              "nina:camera"
+            ],
+            "requiresObservationIds": [
+              "wine:camera-van"
+            ]
+          },
+          {
+            "id": "nina:verified",
+            "text": "@question.nina:verified",
+            "answer": {
+              "text": "@answer.nina:verified",
+              "factIds": [
+                "night-window"
+              ],
+              "summary": "@note.nina:verified",
+              "art": "clock",
+              "summaryGroup": "theft-time",
+              "summaryRank": 2,
+              "clarifies": [
+                "nina:clock"
+              ]
+            },
+            "requiresQuestionIds": [
+              "nina:clock"
+            ],
+            "requiresObservationIds": [
+              "wine:clock-offset"
+            ]
+          },
+          {
+            "id": "nina:lot",
+            "text": "@question.nina:lot",
+            "answer": {
+              "text": "@answer.nina:lot",
+              "factIds": [],
+              "summary": "@note.nina:lot",
+              "art": "papers"
+            },
+            "requiresQuestionIds": [
+              "nina:verified",
+              "boris:missing"
+            ],
+            "requiresObservationIds": [
+              "wine:stock-label",
+              "wine:camera-crate"
+            ]
+          },
+          {
+            "id": "nina:pass",
+            "text": "@question.nina:pass",
+            "answer": {
+              "text": "@answer.nina:pass",
+              "factIds": [
+                "bridge-pass"
+              ],
+              "summary": "@note.nina:pass",
+              "art": "badge"
+            },
+            "requiresQuestionIds": [
+              "nina:lot"
+            ],
+            "requiresObservationIds": [
+              "wine:depot-batch",
+              "wine:depot-pass"
+            ]
+          },
+          {
+            "id": "nina:compare",
+            "text": "@question.nina:compare",
+            "answer": {
+              "text": "@answer.nina:compare",
+              "factIds": []
+            },
+            "requiresQuestionIds": [
+              "nina:camera"
+            ],
+            "requiresObservationIds": [
+              "wine:camera-van",
+              "wine:camera-patch",
+              "wine:camera-cart"
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "wine-stock",
+        "imageId": "wine-stock",
+        "kind": "object",
+        "title": "@evidence.wine-stock.title",
+        "description": "@evidence.wine-stock.description",
+        "aspectRatio": 1.3333333333333333,
+        "observations": [
+          {
+            "id": "wine:lock",
+            "title": "@detail.wine:lock.title",
+            "description": "@detail.wine:lock.description",
+            "region": {
+              "x": 0.09,
+              "y": 0.12,
+              "width": 0.35,
+              "height": 0.68
+            }
+          },
+          {
+            "id": "wine:stock-label",
+            "title": "@detail.wine:stock-label.title",
+            "description": "@detail.wine:stock-label.description",
+            "region": {
+              "x": 0.8,
+              "y": 0.6,
+              "width": 0.19,
+              "height": 0.38
+            }
+          }
+        ],
+        "secondaryResults": {
+          "ruler": "@evidence.wine-stock.ruler",
+          "internet": "@evidence.wine-stock.internet",
+          "microscope": "@evidence.wine-stock.microscope"
+        },
+        "miss": "@evidence.wine-stock.miss"
+      },
+      {
+        "id": "wine-receipt",
+        "imageId": "wine-receipt",
+        "kind": "object",
+        "title": "@evidence.wine-receipt.title",
+        "description": "@evidence.wine-receipt.description",
+        "aspectRatio": 1.3333333333333333,
+        "observations": [
+          {
+            "id": "wine:receipt-time",
+            "title": "@detail.wine:receipt-time.title",
+            "description": "@detail.wine:receipt-time.description",
+            "region": {
+              "x": 0.3,
+              "y": 0.07,
+              "width": 0.4,
+              "height": 0.85
+            }
+          }
+        ],
+        "secondaryResults": {
+          "ruler": "@evidence.wine-receipt.ruler",
+          "internet": "@evidence.wine-receipt.internet",
+          "microscope": "@evidence.wine-receipt.microscope"
+        },
+        "miss": "@evidence.wine-receipt.miss",
+        "requiresQuestionIds": [
+          "nikolay:receipt"
+        ]
+      },
+      {
+        "id": "wine-camera",
+        "imageId": "wine-camera",
+        "kind": "object",
+        "title": "@evidence.wine-camera.title",
+        "description": "@evidence.wine-camera.description",
+        "aspectRatio": 1.3333333333333333,
+        "observations": [
+          {
+            "id": "wine:camera-patch",
+            "title": "@detail.wine:camera-patch.title",
+            "description": "@detail.wine:camera-patch.description",
+            "region": {
+              "x": 0.07,
+              "y": 0.19,
+              "width": 0.17,
+              "height": 0.22
+            }
+          },
+          {
+            "id": "wine:camera-cart",
+            "title": "@detail.wine:camera-cart.title",
+            "description": "@detail.wine:camera-cart.description",
+            "region": {
+              "x": 0.025,
+              "y": 0.61,
+              "width": 0.28,
+              "height": 0.24
+            }
+          },
+          {
+            "id": "wine:camera-crate",
+            "title": "@detail.wine:camera-crate.title",
+            "description": "@detail.wine:camera-crate.description",
+            "region": {
+              "x": 0.35,
+              "y": 0.31,
+              "width": 0.29,
+              "height": 0.39
+            }
+          },
+          {
+            "id": "wine:camera-van",
+            "title": "@detail.wine:camera-van.title",
+            "description": "@detail.wine:camera-van.description",
+            "region": {
+              "x": 0.69,
+              "y": 0.2,
+              "width": 0.29,
+              "height": 0.55
+            }
+          }
+        ],
+        "secondaryResults": {
+          "ruler": "@evidence.wine-camera.ruler",
+          "internet": "@evidence.wine-camera.internet",
+          "microscope": "@evidence.wine-camera.microscope"
+        },
+        "miss": "@evidence.wine-camera.miss",
+        "requiresQuestionIds": [
+          "nina:camera"
+        ],
+        "factIds": [
+          "grey-door",
+          "green-patch",
+          "orange-hubs"
+        ]
+      },
+      {
+        "id": "wine-gate-log",
+        "imageId": "wine-gate-log",
+        "kind": "object",
+        "title": "@evidence.wine-gate-log.title",
+        "description": "@evidence.wine-gate-log.description",
+        "aspectRatio": 1.3333333333333333,
+        "observations": [
+          {
+            "id": "wine:clock-offset",
+            "title": "@detail.wine:clock-offset.title",
+            "description": "@detail.wine:clock-offset.description",
+            "region": {
+              "x": 0.07,
+              "y": 0.1,
+              "width": 0.86,
+              "height": 0.81
+            }
+          }
+        ],
+        "secondaryResults": {
+          "ruler": "@evidence.wine-gate-log.ruler",
+          "internet": "@evidence.wine-gate-log.internet",
+          "microscope": "@evidence.wine-gate-log.microscope"
+        },
+        "miss": "@evidence.wine-gate-log.miss",
+        "requiresQuestionIds": [
+          "nina:clock"
+        ]
+      },
+      {
+        "id": "wine-depot",
+        "imageId": "wine-depot",
+        "kind": "object",
+        "title": "@evidence.wine-depot.title",
+        "description": "@evidence.wine-depot.description",
+        "aspectRatio": 1.3333333333333333,
+        "observations": [
+          {
+            "id": "wine:depot-batch",
+            "title": "@detail.wine:depot-batch.title",
+            "description": "@detail.wine:depot-batch.description",
+            "region": {
+              "x": 0.05,
+              "y": 0.05,
+              "width": 0.47,
+              "height": 0.59
+            }
+          },
+          {
+            "id": "wine:depot-pass",
+            "title": "@detail.wine:depot-pass.title",
+            "description": "@detail.wine:depot-pass.description",
+            "region": {
+              "x": 0.55,
+              "y": 0.09,
+              "width": 0.38,
+              "height": 0.48
+            },
+            "analysis": {
+              "tool": "internet",
+              "preview": "@detail.wine:depot-pass.analysis.preview",
+              "details": [
+                "@detail.wine:depot-pass.analysis.details.0",
+                "@detail.wine:depot-pass.analysis.details.1"
+              ],
+              "requiresFocus": true,
+              "previewTitle": "@detail.wine:depot-pass.previewTitle"
+            }
+          }
+        ],
+        "secondaryResults": {
+          "ruler": "@evidence.wine-depot.ruler",
+          "internet": "@evidence.wine-depot.internet",
+          "microscope": "@evidence.wine-depot.microscope"
+        },
+        "miss": "@evidence.wine-depot.miss",
+        "requiresQuestionIds": [
+          "nina:lot"
+        ]
+      }
+    ],
+    "suspects": [
+      {
+        "id": "roman-burov",
+        "portraitId": "wine-roman-burov",
+        "name": "@person.roman-burov.name",
+        "surname": "@person.roman-burov.surname",
+        "profile": {
+          "age": 39,
+          "occupation": "@person.roman-burov.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": null,
+            "hairLength": "bald",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": true,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "repair"
+          ],
+          "factIds": [],
+          "biography": "@person.roman-burov.biography",
+          "details": [
+            "@person.roman-burov.details.0",
+            "@person.roman-burov.details.1",
+            "@person.roman-burov.details.2",
+            "@person.roman-burov.details.3"
+          ],
+          "personality": "@person.roman-burov.personality",
+          "inventory": "@person.roman-burov.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.roman-burov.grounds",
+          "motive": "@explanation.roman-burov.motive",
+          "circumstances": "@explanation.roman-burov.circumstances",
+          "conclusion": "@explanation.roman-burov.conclusion"
+        }
+      },
+      {
+        "id": "ilya-serov",
+        "portraitId": "wine-ilya-serov",
+        "name": "@person.ilya-serov.name",
+        "surname": "@person.ilya-serov.surname",
+        "profile": {
+          "age": 34,
+          "occupation": "@person.ilya-serov.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "gray",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "repair",
+            "collector"
+          ],
+          "factIds": [
+            "grey-door",
+            "green-patch",
+            "orange-hubs",
+            "night-window",
+            "bridge-pass"
+          ],
+          "biography": "@person.ilya-serov.biography",
+          "details": [
+            "@person.ilya-serov.details.0",
+            "@person.ilya-serov.details.1",
+            "@person.ilya-serov.details.2",
+            "@person.ilya-serov.details.3"
+          ],
+          "personality": "@person.ilya-serov.personality",
+          "inventory": "@person.ilya-serov.inventory"
+        }
+      },
+      {
+        "id": "vera-melnik",
+        "portraitId": "wine-vera-melnik",
+        "name": "@person.vera-melnik.name",
+        "surname": "@person.vera-melnik.surname",
+        "profile": {
+          "age": 42,
+          "occupation": "@person.vera-melnik.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "black",
+            "hairLength": "medium",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "collector",
+            "gardening"
+          ],
+          "factIds": [
+            "green-patch",
+            "orange-hubs",
+            "night-window",
+            "bridge-pass"
+          ],
+          "biography": "@person.vera-melnik.biography",
+          "details": [
+            "@person.vera-melnik.details.0",
+            "@person.vera-melnik.details.1",
+            "@person.vera-melnik.details.2",
+            "@person.vera-melnik.details.3"
+          ],
+          "personality": "@person.vera-melnik.personality",
+          "inventory": "@person.vera-melnik.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.vera-melnik.grounds",
+          "motive": "@explanation.vera-melnik.motive",
+          "circumstances": "@explanation.vera-melnik.circumstances",
+          "conclusion": "@explanation.vera-melnik.conclusion"
+        }
+      },
+      {
+        "id": "anton-zorin",
+        "portraitId": "wine-anton-zorin",
+        "name": "@person.anton-zorin.name",
+        "surname": "@person.anton-zorin.surname",
+        "profile": {
+          "age": 29,
+          "occupation": "@person.anton-zorin.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "blonde",
+            "hairLength": "short",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "repair",
+            "fishing"
+          ],
+          "factIds": [
+            "grey-door",
+            "orange-hubs",
+            "night-window",
+            "bridge-pass"
+          ],
+          "biography": "@person.anton-zorin.biography",
+          "details": [
+            "@person.anton-zorin.details.0",
+            "@person.anton-zorin.details.1",
+            "@person.anton-zorin.details.2",
+            "@person.anton-zorin.details.3"
+          ],
+          "personality": "@person.anton-zorin.personality",
+          "inventory": "@person.anton-zorin.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.anton-zorin.grounds",
+          "motive": "@explanation.anton-zorin.motive",
+          "circumstances": "@explanation.anton-zorin.circumstances",
+          "conclusion": "@explanation.anton-zorin.conclusion"
+        }
+      },
+      {
+        "id": "oksana-grin",
+        "portraitId": "wine-oksana-grin",
+        "name": "@person.oksana-grin.name",
+        "surname": "@person.oksana-grin.surname",
+        "profile": {
+          "age": 36,
+          "occupation": "@person.oksana-grin.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "red",
+            "hairLength": "medium",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "grey-door",
+            "green-patch",
+            "night-window",
+            "bridge-pass"
+          ],
+          "biography": "@person.oksana-grin.biography",
+          "details": [
+            "@person.oksana-grin.details.0",
+            "@person.oksana-grin.details.1",
+            "@person.oksana-grin.details.2",
+            "@person.oksana-grin.details.3"
+          ],
+          "personality": "@person.oksana-grin.personality",
+          "inventory": "@person.oksana-grin.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.oksana-grin.grounds",
+          "motive": "@explanation.oksana-grin.motive",
+          "circumstances": "@explanation.oksana-grin.circumstances",
+          "conclusion": "@explanation.oksana-grin.conclusion"
+        }
+      },
+      {
+        "id": "vadim-kruglov",
+        "portraitId": "wine-vadim-kruglov",
+        "name": "@person.vadim-kruglov.name",
+        "surname": "@person.vadim-kruglov.surname",
+        "profile": {
+          "age": 48,
+          "occupation": "@person.vadim-kruglov.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "gray",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "gardening",
+            "music"
+          ],
+          "factIds": [
+            "grey-door",
+            "green-patch",
+            "orange-hubs",
+            "bridge-pass"
+          ],
+          "biography": "@person.vadim-kruglov.biography",
+          "details": [
+            "@person.vadim-kruglov.details.0",
+            "@person.vadim-kruglov.details.1",
+            "@person.vadim-kruglov.details.2",
+            "@person.vadim-kruglov.details.3"
+          ],
+          "personality": "@person.vadim-kruglov.personality",
+          "inventory": "@person.vadim-kruglov.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.vadim-kruglov.grounds",
+          "motive": "@explanation.vadim-kruglov.motive",
+          "circumstances": "@explanation.vadim-kruglov.circumstances",
+          "conclusion": "@explanation.vadim-kruglov.conclusion"
+        }
+      },
+      {
+        "id": "ruslan-azimov",
+        "portraitId": "wine-ruslan-azimov",
+        "name": "@person.ruslan-azimov.name",
+        "surname": "@person.ruslan-azimov.surname",
+        "profile": {
+          "age": 31,
+          "occupation": "@person.ruslan-azimov.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "medium",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "collector"
+          ],
+          "factIds": [
+            "grey-door",
+            "green-patch",
+            "orange-hubs",
+            "night-window"
+          ],
+          "biography": "@person.ruslan-azimov.biography",
+          "details": [
+            "@person.ruslan-azimov.details.0",
+            "@person.ruslan-azimov.details.1",
+            "@person.ruslan-azimov.details.2",
+            "@person.ruslan-azimov.details.3"
+          ],
+          "personality": "@person.ruslan-azimov.personality",
+          "inventory": "@person.ruslan-azimov.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.ruslan-azimov.grounds",
+          "motive": "@explanation.ruslan-azimov.motive",
+          "circumstances": "@explanation.ruslan-azimov.circumstances",
+          "conclusion": "@explanation.ruslan-azimov.conclusion"
+        }
+      },
+      {
+        "id": "pavel-sneg",
+        "portraitId": "wine-pavel-sneg",
+        "name": "@person.pavel-sneg.name",
+        "surname": "@person.pavel-sneg.surname",
+        "profile": {
+          "age": 54,
+          "occupation": "@person.pavel-sneg.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "gray",
+            "hairLength": "medium",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "repair",
+            "fishing"
+          ],
+          "factIds": [
+            "green-patch",
+            "bridge-pass"
+          ],
+          "biography": "@person.pavel-sneg.biography",
+          "details": [
+            "@person.pavel-sneg.details.0",
+            "@person.pavel-sneg.details.1",
+            "@person.pavel-sneg.details.2",
+            "@person.pavel-sneg.details.3"
+          ],
+          "personality": "@person.pavel-sneg.personality",
+          "inventory": "@person.pavel-sneg.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.pavel-sneg.grounds",
+          "motive": "@explanation.pavel-sneg.motive",
+          "circumstances": "@explanation.pavel-sneg.circumstances",
+          "conclusion": "@explanation.pavel-sneg.conclusion"
+        }
+      },
+      {
+        "id": "arkady-lunin",
+        "portraitId": "wine-arkady-lunin",
+        "name": "@person.arkady-lunin.name",
+        "surname": "@person.arkady-lunin.surname",
+        "profile": {
+          "age": 45,
+          "occupation": "@person.arkady-lunin.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "collector",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "grey-door",
+            "orange-hubs",
+            "night-window"
+          ],
+          "biography": "@person.arkady-lunin.biography",
+          "details": [
+            "@person.arkady-lunin.details.0",
+            "@person.arkady-lunin.details.1",
+            "@person.arkady-lunin.details.2",
+            "@person.arkady-lunin.details.3"
+          ],
+          "personality": "@person.arkady-lunin.personality",
+          "inventory": "@person.arkady-lunin.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.arkady-lunin.grounds",
+          "motive": "@explanation.arkady-lunin.motive",
+          "circumstances": "@explanation.arkady-lunin.circumstances",
+          "conclusion": "@explanation.arkady-lunin.conclusion"
+        }
+      },
+      {
+        "id": "yana-sokol",
+        "portraitId": "wine-yana-sokol",
+        "name": "@person.yana-sokol.name",
+        "surname": "@person.yana-sokol.surname",
+        "profile": {
+          "age": 27,
+          "occupation": "@person.yana-sokol.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "brown",
+            "hairLength": "long",
+            "eyeColor": "gray",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "collector"
+          ],
+          "factIds": [
+            "green-patch",
+            "night-window",
+            "bridge-pass"
+          ],
+          "biography": "@person.yana-sokol.biography",
+          "details": [
+            "@person.yana-sokol.details.0",
+            "@person.yana-sokol.details.1",
+            "@person.yana-sokol.details.2",
+            "@person.yana-sokol.details.3"
+          ],
+          "personality": "@person.yana-sokol.personality",
+          "inventory": "@person.yana-sokol.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.yana-sokol.grounds",
+          "motive": "@explanation.yana-sokol.motive",
+          "circumstances": "@explanation.yana-sokol.circumstances",
+          "conclusion": "@explanation.yana-sokol.conclusion"
+        }
+      },
+      {
+        "id": "leonid-barin",
+        "portraitId": "wine-leonid-barin",
+        "name": "@person.leonid-barin.name",
+        "surname": "@person.leonid-barin.surname",
+        "profile": {
+          "age": 61,
+          "occupation": "@person.leonid-barin.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "gray",
+            "hairLength": "medium",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "gardening",
+            "repair"
+          ],
+          "factIds": [
+            "orange-hubs",
+            "night-window",
+            "bridge-pass"
+          ],
+          "biography": "@person.leonid-barin.biography",
+          "details": [
+            "@person.leonid-barin.details.0",
+            "@person.leonid-barin.details.1",
+            "@person.leonid-barin.details.2",
+            "@person.leonid-barin.details.3"
+          ],
+          "personality": "@person.leonid-barin.personality",
+          "inventory": "@person.leonid-barin.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.leonid-barin.grounds",
+          "motive": "@explanation.leonid-barin.motive",
+          "circumstances": "@explanation.leonid-barin.circumstances",
+          "conclusion": "@explanation.leonid-barin.conclusion"
+        }
+      },
+      {
+        "id": "mikhail-drozd",
+        "portraitId": "wine-mikhail-drozd",
+        "name": "@person.mikhail-drozd.name",
+        "surname": "@person.mikhail-drozd.surname",
+        "profile": {
+          "age": 33,
+          "occupation": "@person.mikhail-drozd.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "short",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "music",
+            "collector"
+          ],
+          "factIds": [
+            "green-patch",
+            "orange-hubs"
+          ],
+          "biography": "@person.mikhail-drozd.biography",
+          "details": [
+            "@person.mikhail-drozd.details.0",
+            "@person.mikhail-drozd.details.1",
+            "@person.mikhail-drozd.details.2",
+            "@person.mikhail-drozd.details.3"
+          ],
+          "personality": "@person.mikhail-drozd.personality",
+          "inventory": "@person.mikhail-drozd.inventory"
+        },
+        "explanation": {
+          "grounds": "@explanation.mikhail-drozd.grounds",
+          "motive": "@explanation.mikhail-drozd.motive",
+          "circumstances": "@explanation.mikhail-drozd.circumstances",
+          "conclusion": "@explanation.mikhail-drozd.conclusion"
+        }
+      }
+    ],
+    "wrongExplanation": "@wrongExplanation",
+    "accusationRequirements": {
+      "requiresQuestionIds": [
+        "boris:confess"
+      ],
+      "requiresCheckIds": [
+        "custody-record"
+      ],
+      "message": "@accusation.requirements"
+    },
+    "saveMigrations": []
+  },
+  "ru": {
+    "title": "Горькое послевкусие",
+    "difficulty": "Сложно",
+    "description": "Ночная кража нарушила привычный порядок на тихой складской окраине. В этой истории далеко не всё так просто, как кажется на первый взгляд.",
+    "briefing": "Утром в полицию обратился сторож винного склада. По его словам, ночью на него напали, а со склада исчезла часть товара. Владелец уже подал заявление о краже. Вам предстоит проверить обстоятельства происшествия и установить виновного.",
+    "when": "18 ноября, 06:20",
+    "where": "Винный склад «Старая лоза»",
+    "explanation.ilya-serov.grounds": "Записи камер и журнал проезда связали кражу с фургоном с серой задней дверью, курткой с зелёной нашивкой и тележкой с оранжевыми ступицами. Серов мог находиться на складе в установленный период и имел пропуск кооператива «Мост». На пункте приёма зафиксирована партия V-417.",
+    "explanation.ilya-serov.motive": "Серов рассчитывал продать похищенный товар, чтобы погасить просроченные платежи по аренде мастерской.",
+    "explanation.ilya-serov.circumstances": "Сторожа оставили пост и выдумали нападение, описав участников старой драки, находившихся в заключении. Повреждение замка и пропажа товара были настоящими. Часы камеры спешили на час.",
+    "explanation.ilya-serov.conclusion": "После задержания Серов признался в краже. После проверки принадлежности все 18 ящиков партии V-417 возвращены владельцу. Материалы о ложных показаниях и инсценировке переданы для отдельной проверки.",
+    "facts.grey-door.label": "Белый фургон с серой правой задней дверью",
+    "facts.green-patch.label": "Тёмно-синяя рабочая куртка с зелёной прямоугольной нашивкой",
+    "facts.orange-hubs.label": "Грузовая тележка с оранжевыми ступицами",
+    "facts.night-window.label": "Местонахождение в 01:12–01:22 не исключает присутствия у склада",
+    "facts.bridge-pass.label": "Доступ к пропуску кооператива «Мост»",
+    "hobbies.repair.label": "Ремонт техники",
+    "hobbies.fishing.label": "Рыбалка",
+    "hobbies.coffee-lover.label": "Любит кофе",
+    "hobbies.collector.label": "Коллекционирование",
+    "hobbies.music.label": "Музыка",
+    "hobbies.gardening.label": "Садоводство",
+    "check.custody.title": "Справка из учреждения исполнения наказаний",
+    "check.custody.description": "Роман Буров и Глеб Котов находятся в заключении с 18 мая по делу о драке в кафе «Штопор». На 17–18 ноября оба непрерывно находились в учреждении; выездов не зарегистрировано. Роман не мог участвовать в ночной краже.",
+    "witness.boris.name": "Борис",
+    "witness.boris.surname": "Климов",
+    "witness.boris.role": "Сторож",
+    "witness.boris.occupation": "Сторож винного склада",
+    "witness.boris.introduction": "Вот до чего доводит честная работа! Ночь на посту, а утром ни товара, ни покоя. Да ещё и глаз заплыл.",
+    "witness.boris.interviewTitle": "Опрос Бориса",
+    "explanation.witness:boris.grounds": "Борис отвечает за охрану склада и дал противоречивые показания.",
+    "explanation.witness:boris.motive": "Страх увольнения объясняет ложь, но не доказывает кражу.",
+    "explanation.witness:boris.circumstances": "Не установлена связь Бориса с вывозом партии V-417.",
+    "explanation.witness:boris.conclusion": "Борис осуждён. Обстоятельства вывоза товара остались невыясненными.",
+    "answer.boris:attack": "Около часа ночи услышал шум. Вышел из сторожки, а там здоровяк. Получил по лицу. Когда пришёл в себя, ящиков уже не было.",
+    "note.boris:attack": "Заявлено нападение около 01:00",
+    "question.boris:attack": "Расскажите, что произошло.",
+    "answer.boris:duty": "На посту, конечно. С десяти вечера до шести утра. Ни на минуту не уходил. У меня дисциплина железная.",
+    "note.boris:duty": "Утверждает, что всю ночь был на посту",
+    "question.boris:duty": "Где вы находились ночью?",
+    "answer.boris:missing": "Восемнадцать ящиков вина. Владелец уже сверил накладную. Мне бы теперь так же легко забыть про эти ящики, как они забыли про меня.",
+    "note.boris:missing": "Пропало 18 ящиков",
+    "question.boris:missing": "Что пропало со склада?",
+    "answer.boris:face": "Ещё бы. Голова бритая, борода короткая, рыжеватая. Над левой бровью заметный шрам. Лицо широкое, нос немного кривой.",
+    "note.boris:face": "Описание Бориса: бритая голова, рыжеватая борода, шрам над левой бровью",
+    "question.boris:face": "Вы запомнили лицо нападавшего?",
+    "answer.boris:build": "Примерно метр восемьдесят пять. Плечи широченные, шея короткая. Лет сорока, может, чуть меньше.",
+    "note.boris:build": "Описание Бориса: около 185 см, крепкий, примерно 40 лет",
+    "question.boris:build": "Какого он роста и телосложения?",
+    "answer.boris:light": "Фонарь над входом горел. Да я бы этого красавца из тысячи узнал. Лицо у него запоминающееся.",
+    "question.boris:light": "Как вам удалось так хорошо его рассмотреть?",
+    "answer.boris:prison": "В заключении? Ну... значит, очень похожий человек. Я же не паспорт у него спрашивал.",
+    "note.boris:prison": "Описание не согласуется со справкой о заключении",
+    "question.boris:prison": "Буров находится в заключении. Кого вы видели на самом деле?",
+    "answer.boris:smell": "Пахнет от формы, наверное. Мы всё-таки винный склад охраняем. Не в библиотеке работаю.",
+    "note.boris:smell": "Запах алкоголя; время употребления не установлено",
+    "question.boris:smell": "Вы употребляли алкоголь?",
+    "answer.boris:left": "Ладно. Отлучился ненадолго. Николай позвал посидеть в кафе. Вернулись уже под утро. Думал, ничего не случится. Но кто меня ударил, я не выдумывал!",
+    "note.boris:left": "Признал, что покидал пост вместе с Николаем",
+    "question.boris:left": "Федот видел вас уходящим с Николаем. Почему вы это скрыли?",
+    "answer.boris:confess": "Да, соврал. Когда вернулись, замок был повреждён, а товара не было. Испугались, что нас уволят и заставят всё возмещать. Вспомнил Бурова и его приятеля Котова из той драки полгода назад. Николай согласился подыграть и поставил мне синяк. Про тюрьму я не знал.",
+    "note.boris:confess": "Нападение выдумано; описание заимствовано из старой драки",
+    "question.boris:confess": "Николай рассказал об инсценировке. Зачем вы описали Бурова?",
+    "answer.boris:return": "Около 05:40 вернулись. Склад был пуст не целиком, только один ряд. Владелец приехал в шесть, а в 06:20 я уже говорил с полицией.",
+    "note.boris:return": "Пропажу обнаружили около 05:40",
+    "question.boris:return": "Когда вы обнаружили пропажу?",
+    "witness.fedot.name": "Федот",
+    "witness.fedot.surname": "Малинин",
+    "witness.fedot.role": "Очевидец",
+    "witness.fedot.occupation": "Без постоянного жилья",
+    "witness.fedot.introduction": "Ночью тут тихо, если не считать грузовиков и людей, которые очень громко обещают завтра не пить.",
+    "witness.fedot.interviewTitle": "Опрос Федота",
+    "explanation.witness:fedot.grounds": "Федот находился поблизости и видел прохожих.",
+    "explanation.witness:fedot.motive": "Мотив кражи не установлен.",
+    "explanation.witness:fedot.circumstances": "Присутствие на улице не подтверждает участие в вывозе товара.",
+    "explanation.witness:fedot.conclusion": "Федот осуждён; доказательств вывоза товара им не получено.",
+    "answer.fedot:saw": "Кто-то поздно вечером шёл со стороны склада. Дальше за поворотом их не видел. Тут много кто ходит, даже те, кому идти некуда.",
+    "note.fedot:saw": "Поздно вечером кто-то ушёл со стороны склада",
+    "question.fedot:saw": "Вы что-нибудь заметили ночью?",
+    "answer.fedot:place": "Под навесом остановки, напротив проезда. Оттуда ворота видно, а вот внутрь склада – нет.",
+    "question.fedot:place": "Где вы находились?",
+    "answer.fedot:noise": "После полуночи гудел мотор, потом звякнуло железо. Тут каждый грузовик звучит так, будто собирается развалиться.",
+    "note.fedot:noise": "Ночью слышны мотор и металлический звон; источник неизвестен",
+    "question.fedot:noise": "Слышали ли вы что-нибудь необычное?",
+    "answer.fedot:time": "Около половины одиннадцатого вечера. На остановке только что прошёл последний автобус в 22:35. Минуту-другую спустя они появились.",
+    "note.fedot:time": "Двое ушли примерно в 22:36–22:40",
+    "question.fedot:time": "Когда именно прошли люди?",
+    "answer.fedot:count": "Двое. Один шёл чуть впереди, второй в жёлтом шарфе. Спорили, кто сегодня платит. В споре победил, судя по всему, тот, кто громче.",
+    "note.fedot:count": "Двое прохожих; у второго жёлтый шарф",
+    "question.fedot:count": "Их было несколько?",
+    "answer.fedot:recognize": "Не хотел наговаривать на знакомых. Но раз спрашиваете: первым был Борис, голос его каждый вечер слышу. Второй – Николай, он в своём жёлтом шарфе всю осень. Они ещё крикнули мне, что идут в «Штопор».",
+    "note.fedot:recognize": "Федот опознал обоих сторожей по голосу и знакомому шарфу",
+    "question.fedot:recognize": "Борис утверждает, что не уходил. Вы можете опознать этих людей?",
+    "answer.fedot:van": "Нет. С дороги свет фар мелькнул, а потом я задремал. Если бы я всё видел, давно бы устроился на телевидение.",
+    "question.fedot:van": "Вы видели машину, которую слышали?",
+    "answer.fedot:stranger": "Нет. Могу ручаться только за тех двоих, что шли вечером. Не буду сочинять за вас детектив.",
+    "question.fedot:stranger": "Вы видели, кто забрал товар?",
+    "witness.nikolay.name": "Николай",
+    "witness.nikolay.surname": "Рябов",
+    "witness.nikolay.role": "Соседний сторож",
+    "witness.nikolay.occupation": "Сторож склада упаковки",
+    "witness.nikolay.introduction": "У нас всё на месте. Я, конечно, сочувствую соседям, но за чужие ящики не отвечаю.",
+    "witness.nikolay.interviewTitle": "Опрос Николая",
+    "explanation.witness:nikolay.grounds": "Николай участвовал в сокрытии отсутствия на посту.",
+    "explanation.witness:nikolay.motive": "Опасение потерять работу объясняет инсценировку.",
+    "explanation.witness:nikolay.circumstances": "Связь с перемещением похищенной партии не установлена.",
+    "explanation.witness:nikolay.conclusion": "Николай осуждён; обстоятельства кражи не восстановлены.",
+    "answer.nikolay:saw": "Нет. У нас забор высокий, да и своих дел полно. Я ничего не видел.",
+    "note.nikolay:saw": "Николай утверждает, что ничего не видел",
+    "question.nikolay:saw": "Вы заметили что-нибудь подозрительное?",
+    "answer.nikolay:duty": "Разумеется. Где же ещё? Ночная смена – это не курорт.",
+    "note.nikolay:duty": "Утверждает, что всю ночь был на посту",
+    "question.nikolay:duty": "Вы всю ночь находились на своём складе?",
+    "answer.nikolay:relationship": "Работаем рядом лет пять. Иногда разговариваем, когда не спим... то есть когда есть свободная минута.",
+    "question.nikolay:relationship": "Вы хорошо знакомы с Борисом?",
+    "answer.nikolay:scarf": "Дочь подарила. Говорит, чтобы издалека было видно, куда я опять делся.",
+    "note.nikolay:scarf": "Николай подтвердил, что носит жёлтый шарф",
+    "question.nikolay:scarf": "Вы обычно носите жёлтый шарф?",
+    "answer.nikolay:confront": "Ну вот, железная дисциплина и заговорила. Да, ушли примерно в 22:30. Сидели в «Штопоре» до закрытия, потом задремали в тёплой подсобке знакомого возле кафе. Вернулись около 05:40.",
+    "note.nikolay:confront": "Николай подтвердил уход обоих сторожей и возвращение в 05:40",
+    "question.nikolay:confront": "Борис признал, что вы вместе ушли в кафе. Что произошло?",
+    "answer.nikolay:receipt": "Чек в кармане. Борис сказал, что сохранит его для бухгалтерии. Какой именно – не уточнил. Забирайте.",
+    "note.nikolay:receipt": "Получен чек кафе «Штопор»",
+    "question.nikolay:receipt": "Осталось что-нибудь от посещения кафе?",
+    "answer.nikolay:return": "На винном складе был повреждён замок, часть товара исчезла. Борис чуть не поседел на моих глазах, хотя ему уже особо некуда.",
+    "note.nikolay:return": "Сторожа обнаружили настоящую кражу после возвращения",
+    "question.nikolay:return": "Что вы обнаружили, когда вернулись?",
+    "answer.nikolay:staging": "Он уговорил меня ударить его, чтобы история про нападение выглядела убедительно. Глупость, понимаю. Он вспомнил старую драку в «Штопоре» и решил описать одного из тех парней. Я согласился молчать.",
+    "note.nikolay:staging": "Николай подтвердил инсценировку и ложное описание",
+    "question.nikolay:staging": "Почему у Бориса синяк, если вы вернулись после кражи?",
+    "answer.nikolay:camera": "У диспетчерской «Моста» камера смотрит на общий проезд и ворота винного склада. Нина там всю ночь дежурила. У неё память получше моей, особенно в рабочее время.",
+    "note.nikolay:camera": "Камера диспетчерской смотрит на ворота склада",
+    "question.nikolay:camera": "Кто мог видеть настоящий вывоз товара?",
+    "witness.nina.name": "Нина",
+    "witness.nina.surname": "Лебедева",
+    "witness.nina.role": "Диспетчер",
+    "witness.nina.occupation": "Диспетчер кооператива «Мост»",
+    "witness.nina.introduction": "Я веду журнал проезда. Машины могут опаздывать, часы могут врать, а моя ведомость обязана сходиться.",
+    "witness.nina.interviewTitle": "Опрос Нины",
+    "explanation.witness:nina.grounds": "Нина имела доступ к записям движения транспорта.",
+    "explanation.witness:nina.motive": "Личная заинтересованность в краже не установлена.",
+    "explanation.witness:nina.circumstances": "Доступ к документам не доказывает участия в краже.",
+    "explanation.witness:nina.conclusion": "Нина осуждена. Происхождение партии и маршрут похищенного не установлены.",
+    "answer.nina:doing": "Отмечала машины на общей территории. Сижу в диспетчерской через проезд от винного склада. Внутри чужих складов ничего не вижу.",
+    "question.nina:doing": "Чем вы занимались ночью?",
+    "answer.nina:traffic": "Ночью заезжали фургоны. Без записи я не скажу, кто куда направлялся. Номер машины по звуку двигателя не определяю – пока не научилась.",
+    "question.nina:traffic": "Вы заметили что-нибудь необычное?",
+    "answer.nina:system": "Камера общего проезда и журнал шлагбаума. Камера охватывает ворота винного склада, но лица и номера не всегда читаются.",
+    "question.nina:system": "Какие записи у вас есть?",
+    "answer.nina:camera": "Конечно. Я отобрала три последовательных кадра за ночь: человек с тележкой, ящики у ворот и фургон. Вот копия.",
+    "note.nina:camera": "Получены три последовательных кадра",
+    "question.nina:camera": "Сторожа признали, что отсутствовали. Можно проверить запись у ворот?",
+    "answer.nina:clock": "Хорошо, что спросили. Камера после смены настроек спешит на час, но надо проверить по журналу. Я распечатала его и сверку часов.",
+    "note.nina:clock": "Время камеры требует сверки с журналом",
+    "question.nina:clock": "На кадре 02:12. Это точное время?",
+    "answer.nina:verified": "На контрольном снимке диспетчерские часы показывают 01:12, а камера – 02:12. Событие у ворот то же самое. Последний кадр – 01:22 по реальному времени. Проверяйте маршруты именно на эти десять минут.",
+    "note.nina:verified": "Подтверждённое окно вывоза: 01:12–01:22",
+    "question.nina:verified": "Какой интервал подтверждает журнал?",
+    "answer.nina:lot": "В нашем кооперативе есть пункт временного хранения. Дежурный сообщил, что ночью приняли похожие коробки. Раз номер на кадрах совпадает со складской биркой, я запросила карточку приёма. Вот она.",
+    "note.nina:lot": "Запрошена карточка приёма партии",
+    "question.nina:lot": "Куда могли попасть ящики с таким номером партии?",
+    "answer.nina:pass": "В карточке отмечен пропуск «Моста» и партия V-417. Это общий пропуск мастерских, а не именная карточка. Фамилии по нему не установить. Восемнадцать ящиков опечатаны до проверки полиции.",
+    "note.nina:pass": "Партия V-417 принята по общему пропуску кооператива",
+    "question.nina:pass": "Что известно о человеке, сдавшем ящики?",
+    "answer.nina:compare": "Лицо закрыто воротником и повёрнуто от камеры. Номер фургона засвечен. Зато машина, нашивка и тележка различимы. Сравните их с досье и проверенным временем, а не только с профессией.",
+    "question.nina:compare": "Можно ли определить человека по записи?",
+    "evidence.wine-stock.title": "Склад после кражи",
+    "evidence.wine-stock.description": "Снимок пустого стеллажа и повреждённого замка. Владелец передал складскую ведомость вместе с фотографией.",
+    "evidence.wine-stock.ruler": "На снимке нет масштаба. Размер повреждения и расстояния определить нельзя.",
+    "evidence.wine-stock.internet": "По общему виду замка нельзя установить виновного. Номер партии проверяется по складской ведомости.",
+    "evidence.wine-stock.microscope": "Это фотография, а не физический образец. Следы материала по ней не идентифицировать.",
+    "evidence.wine-stock.miss": "Здесь не видно ничего существенного.",
+    "detail.wine:lock.title": "Повреждённый замок",
+    "detail.wine:lock.description": "Замок действительно повреждён. По одному снимку нельзя определить время повреждения или того, кто его причинил.",
+    "detail.wine:stock-label.title": "Партия V-417",
+    "detail.wine:stock-label.description": "В ведомости указаны 18 ящиков партии V-417. На пустой полке сохранилась бирка с тем же номером. Владелец подтвердил недостачу при утренней сверке.",
+    "evidence.wine-receipt.title": "Чек из кафе",
+    "evidence.wine-receipt.description": "Бумажный чек, переданный Николаем после признания.",
+    "evidence.wine-receipt.ruler": "Чек стандартной ширины. Размер бумаги ничего не говорит о посетителях.",
+    "evidence.wine-receipt.internet": "Справочник заведений подтверждает адрес «Штопора» неподалёку. Чек сам по себе не подтверждает личность покупателя.",
+    "evidence.wine-receipt.microscope": "Термопечать читается. По бумаге без дополнительного исследования нельзя установить, кто её держал.",
+    "evidence.wine-receipt.miss": "Здесь не видно ничего существенного.",
+    "detail.wine:receipt-time.title": "Чек от 17 ноября",
+    "detail.wine:receipt-time.description": "Время покупки 22:44. В чеке два горячих блюда и два напитка; имён покупателей нет. Это согласуется с признаниями, но не заменяет проверку личности.",
+    "evidence.wine-camera.title": "Кадры общего проезда",
+    "evidence.wine-camera.description": "Три последовательных кадра у ворот винного склада. Лицо и регистрационный номер не читаются.",
+    "evidence.wine-camera.ruler": "Кадры сняты под углом, без эталонного масштаба. Рост человека и размеры колёс надёжно не измерить.",
+    "evidence.wine-camera.internet": "Цвет двери и форма тележки встречаются у нескольких моделей. Совпадение не позволяет установить владельца.",
+    "evidence.wine-camera.microscope": "При увеличении видны пиксели. Восстановить лицо или номер, которого нет в исходных данных, невозможно.",
+    "evidence.wine-camera.miss": "Здесь не видно ничего существенного.",
+    "detail.wine:camera-patch.title": "Зелёная нашивка",
+    "detail.wine:camera-patch.description": "На тёмно-синей рабочей куртке видна прямоугольная зелёная нашивка без читаемых букв. Пол человека по кадру не устанавливается.",
+    "detail.wine:camera-cart.title": "Тележка с оранжевыми ступицами",
+    "detail.wine:camera-cart.description": "На грузовой тележке различимы две оранжевые ступицы. Такой инвентарь имеется у нескольких работников территории.",
+    "detail.wine:camera-crate.title": "Номер партии на ящиках",
+    "detail.wine:camera-crate.description": "На этикетке крупным шрифтом читается V-417. Последовательные кадры связывают ящики у ворот с человеком, тележкой и фургоном.",
+    "detail.wine:camera-van.title": "Двухцветная задняя дверь",
+    "detail.wine:camera-van.description": "Фургон белый, правая задняя дверь серая. На кадрах указано 02:12–02:22, но часы ещё не сверены.",
+    "evidence.wine-gate-log.title": "Журнал проезда и сверка часов",
+    "evidence.wine-gate-log.description": "Распечатка диспетчера: контрольный кадр и запись того же события в журнале.",
+    "evidence.wine-gate-log.ruler": "Размеры листа не имеют отношения к времени события.",
+    "evidence.wine-gate-log.internet": "Часовой пояс здесь один. Требуется сравнить местные часы на двух записях, а не искать разницу в интернете.",
+    "evidence.wine-gate-log.microscope": "Мелкий печатный текст уже читается лупой. Микроскоп не подтвердит точность часов.",
+    "evidence.wine-gate-log.miss": "Здесь не видно ничего существенного.",
+    "detail.wine:clock-offset.title": "Камера спешит на час",
+    "detail.wine:clock-offset.description": "Контрольный кадр фиксирует одно и то же событие: часы диспетчера 01:12, метка камеры 02:12. Последний кадр 02:22 соответствует 01:22.",
+    "evidence.wine-depot.title": "Карточка приёма товара",
+    "evidence.wine-depot.description": "Копия карточки временного хранения и фотография опечатанных ящиков.",
+    "evidence.wine-depot.ruler": "Масштаба нет; размеры упаковки не доказывают её принадлежность.",
+    "evidence.wine-depot.internet": "Поиск по названию кооператива полезен после обнаружения отметки пропуска на карточке.",
+    "evidence.wine-depot.microscope": "Доступна копия документа и фотография. Почерк или отпечатки по этим материалам не идентифицировать.",
+    "evidence.wine-depot.miss": "Здесь не видно ничего существенного.",
+    "detail.wine:depot-batch.title": "Принята та же партия",
+    "detail.wine:depot-batch.description": "18 ноября в 01:48 приняты 18 ящиков V-417. Номера на упаковке совпадают со складской ведомостью. Товар оставлен под охраной до процессуальной проверки.",
+    "detail.wine:depot-pass.title": "Общий пропуск «Моста»",
+    "detail.wine:depot-pass.description": "Справочник кооператива подтверждает: такой пропуск выдаётся мастерским и может использоваться несколькими допущенными сотрудниками. Имя предъявителя не зафиксировано.",
+    "detail.wine:depot-pass.analysis.preview": "На карточке приёма стоит знак «Мост». Что означает эта отметка?",
+    "detail.wine:depot-pass.analysis.details.0": "Общий пропуск мастерской",
+    "detail.wine:depot-pass.analysis.details.1": "Не именной документ",
+    "detail.wine:depot-pass.previewTitle": "Нужно уточнить: Общий пропуск «Моста»",
+    "answer.boris:receipt": "Потому что в журнале дежурств я написал, что был на месте. Чек, конечно, не с моим именем. Но Николай всё подтвердил, и я уже признался, что уходил.",
+    "question.boris:receipt": "Чек из кафе подтверждает время покупки. Зачем вы скрыли этот визит?",
+    "person.roman-burov.occupation": "Монтажник (по последней анкете)",
+    "person.roman-burov.biography": "Раньше работал монтажником, увлекался ремонтом старых мопедов. В местных кафе его знали как человека с громким голосом и коротким терпением.",
+    "person.roman-burov.details.0": "Рост 185 см",
+    "person.roman-burov.details.1": "Размер обуви 43–44",
+    "person.roman-burov.details.2": "Крепкое",
+    "person.roman-burov.details.3": "Нет видимых татуировок. Шрам над левой бровью.",
+    "person.roman-burov.personality": "Прямолинейный, вспыльчивый.",
+    "person.roman-burov.inventory": "Архивная анкета: рабочая куртка без зелёной нашивки, личного фургона и грузовой тележки не зарегистрировано. Актуальное местонахождение не проверено.",
+    "person.roman-burov.name": "Роман Буров",
+    "person.roman-burov.surname": "Буров",
+    "explanation.roman-burov.grounds": "Следствие опиралось на описание внешности, данное заявителем.",
+    "explanation.roman-burov.motive": "Не установлен.",
+    "explanation.roman-burov.circumstances": "Официальная справка подтверждает непрерывное нахождение Бурова в заключении в ночь происшествия.",
+    "explanation.roman-burov.conclusion": "Обвинение невозможно предъявить по данному эпизоду. Проверка не завершена.",
+    "person.ilya-serov.occupation": "Мастер по ремонту оборудования",
+    "person.ilya-serov.biography": "Ремонтирует складское оборудование в мастерской кооператива «Мост». В прошлом работал комплектовщиком. Собирает старые радиоприёмники, по выходным помогает сестре с ремонтом дома.",
+    "person.ilya-serov.details.0": "Рост 178 см",
+    "person.ilya-serov.details.1": "Размер обуви 42–43",
+    "person.ilya-serov.details.2": "Среднее",
+    "person.ilya-serov.details.3": "Нет",
+    "person.ilya-serov.personality": "Спокойный, обстоятельный, любит доводить начатое до конца.",
+    "person.ilya-serov.inventory": "Допущен к общему белому фургону с серой правой задней дверью. Пользуется тёмно-синей курткой с зелёной прямоугольной нашивкой и тележкой с оранжевыми ступицами. Имеет доступ к пропуску «Моста». Утверждает, что ночью был дома один; независимого подтверждения на 01:12–01:22 нет.",
+    "person.ilya-serov.name": "Илья Серов",
+    "person.ilya-serov.surname": "Серов",
+    "person.vera-melnik.occupation": "Мастер по обивке мебели",
+    "person.vera-melnik.biography": "Владеет небольшой мастерской в «Мосте». Перетягивает старые кресла, коллекционирует пуговицы и выращивает фиалки.",
+    "person.vera-melnik.details.0": "Рост 169 см",
+    "person.vera-melnik.details.1": "Размер обуви 38–39",
+    "person.vera-melnik.details.2": "Среднее",
+    "person.vera-melnik.details.3": "Небольшая веточка на правом запястье.",
+    "person.vera-melnik.personality": "Практичная, обладает сухим юмором.",
+    "person.vera-melnik.inventory": "Ездит на бордовом фургоне, доступа к общему белому фургону не зарегистрировано. Есть тёмно-синяя куртка с зелёной нашивкой, тележка с оранжевыми ступицами и общий пропуск. Говорит, что после полуночи была одна в мастерской; подтверждения нет.",
+    "person.vera-melnik.name": "Вера Мельник",
+    "person.vera-melnik.surname": "Мельник",
+    "explanation.vera-melnik.grounds": "Вера работает на территории кооператива и имеет доступ к складскому оборудованию.",
+    "explanation.vera-melnik.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.vera-melnik.circumstances": "Связь Веры с транспортом, использованным при краже, не получила достаточного подтверждения.",
+    "explanation.vera-melnik.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.anton-zorin.occupation": "Слесарь",
+    "person.anton-zorin.biography": "Работает в ремонтном боксе «Моста», любит походы и рыбалку. Из любой неисправности делает спор на шоколадку.",
+    "person.anton-zorin.details.0": "Рост 183 см",
+    "person.anton-zorin.details.1": "Размер обуви 43–44",
+    "person.anton-zorin.details.2": "Спортивное",
+    "person.anton-zorin.details.3": "Нет",
+    "person.anton-zorin.personality": "Азартный, добродушный.",
+    "person.anton-zorin.inventory": "Допущен к общему белому фургону с серой правой дверью; тележка с оранжевыми ступицами и общий пропуск доступны. Рабочая куртка серая, с синей круглой эмблемой; по выданному комплекту зелёной нашивки нет. Время 01:12–01:22 не подтверждено свидетелями.",
+    "person.anton-zorin.name": "Антон Зорин",
+    "person.anton-zorin.surname": "Зорин",
+    "explanation.anton-zorin.grounds": "Антон обслуживает ремонтный бокс и пользуется служебным транспортом.",
+    "explanation.anton-zorin.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.anton-zorin.circumstances": "Известный рабочий комплект Антона не был должным образом сопоставлен с материалами дела.",
+    "explanation.anton-zorin.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.oksana-grin.occupation": "Логист",
+    "person.oksana-grin.biography": "Координирует доставки для мастерских, увлекается керамикой. На рабочем столе держит чашку с надписью «Без паники».",
+    "person.oksana-grin.details.0": "Рост 174 см",
+    "person.oksana-grin.details.1": "Размер обуви 39–40",
+    "person.oksana-grin.details.2": "Стройное",
+    "person.oksana-grin.details.3": "Нет",
+    "person.oksana-grin.personality": "Собранная, говорит быстро и по существу.",
+    "person.oksana-grin.inventory": "Допущена к общему белому фургону с серой правой задней дверью. Носит тёмно-синюю куртку с зелёной нашивкой. Её тележка со сплошными чёрными колёсами; выдача другой не зарегистрирована. Общий пропуск есть. Ночью работала одна с документами, точное место не подтверждено.",
+    "person.oksana-grin.name": "Оксана Грин",
+    "person.oksana-grin.surname": "Грин",
+    "explanation.oksana-grin.grounds": "Оксана занимается доставками и знакома с движением грузов на территории.",
+    "explanation.oksana-grin.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.oksana-grin.circumstances": "Принадлежность грузового инвентаря не удалось установить с достаточной уверенностью.",
+    "explanation.oksana-grin.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.vadim-kruglov.occupation": "Выездной техник",
+    "person.vadim-kruglov.biography": "Обслуживает оборудование кооператива на выездах. Женат, по выходным чинит дачную теплицу и слушает старые концерты.",
+    "person.vadim-kruglov.details.0": "Рост 186 см",
+    "person.vadim-kruglov.details.1": "Размер обуви 44–45",
+    "person.vadim-kruglov.details.2": "Плотное",
+    "person.vadim-kruglov.details.3": "Нет",
+    "person.vadim-kruglov.personality": "Педантичный, не любит опаздывать.",
+    "person.vadim-kruglov.inventory": "Допущен к общему белому фургону с серой правой задней дверью, куртка с зелёной нашивкой, тележка с оранжевыми ступицами и общий пропуск имеются. В 01:05–01:40 был на аварийном вызове в другом районе, куда приехал на другой служебной машине. Присутствие подтверждают акт, камера проходной и дежурный.",
+    "person.vadim-kruglov.name": "Вадим Круглов",
+    "person.vadim-kruglov.surname": "Круглов",
+    "explanation.vadim-kruglov.grounds": "Вадим имеет доступ к оборудованию и транспорту кооператива.",
+    "explanation.vadim-kruglov.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.vadim-kruglov.circumstances": "В материалах дела остались противоречия с документами о его ночном выезде.",
+    "explanation.vadim-kruglov.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.ruslan-azimov.occupation": "Водитель подрядчика",
+    "person.ruslan-azimov.biography": "Развозит материалы по заказам независимой транспортной фирмы. В свободное время бегает и собирает настольные игры.",
+    "person.ruslan-azimov.details.0": "Рост 180 см",
+    "person.ruslan-azimov.details.1": "Размер обуви 42–43",
+    "person.ruslan-azimov.details.2": "Спортивное",
+    "person.ruslan-azimov.details.3": "Нет",
+    "person.ruslan-azimov.personality": "Вежливый, любит точные договорённости.",
+    "person.ruslan-azimov.inventory": "Допущен к общему белому фургону с серой правой дверью как водитель подрядчика. Есть тёмно-синяя куртка с зелёной нашивкой и тележка с оранжевыми ступицами. Обслуживает внешние доставки, действующего пропуска «Моста» для пункта приёма нет. С 00:50 до 02:00 находился вне подтверждённого маршрута.",
+    "person.ruslan-azimov.name": "Руслан Азимов",
+    "person.ruslan-azimov.surname": "Азимов",
+    "explanation.ruslan-azimov.grounds": "Руслан работает водителем подрядчика и регулярно бывает на складской территории.",
+    "explanation.ruslan-azimov.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.ruslan-azimov.circumstances": "Независимые сведения о доступе Руслана к пункту приёма остались недостаточными.",
+    "explanation.ruslan-azimov.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.pavel-sneg.occupation": "Электрик",
+    "person.pavel-sneg.biography": "Ремонтирует освещение на промышленных объектах. На досуге ловит рыбу и восстанавливает старые часы.",
+    "person.pavel-sneg.details.0": "Рост 176 см",
+    "person.pavel-sneg.details.1": "Размер обуви 41–42",
+    "person.pavel-sneg.details.2": "Сухощавое",
+    "person.pavel-sneg.details.3": "Нет",
+    "person.pavel-sneg.personality": "Немногословный, любит порядок.",
+    "person.pavel-sneg.inventory": "Рабочая куртка тёмно-синяя с зелёной нашивкой. Ездит на синем универсале, использует тележку с чёрными колёсами. Есть пропуск «Моста». В 01:12–01:22 находился в круглосуточном сервисе; отметки и видео подтверждены.",
+    "person.pavel-sneg.name": "Павел Снегирёв",
+    "person.pavel-sneg.surname": "Снегирёв",
+    "explanation.pavel-sneg.grounds": "Павел обслуживает местные промышленные объекты.",
+    "explanation.pavel-sneg.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.pavel-sneg.circumstances": "Документы о ночном маршруте Павла и сведения о транспорте не получили надлежащей оценки.",
+    "explanation.pavel-sneg.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.arkady-lunin.occupation": "Владелец кафе",
+    "person.arkady-lunin.biography": "Держит кафе «Штопор». Собирает старые меню и любит рассказывать, что лучшие истории начинаются после закрытия.",
+    "person.arkady-lunin.details.0": "Рост 172 см",
+    "person.arkady-lunin.details.1": "Размер обуви 41–42",
+    "person.arkady-lunin.details.2": "Плотное",
+    "person.arkady-lunin.details.3": "Нет",
+    "person.arkady-lunin.personality": "Общительный, склонен преувеличивать.",
+    "person.arkady-lunin.inventory": "Для закупок пользуется тележкой с оранжевыми ступицами и иногда берёт общий белый фургон с серой правой дверью по договору с подрядчиком. Куртка коричневая. Пропуска «Моста» нет. После полуночи, по его словам, был один в кафе; местонахождение не проверено.",
+    "person.arkady-lunin.name": "Аркадий Лунин",
+    "person.arkady-lunin.surname": "Лунин",
+    "explanation.arkady-lunin.grounds": "Аркадий ведёт бизнес неподалёку и располагает собственным транспортом.",
+    "explanation.arkady-lunin.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.arkady-lunin.circumstances": "Работа кафе неподалёку и наличие транспорта не доказывают причастность к краже.",
+    "explanation.arkady-lunin.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.yana-sokol.occupation": "Фотограф",
+    "person.yana-sokol.biography": "Снимает каталоги для местных предприятий, арендует студию в «Мосте». Коллекционирует плёночные камеры.",
+    "person.yana-sokol.details.0": "Рост 167 см",
+    "person.yana-sokol.details.1": "Размер обуви 37–38",
+    "person.yana-sokol.details.2": "Стройное",
+    "person.yana-sokol.details.3": "Маленькая звезда на правом предплечье.",
+    "person.yana-sokol.personality": "Любопытная, наблюдательная.",
+    "person.yana-sokol.inventory": "Есть общий пропуск мастерских и тёмно-синяя куртка с зелёной нашивкой. Передвигается на велосипеде, возит аппаратуру на складной тележке с чёрными колёсами. Ночью обрабатывала снимки дома одна; время не подтверждено.",
+    "person.yana-sokol.name": "Яна Соколова",
+    "person.yana-sokol.surname": "Соколова",
+    "explanation.yana-sokol.grounds": "Яна арендует помещение на территории кооператива.",
+    "explanation.yana-sokol.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.yana-sokol.circumstances": "Не установлено, что Яна пользовалась подходящим транспортом в ночь происшествия.",
+    "explanation.yana-sokol.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.leonid-barin.occupation": "Столяр",
+    "person.leonid-barin.biography": "Работает в семейной столярной мастерской. Выращивает томаты, любит рассказывать о сортах древесины так, будто это его родственники.",
+    "person.leonid-barin.details.0": "Рост 181 см",
+    "person.leonid-barin.details.1": "Размер обуви 43–44",
+    "person.leonid-barin.details.2": "Сухощавое",
+    "person.leonid-barin.details.3": "Нет",
+    "person.leonid-barin.personality": "Спокойный, обстоятельный.",
+    "person.leonid-barin.inventory": "Тележка с оранжевыми ступицами и пропуск «Моста» имеются. Фургон жёлтый, куртка песочная без нашивки. На ночь оставался в мастерской один; независимого алиби нет.",
+    "person.leonid-barin.name": "Леонид Баринов",
+    "person.leonid-barin.surname": "Баринов",
+    "explanation.leonid-barin.grounds": "Леонид работает в местной мастерской и имеет грузовой инвентарь.",
+    "explanation.leonid-barin.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.leonid-barin.circumstances": "Совпадение части сведений об инвентаре не подтверждает личность человека на записи.",
+    "explanation.leonid-barin.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "person.mikhail-drozd.occupation": "Грузчик",
+    "person.mikhail-drozd.biography": "Работает по сменам в упаковочном складе, играет на бас-гитаре. Собирает виниловые пластинки.",
+    "person.mikhail-drozd.details.0": "Рост 190 см",
+    "person.mikhail-drozd.details.1": "Размер обуви 45–46",
+    "person.mikhail-drozd.details.2": "Крепкое",
+    "person.mikhail-drozd.details.3": "Геометрическая татуировка на правом предплечье.",
+    "person.mikhail-drozd.personality": "Сдержанный, аккуратный.",
+    "person.mikhail-drozd.inventory": "Есть тёмно-синяя куртка с зелёной нашивкой и тележка с оранжевыми ступицами. Машины нет, пропуск «Моста» не выдавался. В 01:12–01:22 был в рейсовом автобусе: билет и салонная запись подтверждены.",
+    "person.mikhail-drozd.name": "Михаил Дроздов",
+    "person.mikhail-drozd.surname": "Дроздов",
+    "explanation.mikhail-drozd.grounds": "Михаил работает грузчиком в соседнем складском комплексе.",
+    "explanation.mikhail-drozd.motive": "Достоверный мотив кражи не установлен.",
+    "explanation.mikhail-drozd.circumstances": "Документы о ночном перемещении Михаила не были должным образом учтены.",
+    "explanation.mikhail-drozd.conclusion": "Суд вынес обвинительный приговор. Причастность осуждённого осталась недостаточно обоснованной.",
+    "wrongExplanation": "Причастность выбранного человека к краже не получила достаточного подтверждения. Дело закрыто ошибочным обвинением.",
+    "accusation.requirements": "Сначала проверьте противоречие в показаниях Бориса. Дело о краже пока не готово к обвинению.",
+    "retrospective.boris:build": "Рост и телосложение я описал по памяти о Бурове. Настоящего вора не видел.",
+    "retrospective.boris:light": "Фонарь действительно есть. Только никакого нападавшего я под ним не видел.",
+    "retrospective.boris:smell": "В кафе выпили. Я уже признался, что уходил. По запаху, конечно, точное время не определишь.",
+    "retrospective.nikolay:saw": "В момент кражи нас обоих не было на складах. Я действительно не видел вора."
+  },
+  "en": {
+    "title": "A Bitter Aftertaste",
+    "difficulty": "Hard",
+    "description": "A night-time theft disrupts the quiet warehouse district. There is more to this story than first meets the eye.",
+    "briefing": "A wine warehouse guard contacted the police this morning. He says he was attacked overnight and some stock disappeared. The owner has filed a theft report. Establish what happened and identify the culprit.",
+    "when": "18 November, 06:20",
+    "where": "Old Vine wine warehouse",
+    "explanation.ilya-serov.grounds": "Camera footage and the gate log linked the theft to a van with a grey rear door, a jacket with a green patch and a cart with orange hubs. Serov could have been at the warehouse at the relevant time and held a Bridge cooperative pass. Batch V-417 was recorded at the depot.",
+    "explanation.ilya-serov.motive": "Serov intended to sell the stolen stock to cover overdue workshop rent.",
+    "explanation.ilya-serov.circumstances": "The guards abandoned their posts and invented an attack, describing men from an old fight who were in custody. The damaged lock and missing stock were real. The camera clock was one hour fast.",
+    "explanation.ilya-serov.conclusion": "After arrest, Serov admitted the theft. Following ownership verification, all 18 cases from batch V-417 were returned to the owner. The false statements and staged injury were referred for separate investigation.",
+    "facts.grey-door.label": "White van with a grey right rear door",
+    "facts.green-patch.label": "Navy work jacket with a rectangular green patch",
+    "facts.orange-hubs.label": "Cargo cart with orange wheel hubs",
+    "facts.night-window.label": "Whereabouts at 01:12–01:22 do not rule out presence at the warehouse",
+    "facts.bridge-pass.label": "Access to a Bridge cooperative pass",
+    "hobbies.repair.label": "Repairs equipment",
+    "hobbies.fishing.label": "Fishing",
+    "hobbies.coffee-lover.label": "Likes coffee",
+    "hobbies.collector.label": "Collecting",
+    "hobbies.music.label": "Music",
+    "hobbies.gardening.label": "Gardening",
+    "check.custody.title": "Custody verification",
+    "check.custody.description": "Roman Burov and Gleb Kotov have been in custody since 18 May following a fight at the Corkscrew café. Both remained in custody throughout 17–18 November; no departures were recorded. Roman could not have taken part in the theft.",
+    "witness.boris.name": "Boris",
+    "witness.boris.surname": "Klimov",
+    "witness.boris.role": "Guard",
+    "witness.boris.occupation": "Wine warehouse guard",
+    "witness.boris.introduction": "So much for honest work! A night on duty, and by morning no stock, no peace, and a swollen eye.",
+    "witness.boris.interviewTitle": "Interview: Boris",
+    "explanation.witness:boris.grounds": "Boris was responsible for security and gave contradictory statements.",
+    "explanation.witness:boris.motive": "Fear of dismissal explains the lie, not the theft.",
+    "explanation.witness:boris.circumstances": "No link between Boris and the removal of batch V-417 was established.",
+    "explanation.witness:boris.conclusion": "Boris is convicted. The removal of the stock remains unexplained.",
+    "answer.boris:attack": "Around one in the morning I heard a noise. I stepped outside and saw a big fellow. He hit me. When I came to, the cases were gone.",
+    "note.boris:attack": "Reported attack around 01:00",
+    "question.boris:attack": "Tell me what happened.",
+    "answer.boris:duty": "On duty, of course. Ten at night to six in the morning. Never left, not for a minute. Iron discipline.",
+    "note.boris:duty": "Claims to have stayed on duty all night",
+    "question.boris:duty": "Where were you overnight?",
+    "answer.boris:missing": "Eighteen cases of wine. The owner has checked the invoice. I wish I could forget those cases as easily as they forgot about me.",
+    "note.boris:missing": "18 cases missing",
+    "question.boris:missing": "What is missing?",
+    "answer.boris:face": "Of course. Shaved head, short reddish beard, a noticeable scar above the left eyebrow. Wide face, slightly crooked nose.",
+    "note.boris:face": "Boris’s description: shaved head, reddish beard, scar above left eyebrow",
+    "question.boris:face": "Did you remember the attacker’s face?",
+    "answer.boris:build": "About 185 centimetres. Very broad shoulders, short neck. Around forty, perhaps a little younger.",
+    "note.boris:build": "Boris’s description: about 185 cm, broad build, around 40",
+    "question.boris:build": "How tall and heavily built was he?",
+    "answer.boris:light": "The light over the entrance was on. I could pick that charming face out of a thousand.",
+    "question.boris:light": "How did you see him so clearly?",
+    "answer.boris:prison": "In custody? Well... then someone who looked very similar. I hardly asked for his passport.",
+    "note.boris:prison": "Description contradicts custody record",
+    "question.boris:prison": "Burov is in custody. Who did you really see?",
+    "answer.boris:smell": "Probably the uniform. It is a wine warehouse, not a library.",
+    "note.boris:smell": "Smell of alcohol; time of consumption unknown",
+    "question.boris:smell": "Have you been drinking?",
+    "answer.boris:left": "Fine. I stepped out. Nikolai invited me to the café. We returned towards morning. I thought nothing would happen. But I did not invent the man who hit me!",
+    "note.boris:left": "Admitted leaving his post with Nikolai",
+    "question.boris:left": "Fedot saw you leaving with Nikolai. Why conceal that?",
+    "answer.boris:confess": "Yes, I lied. When we returned, the lock was damaged and the stock was gone. We feared dismissal and being made to pay. I remembered Burov and his friend Kotov from that fight six months ago. Nikolai went along and gave me a bruise. I didn’t know they were in prison.",
+    "note.boris:confess": "Attack invented; description borrowed from an old fight",
+    "question.boris:confess": "Nikolai told us about the staging. Why describe Burov?",
+    "answer.boris:return": "We got back around 05:40. Not the entire warehouse, just one row was empty. The owner arrived at six, and at 06:20 I was talking to police.",
+    "note.boris:return": "Loss discovered around 05:40",
+    "question.boris:return": "When did you discover the loss?",
+    "witness.fedot.name": "Fedot",
+    "witness.fedot.surname": "Malinin",
+    "witness.fedot.role": "Eyewitness",
+    "witness.fedot.occupation": "No fixed address",
+    "witness.fedot.introduction": "It is quiet here at night, apart from trucks and people loudly promising not to drink tomorrow.",
+    "witness.fedot.interviewTitle": "Interview: Fedot",
+    "explanation.witness:fedot.grounds": "Fedot was nearby and saw passers-by.",
+    "explanation.witness:fedot.motive": "No theft motive was established.",
+    "explanation.witness:fedot.circumstances": "Being on the street does not establish involvement in moving the stock.",
+    "explanation.witness:fedot.conclusion": "Fedot is convicted; no evidence that he removed the stock is obtained.",
+    "answer.fedot:saw": "Someone walked away from the warehouse late in the evening. Lost sight of them at the corner. Plenty of people walk here, even those with nowhere to go.",
+    "note.fedot:saw": "Someone left the warehouse area late in the evening",
+    "question.fedot:saw": "Did you notice anything last night?",
+    "answer.fedot:place": "Under the bus stop shelter, opposite the driveway. You can see the gate, not inside the warehouse.",
+    "question.fedot:place": "Where were you?",
+    "answer.fedot:noise": "After midnight an engine hummed, then metal rattled. Every truck here sounds like it is about to fall apart.",
+    "note.fedot:noise": "Engine and metal rattle overnight; source unknown",
+    "question.fedot:noise": "Did you hear anything unusual?",
+    "answer.fedot:time": "Around half past ten. The last bus had just passed at 22:35. They appeared a minute or two later.",
+    "note.fedot:time": "Two people left around 22:36–22:40",
+    "question.fedot:time": "When exactly did they walk past?",
+    "answer.fedot:count": "Two. One walked ahead, the other wore a yellow scarf. They argued over who would pay. Apparently the louder one won.",
+    "note.fedot:count": "Two passers-by; second wore a yellow scarf",
+    "question.fedot:count": "Was there more than one person?",
+    "answer.fedot:recognize": "I did not want to make accusations about people I know. But since you ask: the first was Boris; I hear his voice every evening. The second was Nikolai in the yellow scarf he has worn all autumn. They even shouted that they were heading to the Corkscrew.",
+    "note.fedot:recognize": "Fedot identified both guards by voice and familiar scarf",
+    "question.fedot:recognize": "Boris says he never left. Can you identify them?",
+    "answer.fedot:van": "No. Headlights flashed from the road and then I dozed off. If I saw everything, I would be working in television by now.",
+    "question.fedot:van": "Did you see the vehicle you heard?",
+    "answer.fedot:stranger": "No. I can only vouch for the two men walking that evening. I won’t invent a detective story for you.",
+    "question.fedot:stranger": "Did you see who took the stock?",
+    "witness.nikolay.name": "Nikolai",
+    "witness.nikolay.surname": "Ryabov",
+    "witness.nikolay.role": "Neighbouring guard",
+    "witness.nikolay.occupation": "Packaging warehouse guard",
+    "witness.nikolay.introduction": "Everything is in place at ours. I sympathise with the neighbours, but I am not responsible for someone else’s boxes.",
+    "witness.nikolay.interviewTitle": "Interview: Nikolai",
+    "explanation.witness:nikolay.grounds": "Nikolai helped conceal the absence from duty.",
+    "explanation.witness:nikolay.motive": "Fear of losing his job explains the staging.",
+    "explanation.witness:nikolay.circumstances": "No link to the movement of the stolen batch was established.",
+    "explanation.witness:nikolay.conclusion": "Nikolai is convicted; the theft remains unexplained.",
+    "answer.nikolay:saw": "No. We have a high fence and enough work of our own. I saw nothing.",
+    "note.nikolay:saw": "Nikolai claims to have seen nothing",
+    "question.nikolay:saw": "Did you notice anything suspicious?",
+    "answer.nikolay:duty": "Of course. Where else? A night shift is no holiday.",
+    "note.nikolay:duty": "Claims to have remained on duty all night",
+    "question.nikolay:duty": "Were you at your warehouse all night?",
+    "answer.nikolay:relationship": "We have worked next to each other for five years. Sometimes we talk when we aren’t asleep... I mean, when there is a free minute.",
+    "question.nikolay:relationship": "Do you know Boris well?",
+    "answer.nikolay:scarf": "My daughter gave it to me. Says it helps her see where I have wandered off to.",
+    "note.nikolay:scarf": "Nikolai confirmed wearing a yellow scarf",
+    "question.nikolay:scarf": "Do you usually wear a yellow scarf?",
+    "answer.nikolay:confront": "So much for iron discipline. Yes, we left around 22:30. Sat at the Corkscrew until closing, then dozed in a friend’s warm back room near the café. Returned around 05:40.",
+    "note.nikolay:confront": "Nikolai confirmed both guards left and returned at 05:40",
+    "question.nikolay:confront": "Boris admitted you went to the café together. What happened?",
+    "answer.nikolay:receipt": "A receipt in my pocket. Boris said he would keep it for accounting. Did not specify which accounting department. Take it.",
+    "note.nikolay:receipt": "Corkscrew café receipt obtained",
+    "question.nikolay:receipt": "Do you have anything from the café visit?",
+    "answer.nikolay:return": "The wine warehouse lock was damaged and stock was missing. Boris nearly went grey before my eyes, though there was not much left to turn.",
+    "note.nikolay:return": "Guards discovered a real theft after returning",
+    "question.nikolay:return": "What did you find on returning?",
+    "answer.nikolay:staging": "He talked me into hitting him so the attack story would look convincing. Stupid, I know. He remembered an old fight at the Corkscrew and decided to describe one of those men. I agreed to keep quiet.",
+    "note.nikolay:staging": "Nikolai confirmed the staged injury and false description",
+    "question.nikolay:staging": "Why does Boris have a bruise if you returned after the theft?",
+    "answer.nikolay:camera": "The Bridge dispatch office has a camera facing the shared driveway and wine warehouse gate. Nina was on duty all night. Her memory is better than mine, especially during working hours.",
+    "note.nikolay:camera": "Dispatch camera faces warehouse gate",
+    "question.nikolay:camera": "Who might have seen the actual removal?",
+    "witness.nina.name": "Nina",
+    "witness.nina.surname": "Lebedeva",
+    "witness.nina.role": "Dispatcher",
+    "witness.nina.occupation": "Bridge cooperative dispatcher",
+    "witness.nina.introduction": "I keep the gate log. Trucks can be late, clocks can lie, but my register has to balance.",
+    "witness.nina.interviewTitle": "Interview: Nina",
+    "explanation.witness:nina.grounds": "Nina had access to traffic records.",
+    "explanation.witness:nina.motive": "No personal interest in the theft was established.",
+    "explanation.witness:nina.circumstances": "Access to documents does not prove participation in the theft.",
+    "explanation.witness:nina.conclusion": "Nina is convicted. The origin and route of the stolen stock remain unresolved.",
+    "answer.nina:doing": "Logging vehicles on the shared grounds. My office is across the driveway from the wine warehouse. I cannot see inside other warehouses.",
+    "question.nina:doing": "What were you doing overnight?",
+    "answer.nina:traffic": "Vans came in during the night. Without records I cannot say where they went. I have not yet learned to identify number plates by engine sound.",
+    "question.nina:traffic": "Did you notice anything unusual?",
+    "answer.nina:system": "A shared driveway camera and barrier log. The camera covers the wine warehouse gate, but faces and plates are not always readable.",
+    "question.nina:system": "What records do you have?",
+    "answer.nina:camera": "Of course. I selected three consecutive frames from the night: a person with a cart, cases at the gate and a van. Here is a copy.",
+    "note.nina:camera": "Three consecutive camera frames obtained",
+    "question.nina:camera": "The guards admitted being absent. Can we check the gate footage?",
+    "answer.nina:clock": "Good question. The camera has been one hour fast since its settings changed, but check the log. I printed it and the clock comparison.",
+    "note.nina:clock": "Camera time needs comparison with the gate log",
+    "question.nina:clock": "The frame says 02:12. Is that correct?",
+    "answer.nina:verified": "In the reference image the dispatch clock shows 01:12 and the camera 02:12. It is the same gate event. The last frame is 01:22 in real time. Check routes for those ten minutes.",
+    "note.nina:verified": "Verified removal window: 01:12–01:22",
+    "question.nina:verified": "What interval does the log confirm?",
+    "answer.nina:lot": "Our cooperative has a temporary storage depot. The attendant reported similar boxes arriving overnight. Since the number in the frames matches the shelf label, I requested the intake card. Here it is.",
+    "note.nina:lot": "Batch intake card requested",
+    "question.nina:lot": "Where might cases with this batch number have gone?",
+    "answer.nina:pass": "The intake card records a Bridge pass and batch V-417. It is a shared workshop pass, not a personal card. It cannot identify a name. The eighteen cases are sealed pending police checks.",
+    "note.nina:pass": "Batch V-417 received under a shared cooperative pass",
+    "question.nina:pass": "What do we know about the person who deposited the cases?",
+    "answer.nina:compare": "Their face is turned away and obscured by the collar. The van’s plate is overexposed. The vehicle, patch and cart are visible. Compare those with the files and verified time, not just occupation.",
+    "question.nina:compare": "Can the person be identified from the footage?",
+    "evidence.wine-stock.title": "Warehouse after theft",
+    "evidence.wine-stock.description": "Photo of an empty rack and damaged lock. The owner supplied a stock sheet alongside it.",
+    "evidence.wine-stock.ruler": "No scale is present. Damage dimensions and distances cannot be measured.",
+    "evidence.wine-stock.internet": "The appearance of the lock cannot identify a culprit. The batch number is checked against the stock sheet.",
+    "evidence.wine-stock.microscope": "This is a photograph, not a physical sample. Material traces cannot be identified from it.",
+    "evidence.wine-stock.miss": "Nothing significant is visible here.",
+    "detail.wine:lock.title": "Damaged lock",
+    "detail.wine:lock.description": "The lock is genuinely damaged. The photo alone cannot establish when or by whom.",
+    "detail.wine:stock-label.title": "Batch V-417",
+    "detail.wine:stock-label.description": "The stock sheet lists 18 cases of batch V-417. The empty shelf retains a matching label. The owner confirmed the shortage during the morning count.",
+    "evidence.wine-receipt.title": "Café receipt",
+    "evidence.wine-receipt.description": "Paper receipt handed over by Nikolai after his admission.",
+    "evidence.wine-receipt.ruler": "A standard-width receipt. Its size tells us nothing about the visitors.",
+    "evidence.wine-receipt.internet": "The business directory confirms the nearby Corkscrew address. A receipt alone cannot establish the purchaser’s identity.",
+    "evidence.wine-receipt.microscope": "The thermal print is legible. The paper alone cannot identify who handled it.",
+    "evidence.wine-receipt.miss": "Nothing significant is visible here.",
+    "detail.wine:receipt-time.title": "Receipt dated 17 November",
+    "detail.wine:receipt-time.description": "Purchase time 22:44. Two hot meals and two drinks; no purchaser names. Consistent with the admissions, but not proof of identity.",
+    "evidence.wine-camera.title": "Shared driveway footage",
+    "evidence.wine-camera.description": "Three consecutive frames at the wine warehouse gate. The face and registration plate are unreadable.",
+    "evidence.wine-camera.ruler": "The frames were taken at an angle with no scale. Height and wheel dimensions cannot be reliably measured.",
+    "evidence.wine-camera.internet": "Door colour and cart shape occur on several models. A match cannot establish ownership.",
+    "evidence.wine-camera.microscope": "Magnification reveals pixels. A face or plate absent from the source data cannot be recovered.",
+    "evidence.wine-camera.miss": "Nothing significant is visible here.",
+    "detail.wine:camera-patch.title": "Green patch",
+    "detail.wine:camera-patch.description": "A rectangular green patch is visible on the navy work jacket, with no readable lettering. The person’s gender cannot be determined from the frame.",
+    "detail.wine:camera-cart.title": "Cart with orange hubs",
+    "detail.wine:camera-cart.description": "Two orange wheel hubs are visible on the cargo cart. Several workers on the grounds have similar equipment.",
+    "detail.wine:camera-crate.title": "Batch number on cases",
+    "detail.wine:camera-crate.description": "The label reads V-417 in large print. Consecutive frames link the cases at the gate to the person, cart and van.",
+    "detail.wine:camera-van.title": "Two-tone rear door",
+    "detail.wine:camera-van.description": "The van is white with a grey right rear door. The frames show 02:12–02:22, but the clock has not been verified.",
+    "evidence.wine-gate-log.title": "Gate log and clock comparison",
+    "evidence.wine-gate-log.description": "Dispatcher printout: reference image and log entry for the same event.",
+    "evidence.wine-gate-log.ruler": "The dimensions of the sheet are unrelated to the event time.",
+    "evidence.wine-gate-log.internet": "Both records use the same local time zone. Compare the two local clocks rather than searching online.",
+    "evidence.wine-gate-log.microscope": "The fine print is legible with a magnifier. A microscope cannot verify clock accuracy.",
+    "evidence.wine-gate-log.miss": "Nothing significant is visible here.",
+    "detail.wine:clock-offset.title": "Camera is one hour fast",
+    "detail.wine:clock-offset.description": "The reference image captures the same event: dispatch clock 01:12, camera stamp 02:12. The final frame at 02:22 corresponds to 01:22.",
+    "evidence.wine-depot.title": "Depot intake card",
+    "evidence.wine-depot.description": "Copy of the temporary storage intake card and photo of sealed cases.",
+    "evidence.wine-depot.ruler": "No scale; packaging dimensions do not establish ownership.",
+    "evidence.wine-depot.internet": "Searching the cooperative name becomes useful after locating the pass notation on the card.",
+    "evidence.wine-depot.microscope": "Only a document copy and photo are available. Handwriting or fingerprints cannot be identified from these materials.",
+    "evidence.wine-depot.miss": "Nothing significant is visible here.",
+    "detail.wine:depot-batch.title": "Matching batch received",
+    "detail.wine:depot-batch.description": "At 01:48 on 18 November, 18 cases of V-417 were received. Package numbers match the warehouse sheet. The stock remains guarded pending formal checks.",
+    "detail.wine:depot-pass.title": "Shared Bridge pass",
+    "detail.wine:depot-pass.description": "The cooperative directory confirms that such passes are issued to workshops and may be used by several authorised workers. The presenter’s name was not recorded.",
+    "detail.wine:depot-pass.analysis.preview": "The intake card bears the Bridge symbol. What does it mean?",
+    "detail.wine:depot-pass.analysis.details.0": "Shared workshop pass",
+    "detail.wine:depot-pass.analysis.details.1": "Not a personal document",
+    "detail.wine:depot-pass.previewTitle": "Needs verification: Shared Bridge pass",
+    "answer.boris:receipt": "Because I wrote in the duty register that I was on site. The receipt does not have my name, of course. But Nikolai confirmed everything, and I already admitted leaving.",
+    "question.boris:receipt": "The café receipt confirms the purchase time. Why hide the visit?",
+    "person.roman-burov.occupation": "Installer (last recorded occupation)",
+    "person.roman-burov.biography": "Previously worked as an installer and enjoyed restoring old mopeds. Local cafés knew him for his loud voice and short temper.",
+    "person.roman-burov.details.0": "Height 185 cm",
+    "person.roman-burov.details.1": "Shoe size 43–44",
+    "person.roman-burov.details.2": "Broad",
+    "person.roman-burov.details.3": "No visible tattoos. Scar above the left eyebrow.",
+    "person.roman-burov.personality": "Blunt, quick-tempered.",
+    "person.roman-burov.inventory": "Archived file: work jacket without a green patch; no personal van or cargo cart registered. Current whereabouts have not been checked.",
+    "person.roman-burov.name": "Roman Burov",
+    "person.roman-burov.surname": "Burov",
+    "explanation.roman-burov.grounds": "The investigation relied on the appearance described by the complainant.",
+    "explanation.roman-burov.motive": "Not established.",
+    "explanation.roman-burov.circumstances": "The official record confirms Burov remained in custody on the night of the incident.",
+    "explanation.roman-burov.conclusion": "Charges for this incident cannot be filed. The investigation remains open.",
+    "person.ilya-serov.occupation": "Equipment repair technician",
+    "person.ilya-serov.biography": "Repairs warehouse equipment at a Bridge cooperative workshop. Former order picker. Collects old radios and helps his sister with home repairs on weekends.",
+    "person.ilya-serov.details.0": "Height 178 cm",
+    "person.ilya-serov.details.1": "Shoe size 42–43",
+    "person.ilya-serov.details.2": "Medium",
+    "person.ilya-serov.details.3": "None",
+    "person.ilya-serov.personality": "Calm, methodical, likes finishing what he starts.",
+    "person.ilya-serov.inventory": "Has access to the shared white van with a grey right rear door. Uses a navy jacket with rectangular green patch and cart with orange hubs. Has access to a Bridge pass. Says he was home alone; no independent confirmation for 01:12–01:22.",
+    "person.ilya-serov.name": "Ilya Serov",
+    "person.ilya-serov.surname": "Serov",
+    "person.vera-melnik.occupation": "Upholstery technician",
+    "person.vera-melnik.biography": "Runs a small workshop at Bridge. Reupholsters old armchairs, collects buttons and grows violets.",
+    "person.vera-melnik.details.0": "Height 169 cm",
+    "person.vera-melnik.details.1": "Shoe size 38–39",
+    "person.vera-melnik.details.2": "Medium",
+    "person.vera-melnik.details.3": "Small branch on right wrist.",
+    "person.vera-melnik.personality": "Practical, dry sense of humour.",
+    "person.vera-melnik.inventory": "Drives a burgundy van; no registered access to the shared white van. Has a navy jacket with green patch, orange-hub cart and shared pass. Says she was alone in her workshop after midnight; unconfirmed.",
+    "person.vera-melnik.name": "Vera Melnik",
+    "person.vera-melnik.surname": "Melnik",
+    "explanation.vera-melnik.grounds": "Vera works on the cooperative grounds and has access to warehouse equipment.",
+    "explanation.vera-melnik.motive": "No reliable theft motive was established.",
+    "explanation.vera-melnik.circumstances": "Vera’s link to the vehicle used in the theft was not sufficiently established.",
+    "explanation.vera-melnik.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.anton-zorin.occupation": "Mechanic",
+    "person.anton-zorin.biography": "Works in a Bridge repair bay, enjoys hiking and fishing. Turns every repair into a bet for a chocolate bar.",
+    "person.anton-zorin.details.0": "Height 183 cm",
+    "person.anton-zorin.details.1": "Shoe size 43–44",
+    "person.anton-zorin.details.2": "Athletic",
+    "person.anton-zorin.details.3": "None",
+    "person.anton-zorin.personality": "Competitive, good-natured.",
+    "person.anton-zorin.inventory": "Has access to the shared white van with a grey right door, an orange-hub cart and shared pass. His issued work jacket is grey with a blue circular emblem and no green patch. Whereabouts at 01:12–01:22 are unconfirmed.",
+    "person.anton-zorin.name": "Anton Zorin",
+    "person.anton-zorin.surname": "Zorin",
+    "explanation.anton-zorin.grounds": "Anton works in a repair bay and uses company transport.",
+    "explanation.anton-zorin.motive": "No reliable theft motive was established.",
+    "explanation.anton-zorin.circumstances": "Anton’s known workwear was not properly compared with the case materials.",
+    "explanation.anton-zorin.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.oksana-grin.occupation": "Logistics coordinator",
+    "person.oksana-grin.biography": "Coordinates workshop deliveries, enjoys pottery. Keeps a mug reading “Don’t panic” on her desk.",
+    "person.oksana-grin.details.0": "Height 174 cm",
+    "person.oksana-grin.details.1": "Shoe size 39–40",
+    "person.oksana-grin.details.2": "Slender",
+    "person.oksana-grin.details.3": "None",
+    "person.oksana-grin.personality": "Organised, speaks quickly and to the point.",
+    "person.oksana-grin.inventory": "Has access to the shared white van with a grey right rear door. Wears a navy jacket with green patch. Her assigned cart has solid black wheels; no other cart was issued. Shared pass available. Worked alone on paperwork at night, exact location unconfirmed.",
+    "person.oksana-grin.name": "Oksana Grin",
+    "person.oksana-grin.surname": "Grin",
+    "explanation.oksana-grin.grounds": "Oksana coordinates deliveries and knows how goods move around the grounds.",
+    "explanation.oksana-grin.motive": "No reliable theft motive was established.",
+    "explanation.oksana-grin.circumstances": "Ownership of the cargo equipment could not be established with sufficient confidence.",
+    "explanation.oksana-grin.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.vadim-kruglov.occupation": "Field technician",
+    "person.vadim-kruglov.biography": "Services cooperative equipment off-site. Married; repairs his garden greenhouse and listens to old concerts on weekends.",
+    "person.vadim-kruglov.details.0": "Height 186 cm",
+    "person.vadim-kruglov.details.1": "Shoe size 44–45",
+    "person.vadim-kruglov.details.2": "Stocky",
+    "person.vadim-kruglov.details.3": "None",
+    "person.vadim-kruglov.personality": "Meticulous, hates being late.",
+    "person.vadim-kruglov.inventory": "Has access to the shared white van with a grey right rear door, green-patch jacket, orange-hub cart and shared pass. At 01:05–01:40 was on an emergency call in another district, arriving in another service vehicle. A service report, entrance camera and attendant confirm his presence.",
+    "person.vadim-kruglov.name": "Vadim Kruglov",
+    "person.vadim-kruglov.surname": "Kruglov",
+    "explanation.vadim-kruglov.grounds": "Vadim has access to cooperative equipment and transport.",
+    "explanation.vadim-kruglov.motive": "No reliable theft motive was established.",
+    "explanation.vadim-kruglov.circumstances": "The case file still contains contradictions with the records of his overnight call-out.",
+    "explanation.vadim-kruglov.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.ruslan-azimov.occupation": "Contract driver",
+    "person.ruslan-azimov.biography": "Delivers materials for an independent transport company. Runs and collects board games in his spare time.",
+    "person.ruslan-azimov.details.0": "Height 180 cm",
+    "person.ruslan-azimov.details.1": "Shoe size 42–43",
+    "person.ruslan-azimov.details.2": "Athletic",
+    "person.ruslan-azimov.details.3": "None",
+    "person.ruslan-azimov.personality": "Polite, likes precise agreements.",
+    "person.ruslan-azimov.inventory": "As a contract driver, has access to the shared white van with a grey right door. Has a navy jacket with green patch and orange-hub cart. Handles external deliveries and has no valid Bridge pass for the depot. Outside verified route from 00:50 to 02:00.",
+    "person.ruslan-azimov.name": "Ruslan Azimov",
+    "person.ruslan-azimov.surname": "Azimov",
+    "explanation.ruslan-azimov.grounds": "Ruslan is a contract driver who regularly visits the warehouse grounds.",
+    "explanation.ruslan-azimov.motive": "No reliable theft motive was established.",
+    "explanation.ruslan-azimov.circumstances": "Independent evidence of Ruslan’s access to the depot remained insufficient.",
+    "explanation.ruslan-azimov.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.pavel-sneg.occupation": "Electrician",
+    "person.pavel-sneg.biography": "Repairs industrial lighting. Fishes and restores old clocks in his spare time.",
+    "person.pavel-sneg.details.0": "Height 176 cm",
+    "person.pavel-sneg.details.1": "Shoe size 41–42",
+    "person.pavel-sneg.details.2": "Lean",
+    "person.pavel-sneg.details.3": "None",
+    "person.pavel-sneg.personality": "Reserved, likes order.",
+    "person.pavel-sneg.inventory": "Navy jacket with green patch. Drives a blue estate car, uses a black-wheel cart. Has a Bridge pass. At 01:12–01:22 was at a 24-hour service shop, confirmed by logs and video.",
+    "person.pavel-sneg.name": "Pavel Snegiryov",
+    "person.pavel-sneg.surname": "Snegiryov",
+    "explanation.pavel-sneg.grounds": "Pavel services local industrial sites.",
+    "explanation.pavel-sneg.motive": "No reliable theft motive was established.",
+    "explanation.pavel-sneg.circumstances": "Pavel’s overnight route and vehicle records were not adequately assessed.",
+    "explanation.pavel-sneg.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.arkady-lunin.occupation": "Café owner",
+    "person.arkady-lunin.biography": "Runs the Corkscrew café. Collects old menus and likes saying the best stories begin after closing.",
+    "person.arkady-lunin.details.0": "Height 172 cm",
+    "person.arkady-lunin.details.1": "Shoe size 41–42",
+    "person.arkady-lunin.details.2": "Stocky",
+    "person.arkady-lunin.details.3": "None",
+    "person.arkady-lunin.personality": "Sociable, tends to exaggerate.",
+    "person.arkady-lunin.inventory": "Uses an orange-hub cart for supplies and sometimes borrows the shared white van with grey right door under an agreement with a contractor. Brown jacket. No Bridge pass. Says he was alone at the café after midnight; whereabouts unverified.",
+    "person.arkady-lunin.name": "Arkady Lunin",
+    "person.arkady-lunin.surname": "Lunin",
+    "explanation.arkady-lunin.grounds": "Arkady runs a nearby business and has his own vehicle.",
+    "explanation.arkady-lunin.motive": "No reliable theft motive was established.",
+    "explanation.arkady-lunin.circumstances": "Running a nearby café and having transport do not prove involvement in the theft.",
+    "explanation.arkady-lunin.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.yana-sokol.occupation": "Photographer",
+    "person.yana-sokol.biography": "Photographs catalogues for local businesses, rents a studio at Bridge. Collects film cameras.",
+    "person.yana-sokol.details.0": "Height 167 cm",
+    "person.yana-sokol.details.1": "Shoe size 37–38",
+    "person.yana-sokol.details.2": "Slender",
+    "person.yana-sokol.details.3": "Small star on right forearm.",
+    "person.yana-sokol.personality": "Curious, observant.",
+    "person.yana-sokol.inventory": "Has a shared workshop pass and navy jacket with green patch. Travels by bicycle, moves equipment on a folding black-wheel cart. Says she edited photos alone at home overnight; time unconfirmed.",
+    "person.yana-sokol.name": "Yana Sokolova",
+    "person.yana-sokol.surname": "Sokolova",
+    "explanation.yana-sokol.grounds": "Yana rents premises on the cooperative grounds.",
+    "explanation.yana-sokol.motive": "No reliable theft motive was established.",
+    "explanation.yana-sokol.circumstances": "It was not established that Yana used suitable transport on the night of the incident.",
+    "explanation.yana-sokol.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.leonid-barin.occupation": "Carpenter",
+    "person.leonid-barin.biography": "Works in a family carpentry shop. Grows tomatoes and talks about wood species as if they were relatives.",
+    "person.leonid-barin.details.0": "Height 181 cm",
+    "person.leonid-barin.details.1": "Shoe size 43–44",
+    "person.leonid-barin.details.2": "Lean",
+    "person.leonid-barin.details.3": "None",
+    "person.leonid-barin.personality": "Calm, thorough.",
+    "person.leonid-barin.inventory": "Has orange-hub cart and Bridge pass. Yellow van, sand-coloured jacket without patch. Stayed alone in his workshop overnight; no independent alibi.",
+    "person.leonid-barin.name": "Leonid Barinov",
+    "person.leonid-barin.surname": "Barinov",
+    "explanation.leonid-barin.grounds": "Leonid works in a local workshop and has cargo equipment.",
+    "explanation.leonid-barin.motive": "No reliable theft motive was established.",
+    "explanation.leonid-barin.circumstances": "Partial equipment similarities do not establish the identity of the person in the footage.",
+    "explanation.leonid-barin.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "person.mikhail-drozd.occupation": "Loader",
+    "person.mikhail-drozd.biography": "Works shifts at the packaging warehouse, plays bass guitar and collects vinyl.",
+    "person.mikhail-drozd.details.0": "Height 190 cm",
+    "person.mikhail-drozd.details.1": "Shoe size 45–46",
+    "person.mikhail-drozd.details.2": "Broad",
+    "person.mikhail-drozd.details.3": "Geometric tattoo on right forearm.",
+    "person.mikhail-drozd.personality": "Reserved, tidy.",
+    "person.mikhail-drozd.inventory": "Has navy jacket with green patch and orange-hub cart. No vehicle or Bridge pass. At 01:12–01:22 was on a scheduled bus, confirmed by ticket and onboard recording.",
+    "person.mikhail-drozd.name": "Mikhail Drozdov",
+    "person.mikhail-drozd.surname": "Drozdov",
+    "explanation.mikhail-drozd.grounds": "Mikhail works as a loader at the adjacent warehouse complex.",
+    "explanation.mikhail-drozd.motive": "No reliable theft motive was established.",
+    "explanation.mikhail-drozd.circumstances": "The records of Mikhail’s overnight movements were not properly considered.",
+    "explanation.mikhail-drozd.conclusion": "The court delivered a guilty verdict. The convicted person’s involvement remained insufficiently substantiated.",
+    "wrongExplanation": "The selected person’s involvement in the theft was not sufficiently established. The case is closed with an erroneous accusation.",
+    "accusation.requirements": "First resolve the contradiction in Boris’s account. The theft case is not ready for an accusation.",
+    "retrospective.boris:build": "I described Burov’s height and build from memory. I did not see the actual thief.",
+    "retrospective.boris:light": "There really is a light. But I did not see an attacker beneath it.",
+    "retrospective.boris:smell": "We drank at the café. I have already admitted leaving. The smell cannot tell you the exact time.",
+    "retrospective.nikolay:saw": "Neither of us was at the warehouses during the theft. I really did not see the thief."
+  },
+  "assets": {
+    "wine-warehouse": "ce0eb9c4e337382ac0dbea8e4f6909ce262f73d8761339c453d61d45a0bd37d5",
+    "wine-boris": "7956e0a33b6233377f66f9d224e84edc385f36be9f80fb345c075f23edbba514",
+    "wine-fedot": "f41f3f26f97253d1ebeded91289f293888c733b314cf2efa5929718589d6fcd0",
+    "wine-nikolay": "7d2e96ed3704cb16d820c5025166e1571bdaa4c63b1706032406f27d0cbfb8fa",
+    "wine-nina": "71b4b6da9f43b792cb9e032981615d4e50a97a9817b5ddcec5e290a5bd354784",
+    "wine-roman-burov": "166b967e723d2c5266323cafad62797586da7a78b71f3cbcc5bf7beeb0ac9da8",
+    "wine-ilya-serov": "e3c3e4be8e44a70dccea813924abf99ccd308503e27b34e6ee0081dc408057a4",
+    "wine-vera-melnik": "42dbaa411773b0e3c183641f8029c92c6ef1afc816910911a205879868a3e0c7",
+    "wine-anton-zorin": "a40379bf355b04bc86670a07386cfe63a1b016261cf3b33f7e2b2c160ceea3ea",
+    "wine-oksana-grin": "e93527db504fc139f736d5f695c39d0df08d0cc467e8fc6dfd255e41b30dcaf9",
+    "wine-vadim-kruglov": "7fb454b705d769178a1349883d7292628c0f2c5dc0554dea4e140e9bdae52aaa",
+    "wine-ruslan-azimov": "8417fcd717b24776200c95993cf9bcb410c4d7052ff28b908fbab41e8693cc46",
+    "wine-pavel-sneg": "d1d58ada1a348d762d0ebf38479f626d1defdc5422c838894cbf9ea957367398",
+    "wine-arkady-lunin": "e70d441a751e455176896aef9ef0de8ba618ef3bd7fb3a6945c97cc3aed286de",
+    "wine-yana-sokol": "5fdc7452c6ab5bdfd22a6960b3e0f09a9838e7c31dfee6639d5a21623bbba3aa",
+    "wine-leonid-barin": "4a2483fac1245526cc684b4456d205f9dcb990bfad6e64066ae9e089fedb026b",
+    "wine-mikhail-drozd": "d5f758aeb8172ad737bf31f7303facd462614a4c42295e3df36344406ebcdd73",
+    "wine-stock": "83da84a323315433af49a45c304984623ea2ee234a775f338d479f60c5e51413",
+    "wine-receipt": "f3d59c655aa4eeeb59b515ceedc90bbefc6f2290cbf6dbebff7f9cabb6b50f5d",
+    "wine-receipt-en": "2c0b8bb4958c01eedb828ca30304b9d8662eac34c31e77af28b5ed65046345c4",
+    "wine-camera": "5945b7af648dcca80d3e7fb473421345fe7ebfd68ce3579957e002a54bb652b1",
+    "wine-gate-log": "9494905aecbeb3d7ad271142e647d7b0caf2d2c42bbc896aa45a101143142aa2",
+    "wine-gate-log-en": "d7bff2c8c3884a558e1072edee36f491185f0a5dc6139263ca32c5463f6caed5",
+    "wine-depot": "1e0c5fc3ba4118b08c75dc29ddf8ca9218d5406c1a1eebf56538b20ff368bbda",
+    "wine-depot-en": "2fb81decc4fa7225b26e405d47c1039c009869da056cb1eb4aa260581b47cdeb"
+  }
+}

@@ -1,7 +1,196 @@
 {
-  "_comment": "Порядок карточек после встроенных дел. scene – имя обложки в images без расширения. Сложность от 1 до 3.",
+  "_comment": "Номера 1–7 есть в приложении. Игра пропускает совпадения по id или номеру. Обложка scene находится в images, сложность от 1 до 3.",
   "format": 1,
   "cases": [
+    {
+      "id": "bank-robbery",
+      "number": 1,
+      "version": 4,
+      "scene": "bank",
+      "difficultyRating": 1,
+      "title": {
+        "en": "Bank robbery",
+        "ru": "Ограбление"
+      },
+      "description": {
+        "en": "Three witnesses. One mask. Find who escaped with the money.",
+        "ru": "Три свидетеля. Одна маска. Найдите того, кто скрылся с деньгами."
+      },
+      "briefing": {
+        "en": "This morning a man in an unusual mask robbed a small branch of the city bank. He demanded money from the teller and escaped before the police arrived. Nobody saw his face, but three witnesses remember different details. The camera recorded his bag, and a boot print was left by the counter. The police have identified a group of possible suspects. Check the statements, study the evidence and compare your findings with the personal files.",
+        "ru": "Сегодня утром мужчина в необычной маске ограбил небольшое отделение городского банка. Он потребовал деньги у кассира и скрылся до приезда полиции. Лица преступника никто не видел, но три свидетеля запомнили отдельные детали. На записи камеры видна его сумка, а возле кассы остался след обуви. Полиция установила круг возможных подозреваемых. Проверьте показания, исследуйте улики и сопоставьте их с личными делами."
+      },
+      "when": {
+        "en": "Today, 10:15",
+        "ru": "Сегодня, 10:15"
+      },
+      "where": {
+        "en": "Bank branch",
+        "ru": "Отделение банка"
+      }
+    },
+    {
+      "id": "empty-frame",
+      "number": 2,
+      "version": 1,
+      "scene": "gallery",
+      "difficultyRating": 2,
+      "title": {
+        "en": "Stolen canvas",
+        "ru": "Кража холста"
+      },
+      "description": {
+        "en": "A painting vanished during an exhibition opening. Who carried it past three witnesses?",
+        "ru": "Картина исчезла во время открытия выставки. Кто вынес её мимо трёх свидетелей?"
+      },
+      "briefing": {
+        "en": "The landscape Morning Garden disappeared from a small city gallery. Its frame stayed on the wall. During a brief lighting fault, someone carried away the rolled canvas. Nobody saw the face clearly, but a visitor, a gallery attendant and a cloakroom attendant noticed different things.",
+        "ru": "В небольшой городской галерее пропал пейзаж «Утренний сад». Рама осталась на стене. Во время короткого сбоя освещения кто-то вынес свёрнутый холст. Никто не рассмотрел лицо, но посетитель, смотрительница и сотрудница гардероба заметили разные вещи."
+      },
+      "when": {
+        "en": "18:20",
+        "ru": "18:20"
+      },
+      "where": {
+        "en": "City gallery",
+        "ru": "Городская галерея"
+      }
+    },
+    {
+      "id": "wrong-train",
+      "number": 3,
+      "version": 1,
+      "scene": "station",
+      "difficultyRating": 3,
+      "title": {
+        "en": "Luggage swap",
+        "ru": "Подмена"
+      },
+      "description": {
+        "en": "A musician’s suitcase was switched at the station. Three observations point to the culprit.",
+        "ru": "На вокзале подменили чемодан музыканта. Три наблюдения помогут найти подменщика."
+      },
+      "briefing": {
+        "en": "Before the morning train departed, a suitcase containing a concert violin vanished from the luggage office. A similar case filled with newspapers was left in its place. A canopy blocked faces on camera. A musician, a passenger and a luggage clerk noticed the person carrying the case away in a personal cover.",
+        "ru": "Перед отправлением утреннего поезда из багажного отделения исчез чемодан с концертной скрипкой. Вместо него оставили похожий чемодан с газетами. Камера снимала стойку, но лица закрывал навес. Музыкант, пассажирка и сотрудница отделения заметили человека, который унёс багаж в собственном чехле."
+      },
+      "when": {
+        "en": "08:40",
+        "ru": "08:40"
+      },
+      "where": {
+        "en": "Luggage office",
+        "ru": "Багажное отделение"
+      }
+    },
+    {
+      "id": "missing-champion",
+      "number": 4,
+      "version": 2,
+      "scene": "dog-show",
+      "difficultyRating": 2,
+      "title": {
+        "en": "Where Is the Champion?",
+        "ru": "Где чемпион?"
+      },
+      "description": {
+        "en": "The champion vanished just before the awards. Who took Ray?",
+        "ru": "Чемпион пропал перед награждением. Кто увёл Рэя?"
+      },
+      "briefing": {
+        "en": "Ten minutes before the final awards, Ray the golden retriever disappeared from the show. His show collar was left by the ring. There were no signs of a struggle. Witnesses say he calmly followed someone into the service passage. His owner had given no one permission to take him out.\n\nThe organisers handed over camera images and the service exit log. Examine the evidence, follow up with witnesses and compare their accounts with the participants’ files. Ray is a very good boy. Someone else, however, behaved very badly.",
+        "ru": "До финального награждения оставалось десять минут, когда с выставки исчез золотистый ретривер Рэй. У ринга остался его парадный ошейник. Следов борьбы нет: по словам очевидцев, пёс спокойно пошёл за человеком в служебный проход. Владелица не давала разрешения его выводить.\n\nОрганизаторы передали следствию снимки камер и журнал служебного выхода. Изучите улики, уточните показания и сопоставьте их с личными делами участников. Рэй, конечно, хороший мальчик. Но кто-то очень плохо себя повёл."
+      },
+      "when": {
+        "en": "13 Sep 2026, 15:40",
+        "ru": "13.09.2026, 15:40"
+      },
+      "where": {
+        "en": "Paws and Tails",
+        "ru": "«Лапы и хвосты»"
+      }
+    },
+    {
+      "id": "erased-debut",
+      "number": 5,
+      "version": 2,
+      "scene": "silent-studio",
+      "difficultyRating": 3,
+      "title": {
+        "en": "Silence in the Studio",
+        "ru": "Тишина в студии"
+      },
+      "description": {
+        "en": "The debut album recording is gone. Who left the studio in silence?",
+        "ru": "Исчезла запись дебютного альбома. Кто оставил студию в тишине?"
+      },
+      "briefing": {
+        "en": "After a late-night session, every track on Sever's debut album vanished from the project. No second copy of the final recording had been made yet. The control room was left open during cleaning. One visitor went in and left shortly afterwards. Nobody got a good look at their face.\n\nYou have a digital report, camera footage, a lost key fob and a fresh shoe print. Check the statements, reconstruct events and study the participants' files. The musicians hoped to make a big noise with their debut. So far it's suspiciously quiet.",
+        "ru": "После ночной сессии из проекта исчезли все дорожки дебютного альбома группы «Север». Другой финальной копии ещё не сделали. Пультовая оставалась открытой во время уборки. Один посетитель вошёл в неё и вскоре ушёл. Никто из очевидцев не смог рассмотреть его лицо.\n\nВ распоряжении следствия – цифровой отчёт, кадры наблюдения, найденный брелок и свежий след обуви. Проверьте показания, восстановите события и изучите личные дела участников. Музыканты рассчитывали на громкий дебют. Пока получилось подозрительно тихо."
+      },
+      "when": {
+        "en": "24 Oct 2026, 02:25",
+        "ru": "24.10.2026, 02:25"
+      },
+      "where": {
+        "en": "Take Three",
+        "ru": "«Третий дубль»"
+      }
+    },
+    {
+      "id": "talking-macaw",
+      "number": 6,
+      "version": 1,
+      "scene": "missing-macaw",
+      "difficultyRating": 3,
+      "title": {
+        "en": "Three languages",
+        "ru": "Три языка"
+      },
+      "description": {
+        "en": "A rare macaw that speaks three languages vanished from the vet clinic overnight.",
+        "ru": "Ночью из ветклиники пропал редкий ара, говорящий на трёх языках."
+      },
+      "briefing": {
+        "en": "Alba the macaw repeats phrases in Russian, English and Spanish. Overnight, the bird disappeared from the vet clinic’s observation room. The cage was opened without damage. Staff heard a Spanish phrase and noticed a brooch and a carrier cover. Find who carried Alba through the side door.",
+        "ru": "Ара Альба умеет повторять фразы по-русски, по-английски и по-испански. Ночью птица исчезла из комнаты наблюдения ветклиники. Клетка открыта без повреждений. Дежурные слышали испанскую фразу и заметили брошь и чехол переноски. Установите, кто вынес Альбу через боковую дверь."
+      },
+      "when": {
+        "en": "Around 01:20",
+        "ru": "Около 01:20"
+      },
+      "where": {
+        "en": "Vet clinic",
+        "ru": "Ветклиника"
+      }
+    },
+    {
+      "id": "wine-warehouse",
+      "number": 7,
+      "version": 1,
+      "scene": "wine-warehouse",
+      "difficultyRating": 3,
+      "title": {
+        "en": "A Bitter Aftertaste",
+        "ru": "Горькое послевкусие"
+      },
+      "description": {
+        "en": "A night-time theft disrupts the quiet warehouse district. There is more to this story than first meets the eye.",
+        "ru": "Ночная кража нарушила привычный порядок на тихой складской окраине. В этой истории далеко не всё так просто, как кажется на первый взгляд."
+      },
+      "briefing": {
+        "en": "A wine warehouse guard contacted the police this morning. He says he was attacked overnight and some stock disappeared. The owner has filed a theft report. Establish what happened and identify the culprit.",
+        "ru": "Утром в полицию обратился сторож винного склада. По его словам, ночью на него напали, а со склада исчезла часть товара. Владелец уже подал заявление о краже. Вам предстоит проверить обстоятельства происшествия и установить виновного."
+      },
+      "when": {
+        "en": "18 November, 06:20",
+        "ru": "18 ноября, 06:20"
+      },
+      "where": {
+        "en": "Old Vine wine warehouse",
+        "ru": "Винный склад «Старая лоза»"
+      }
+    },
     {
       "id": "eight-ten",
       "number": 8,

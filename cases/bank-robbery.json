@@ -1,0 +1,1752 @@
+{
+  "$schema": "../case.schema.json",
+  "_comment": "Копия встроенного дела. Игра отдаёт приоритет версии на устройстве.",
+  "story": {
+    "id": "bank-robbery",
+    "number": 1,
+    "version": 4,
+    "scene": "bank",
+    "profileLayout": [
+      "height",
+      "shoeSize",
+      "build",
+      "tattoo"
+    ],
+    "difficultyRating": 1,
+    "title": "@title",
+    "difficulty": "@difficulty",
+    "description": "@description",
+    "briefing": "@briefing",
+    "when": "@when",
+    "where": "@where",
+    "setting": [],
+    "culpritId": "denis-korovin",
+    "explanation": {
+      "grounds": "@explanation.denis-korovin.grounds",
+      "motive": "@explanation.denis-korovin.motive",
+      "circumstances": "@explanation.denis-korovin.circumstances",
+      "conclusion": "@explanation.denis-korovin.conclusion"
+    },
+    "facts": [
+      {
+        "id": "mayak-bag",
+        "label": "@facts.mayak-bag.label",
+        "key": true,
+        "art": "bag"
+      },
+      {
+        "id": "chinese-mask",
+        "label": "@facts.chinese-mask.label",
+        "key": true,
+        "art": "mask"
+      },
+      {
+        "id": "worn-boots-44",
+        "label": "@facts.worn-boots-44.label",
+        "key": true,
+        "art": "boots"
+      },
+      {
+        "id": "tall",
+        "label": "@facts.tall.label",
+        "key": true,
+        "art": "man"
+      },
+      {
+        "id": "left-lighthouse",
+        "label": "@facts.left-lighthouse.label",
+        "key": true,
+        "art": "brooch"
+      },
+      {
+        "id": "deep-bass",
+        "label": "@facts.deep-bass.label",
+        "key": true,
+        "art": "voice"
+      }
+    ],
+    "hobbies": [
+      {
+        "id": "collector",
+        "label": "@hobbies.collector.label",
+        "art": "mask"
+      },
+      {
+        "id": "sailor",
+        "label": "@hobbies.sailor.label",
+        "art": "brooch"
+      },
+      {
+        "id": "mayak-fan",
+        "label": "@hobbies.mayak-fan.label",
+        "art": "bag"
+      },
+      {
+        "id": "coffee-lover",
+        "label": "@hobbies.coffee-lover.label",
+        "art": "coffee"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "raid-bag",
+        "imageId": "raid-bag",
+        "kind": "object",
+        "title": "@evidence.raid-bag.title",
+        "description": "@evidence.raid-bag.description",
+        "observations": [
+          {
+            "id": "raid:bag-emblem",
+            "title": "@detail.raid:bag-emblem.title",
+            "analysis": {
+              "tool": "internet",
+              "preview": "@detail.raid:bag-emblem.analysis.preview",
+              "details": [
+                "@detail.raid:bag-emblem.analysis.details.0",
+                "@detail.raid:bag-emblem.analysis.details.1"
+              ],
+              "previewTitle": "@detail.raid:bag-emblem.previewTitle"
+            },
+            "description": "@detail.raid:bag-emblem.description",
+            "region": {
+              "x": 0.45,
+              "y": 0.52,
+              "width": 0.2,
+              "height": 0.31
+            }
+          }
+        ],
+        "aspectRatio": 1.3333333333333333,
+        "secondaryResults": {
+          "ruler": "@evidence.raid-bag.ruler",
+          "internet": "@evidence.raid-bag.internet",
+          "microscope": "@evidence.raid-bag.microscope"
+        },
+        "factIds": [
+          "mayak-bag"
+        ],
+        "miss": "@evidence.raid-bag.miss"
+      },
+      {
+        "id": "raid-footprint",
+        "imageId": "raid-footprint",
+        "kind": "trace",
+        "title": "@evidence.raid-footprint.title",
+        "description": "@evidence.raid-footprint.description",
+        "observations": [
+          {
+            "id": "raid:heel-wear",
+            "title": "@detail.raid:heel-wear.title",
+            "description": "@detail.raid:heel-wear.description",
+            "region": {
+              "x": 0.35,
+              "y": 0.65,
+              "width": 0.25,
+              "height": 0.31
+            }
+          },
+          {
+            "id": "raid:whole-print",
+            "title": "@detail.raid:whole-print.title",
+            "description": "@detail.raid:whole-print.description",
+            "region": {
+              "x": 0.32,
+              "y": 0.008,
+              "width": 0.33,
+              "height": 0.98
+            },
+            "analysis": {
+              "tool": "ruler",
+              "scaleCm": 30,
+              "preview": "@evidence.raid-footprint.ruler",
+              "details": [
+                "@detail.raid:whole-print.title"
+              ]
+            }
+          }
+        ],
+        "aspectRatio": 1.3333333333333333,
+        "secondaryResults": {
+          "ruler": "@evidence.raid-footprint.ruler",
+          "internet": "@evidence.raid-footprint.internet",
+          "microscope": "@evidence.raid-footprint.microscope"
+        },
+        "factIds": [
+          "worn-boots-44"
+        ],
+        "miss": "@evidence.raid-footprint.miss"
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "artem",
+        "portraitId": "witness-nikita",
+        "name": "@witness.artem.name",
+        "surname": "@witness.artem.surname",
+        "age": 19,
+        "role": "@witness.artem.role",
+        "occupation": "@witness.artem.occupation",
+        "explanation": {
+          "grounds": "@explanation.witness:artem.grounds",
+          "motive": "@explanation.witness:artem.motive",
+          "circumstances": "@explanation.witness:artem.circumstances",
+          "conclusion": "@explanation.witness:artem.conclusion"
+        },
+        "introduction": "@witness.artem.introduction",
+        "questions": [
+          {
+            "id": "artem:saw",
+            "text": "@question.artem:saw",
+            "answer": {
+              "text": "@answer.artem:saw",
+              "factIds": [],
+              "art": "bag",
+              "summary": "@note.artem:saw",
+              "summaryGroup": "sports-bag"
+            }
+          },
+          {
+            "id": "artem:heard",
+            "text": "@question.artem:heard",
+            "answer": {
+              "text": "@answer.artem:heard",
+              "factIds": []
+            }
+          },
+          {
+            "id": "artem:clothes",
+            "text": "@question.artem:clothes",
+            "answer": {
+              "text": "@answer.artem:clothes",
+              "factIds": [],
+              "art": "jacket",
+              "summary": "@note.artem:clothes"
+            }
+          },
+          {
+            "id": "artem:bag",
+            "text": "@question.artem:bag",
+            "answer": {
+              "text": "@answer.artem:bag",
+              "factIds": [],
+              "art": "bag",
+              "summary": "@note.artem:bag",
+              "summaryGroup": "emblem",
+              "summaryRank": 0
+            },
+            "requiresQuestionIds": [
+              "artem:saw"
+            ]
+          },
+          {
+            "id": "artem:sure",
+            "text": "@question.artem:sure",
+            "answer": {
+              "text": "@answer.artem:sure",
+              "factIds": [],
+              "art": "bag",
+              "summary": "@note.artem:sure",
+              "summaryGroup": "emblem",
+              "summaryRank": 1,
+              "after": {
+                "questionId": "artem:emblem-photo",
+                "text": "@retrospective.artem:sure"
+              }
+            },
+            "requiresQuestionIds": [
+              "artem:bag"
+            ]
+          },
+          {
+            "id": "artem:height",
+            "text": "@question.artem:height",
+            "answer": {
+              "text": "@answer.artem:height",
+              "factIds": [
+                "tall"
+              ],
+              "art": "man",
+              "summary": "@note.artem:height"
+            },
+            "requiresQuestionIds": [
+              "artem:clothes"
+            ]
+          },
+          {
+            "id": "artem:face",
+            "text": "@question.artem:face",
+            "answer": {
+              "text": "@answer.artem:face",
+              "factIds": [],
+              "art": "mask",
+              "summary": "@note.artem:face"
+            },
+            "requiresQuestionIds": [
+              "artem:clothes"
+            ]
+          },
+          {
+            "id": "artem:emblem-photo",
+            "text": "@question.artem:emblem-photo",
+            "answer": {
+              "text": "@answer.artem:emblem-photo",
+              "factIds": [],
+              "art": "bag",
+              "summary": "@note.artem:emblem-photo",
+              "summaryGroup": "emblem",
+              "summaryRank": 2,
+              "clarifies": [
+                "artem:bag",
+                "artem:sure"
+              ]
+            },
+            "requiresQuestionIds": [
+              "artem:bag"
+            ],
+            "requiresObservationIds": [
+              "raid:bag-emblem"
+            ]
+          }
+        ],
+        "interviewTitle": "@witness.artem.interviewTitle",
+        "roleIcon": "student"
+      },
+      {
+        "id": "valentina",
+        "portraitId": "witness-zoya",
+        "name": "@witness.valentina.name",
+        "surname": "@witness.valentina.surname",
+        "age": 74,
+        "role": "@witness.valentina.role",
+        "occupation": "@witness.valentina.occupation",
+        "explanation": {
+          "grounds": "@explanation.witness:valentina.grounds",
+          "motive": "@explanation.witness:valentina.motive",
+          "circumstances": "@explanation.witness:valentina.circumstances",
+          "conclusion": "@explanation.witness:valentina.conclusion"
+        },
+        "introduction": "@witness.valentina.introduction",
+        "questions": [
+          {
+            "id": "valentina:doing",
+            "text": "@question.valentina:doing",
+            "answer": {
+              "text": "@answer.valentina:doing",
+              "factIds": [],
+              "art": "man",
+              "summary": "@note.valentina:doing"
+            }
+          },
+          {
+            "id": "valentina:voice",
+            "text": "@question.valentina:voice",
+            "answer": {
+              "text": "@answer.valentina:voice",
+              "factIds": [],
+              "art": "voice",
+              "summary": "@note.valentina:voice"
+            }
+          },
+          {
+            "id": "valentina:coffee",
+            "text": "@question.valentina:coffee",
+            "answer": {
+              "text": "@answer.valentina:coffee",
+              "factIds": [],
+              "art": "coffee",
+              "summary": "@note.valentina:coffee"
+            }
+          },
+          {
+            "id": "valentina:look",
+            "text": "@question.valentina:look",
+            "answer": {
+              "text": "@answer.valentina:look",
+              "factIds": [],
+              "art": "man",
+              "summary": "@note.valentina:look"
+            },
+            "requiresQuestionIds": [
+              "valentina:doing"
+            ]
+          },
+          {
+            "id": "valentina:bass",
+            "text": "@question.valentina:bass",
+            "answer": {
+              "text": "@answer.valentina:bass",
+              "factIds": [
+                "deep-bass"
+              ],
+              "art": "voice",
+              "summary": "@note.valentina:bass"
+            },
+            "requiresQuestionIds": [
+              "valentina:voice"
+            ]
+          },
+          {
+            "id": "valentina:keys",
+            "text": "@question.valentina:keys",
+            "answer": {
+              "text": "@answer.valentina:keys",
+              "factIds": [],
+              "art": "key",
+              "summary": "@note.valentina:keys"
+            },
+            "requiresQuestionIds": [
+              "valentina:voice"
+            ]
+          },
+          {
+            "id": "valentina:visitor",
+            "text": "@question.valentina:visitor",
+            "answer": {
+              "text": "@answer.valentina:visitor",
+              "factIds": [],
+              "art": "coffee",
+              "summary": "@note.valentina:visitor"
+            },
+            "requiresQuestionIds": [
+              "valentina:coffee"
+            ]
+          },
+          {
+            "id": "valentina:visitor-face",
+            "text": "@question.valentina:visitor-face",
+            "answer": {
+              "text": "@answer.valentina:visitor-face",
+              "factIds": []
+            },
+            "requiresQuestionIds": [
+              "valentina:visitor"
+            ]
+          }
+        ],
+        "interviewTitle": "@witness.valentina.interviewTitle"
+      },
+      {
+        "id": "elena",
+        "portraitId": "witness-anna",
+        "name": "@witness.elena.name",
+        "surname": "@witness.elena.surname",
+        "age": 32,
+        "role": "@witness.elena.role",
+        "occupation": "@witness.elena.occupation",
+        "explanation": {
+          "grounds": "@explanation.witness:elena.grounds",
+          "motive": "@explanation.witness:elena.motive",
+          "circumstances": "@explanation.witness:elena.circumstances",
+          "conclusion": "@explanation.witness:elena.conclusion"
+        },
+        "introduction": "@witness.elena.introduction",
+        "questions": [
+          {
+            "id": "elena:happened",
+            "text": "@question.elena:happened",
+            "answer": {
+              "text": "@answer.elena:happened",
+              "factIds": [],
+              "art": "bag",
+              "summary": "@note.elena:happened",
+              "summaryGroup": "sports-bag"
+            }
+          },
+          {
+            "id": "elena:appearance",
+            "text": "@question.elena:appearance",
+            "answer": {
+              "text": "@answer.elena:appearance",
+              "factIds": [],
+              "art": "mask",
+              "summary": "@note.elena:appearance"
+            }
+          },
+          {
+            "id": "elena:trace",
+            "text": "@question.elena:trace",
+            "answer": {
+              "text": "@answer.elena:trace",
+              "factIds": [],
+              "art": "boots",
+              "summary": "@note.elena:trace"
+            }
+          },
+          {
+            "id": "elena:mask",
+            "text": "@question.elena:mask",
+            "answer": {
+              "text": "@answer.elena:mask",
+              "factIds": [
+                "chinese-mask"
+              ],
+              "art": "mask",
+              "summary": "@note.elena:mask"
+            },
+            "requiresQuestionIds": [
+              "elena:appearance"
+            ]
+          },
+          {
+            "id": "elena:tattoo",
+            "text": "@question.elena:tattoo",
+            "answer": {
+              "text": "@answer.elena:tattoo",
+              "factIds": [],
+              "art": "brooch",
+              "summary": "@note.elena:tattoo"
+            },
+            "requiresQuestionIds": [
+              "elena:appearance"
+            ]
+          },
+          {
+            "id": "elena:arm",
+            "text": "@question.elena:arm",
+            "answer": {
+              "text": "@answer.elena:arm",
+              "factIds": [
+                "left-lighthouse"
+              ],
+              "art": "brooch",
+              "summary": "@note.elena:arm"
+            },
+            "requiresQuestionIds": [
+              "elena:tattoo"
+            ]
+          },
+          {
+            "id": "elena:ring",
+            "text": "@question.elena:ring",
+            "answer": {
+              "text": "@answer.elena:ring",
+              "factIds": [],
+              "art": "tag",
+              "summary": "@note.elena:ring"
+            },
+            "requiresQuestionIds": [
+              "elena:arm"
+            ]
+          },
+          {
+            "id": "elena:bag",
+            "text": "@question.elena:bag",
+            "answer": {
+              "text": "@answer.elena:bag",
+              "factIds": [],
+              "art": "bag",
+              "summary": "@note.elena:bag"
+            },
+            "requiresQuestionIds": [
+              "elena:happened"
+            ]
+          },
+          {
+            "id": "elena:heel-photo",
+            "text": "@question.elena:heel-photo",
+            "answer": {
+              "text": "@answer.elena:heel-photo",
+              "factIds": [],
+              "art": "boots",
+              "summary": "@note.elena:heel-photo"
+            },
+            "requiresQuestionIds": [
+              "elena:trace"
+            ]
+          }
+        ],
+        "interviewTitle": "@witness.elena.interviewTitle"
+      }
+    ],
+    "suspects": [
+      {
+        "id": "valeriy",
+        "portraitId": "raid-valeriy",
+        "name": "@person.valeriy.name",
+        "surname": "@person.valeriy.surname",
+        "explanation": {
+          "grounds": "@explanation.valeriy.grounds",
+          "motive": "@explanation.valeriy.motive",
+          "circumstances": "@explanation.valeriy.circumstances",
+          "conclusion": "@explanation.valeriy.conclusion"
+        },
+        "profile": {
+          "age": 38,
+          "occupation": "@person.valeriy.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "tall"
+          ],
+          "biography": "@person.valeriy.biography",
+          "details": [
+            "@person.valeriy.details.0",
+            "@person.valeriy.details.1",
+            "@person.valeriy.details.2",
+            "@person.valeriy.details.3"
+          ],
+          "personality": "@person.valeriy.personality",
+          "inventory": "@person.valeriy.inventory"
+        }
+      },
+      {
+        "id": "denis-korovin",
+        "portraitId": "raid-denis-korovin",
+        "name": "@person.denis-korovin.name",
+        "surname": "@person.denis-korovin.surname",
+        "profile": {
+          "age": 32,
+          "occupation": "@person.denis-korovin.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "collector",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "chinese-mask",
+            "worn-boots-44",
+            "tall",
+            "left-lighthouse",
+            "deep-bass"
+          ],
+          "biography": "@person.denis-korovin.biography",
+          "details": [
+            "@person.denis-korovin.details.0",
+            "@person.denis-korovin.details.1",
+            "@person.denis-korovin.details.2",
+            "@person.denis-korovin.details.3"
+          ],
+          "personality": "@person.denis-korovin.personality",
+          "inventory": "@person.denis-korovin.inventory"
+        }
+      },
+      {
+        "id": "konstantin",
+        "portraitId": "raid-konstantin",
+        "name": "@person.konstantin.name",
+        "surname": "@person.konstantin.surname",
+        "explanation": {
+          "grounds": "@explanation.konstantin.grounds",
+          "motive": "@explanation.konstantin.motive",
+          "circumstances": "@explanation.konstantin.circumstances",
+          "conclusion": "@explanation.konstantin.conclusion"
+        },
+        "profile": {
+          "age": 29,
+          "occupation": "@person.konstantin.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "short",
+            "eyeColor": "gray",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "chinese-mask",
+            "worn-boots-44",
+            "tall"
+          ],
+          "biography": "@person.konstantin.biography",
+          "details": [
+            "@person.konstantin.details.0",
+            "@person.konstantin.details.1",
+            "@person.konstantin.details.2",
+            "@person.konstantin.details.3"
+          ],
+          "personality": "@person.konstantin.personality",
+          "inventory": "@person.konstantin.inventory"
+        }
+      },
+      {
+        "id": "stepan",
+        "portraitId": "raid-stepan",
+        "name": "@person.stepan.name",
+        "surname": "@person.stepan.surname",
+        "explanation": {
+          "grounds": "@explanation.stepan.grounds",
+          "motive": "@explanation.stepan.motive",
+          "circumstances": "@explanation.stepan.circumstances",
+          "conclusion": "@explanation.stepan.conclusion"
+        },
+        "profile": {
+          "age": 26,
+          "occupation": "@person.stepan.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "red",
+            "hairLength": "short",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "collector"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "chinese-mask",
+            "worn-boots-44",
+            "left-lighthouse"
+          ],
+          "biography": "@person.stepan.biography",
+          "details": [
+            "@person.stepan.details.0",
+            "@person.stepan.details.1",
+            "@person.stepan.details.2",
+            "@person.stepan.details.3"
+          ],
+          "personality": "@person.stepan.personality",
+          "inventory": "@person.stepan.inventory"
+        }
+      },
+      {
+        "id": "igor",
+        "portraitId": "raid-igor",
+        "name": "@person.igor.name",
+        "surname": "@person.igor.surname",
+        "explanation": {
+          "grounds": "@explanation.igor.grounds",
+          "motive": "@explanation.igor.motive",
+          "circumstances": "@explanation.igor.circumstances",
+          "conclusion": "@explanation.igor.conclusion"
+        },
+        "profile": {
+          "age": 34,
+          "occupation": "@person.igor.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "blonde",
+            "hairLength": "short",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "chinese-mask",
+            "tall",
+            "left-lighthouse"
+          ],
+          "biography": "@person.igor.biography",
+          "details": [
+            "@person.igor.details.0",
+            "@person.igor.details.1",
+            "@person.igor.details.2",
+            "@person.igor.details.3"
+          ],
+          "personality": "@person.igor.personality",
+          "inventory": "@person.igor.inventory"
+        }
+      },
+      {
+        "id": "semyon",
+        "portraitId": "raid-semyon",
+        "name": "@person.semyon.name",
+        "surname": "@person.semyon.surname",
+        "explanation": {
+          "grounds": "@explanation.semyon.grounds",
+          "motive": "@explanation.semyon.motive",
+          "circumstances": "@explanation.semyon.circumstances",
+          "conclusion": "@explanation.semyon.conclusion"
+        },
+        "profile": {
+          "age": 40,
+          "occupation": "@person.semyon.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "tall"
+          ],
+          "biography": "@person.semyon.biography",
+          "details": [
+            "@person.semyon.details.0",
+            "@person.semyon.details.1",
+            "@person.semyon.details.2",
+            "@person.semyon.details.3"
+          ],
+          "personality": "@person.semyon.personality",
+          "inventory": "@person.semyon.inventory"
+        }
+      },
+      {
+        "id": "makar",
+        "portraitId": "raid-makar",
+        "name": "@person.makar.name",
+        "surname": "@person.makar.surname",
+        "explanation": {
+          "grounds": "@explanation.makar.grounds",
+          "motive": "@explanation.makar.motive",
+          "circumstances": "@explanation.makar.circumstances",
+          "conclusion": "@explanation.makar.conclusion"
+        },
+        "profile": {
+          "age": 49,
+          "occupation": "@person.makar.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "short",
+            "eyeColor": "gray",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "collector",
+            "sailor",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "chinese-mask",
+            "worn-boots-44",
+            "tall",
+            "left-lighthouse"
+          ],
+          "biography": "@person.makar.biography",
+          "details": [
+            "@person.makar.details.0",
+            "@person.makar.details.1",
+            "@person.makar.details.2",
+            "@person.makar.details.3"
+          ],
+          "personality": "@person.makar.personality",
+          "inventory": "@person.makar.inventory"
+        }
+      },
+      {
+        "id": "pyotr",
+        "portraitId": "raid-pyotr",
+        "name": "@person.pyotr.name",
+        "surname": "@person.pyotr.surname",
+        "explanation": {
+          "grounds": "@explanation.pyotr.grounds",
+          "motive": "@explanation.pyotr.motive",
+          "circumstances": "@explanation.pyotr.circumstances",
+          "conclusion": "@explanation.pyotr.conclusion"
+        },
+        "profile": {
+          "age": 63,
+          "occupation": "@person.pyotr.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "gray",
+            "hairLength": "medium",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "sailor"
+          ],
+          "factIds": [
+            "mayak-bag",
+            "worn-boots-44",
+            "tall",
+            "left-lighthouse"
+          ],
+          "biography": "@person.pyotr.biography",
+          "details": [
+            "@person.pyotr.details.0",
+            "@person.pyotr.details.1",
+            "@person.pyotr.details.2",
+            "@person.pyotr.details.3"
+          ],
+          "personality": "@person.pyotr.personality",
+          "inventory": "@person.pyotr.inventory"
+        }
+      },
+      {
+        "id": "anatoliy",
+        "portraitId": "raid-anatoliy",
+        "name": "@person.anatoliy.name",
+        "surname": "@person.anatoliy.surname",
+        "explanation": {
+          "grounds": "@explanation.anatoliy.grounds",
+          "motive": "@explanation.anatoliy.motive",
+          "circumstances": "@explanation.anatoliy.circumstances",
+          "conclusion": "@explanation.anatoliy.conclusion"
+        },
+        "profile": {
+          "age": 35,
+          "occupation": "@person.anatoliy.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": null,
+            "hairLength": "bald",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [],
+          "factIds": [
+            "worn-boots-44",
+            "tall"
+          ],
+          "biography": "@person.anatoliy.biography",
+          "details": [
+            "@person.anatoliy.details.0",
+            "@person.anatoliy.details.1",
+            "@person.anatoliy.details.2",
+            "@person.anatoliy.details.3"
+          ],
+          "personality": "@person.anatoliy.personality",
+          "inventory": "@person.anatoliy.inventory"
+        }
+      },
+      {
+        "id": "zhan",
+        "portraitId": "raid-zhan",
+        "name": "@person.zhan.name",
+        "surname": "@person.zhan.surname",
+        "explanation": {
+          "grounds": "@explanation.zhan.grounds",
+          "motive": "@explanation.zhan.motive",
+          "circumstances": "@explanation.zhan.circumstances",
+          "conclusion": "@explanation.zhan.conclusion"
+        },
+        "profile": {
+          "age": 30,
+          "occupation": "@person.zhan.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "long",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "chinese-mask",
+            "tall",
+            "deep-bass"
+          ],
+          "biography": "@person.zhan.biography",
+          "details": [
+            "@person.zhan.details.0",
+            "@person.zhan.details.1",
+            "@person.zhan.details.2",
+            "@person.zhan.details.3"
+          ],
+          "personality": "@person.zhan.personality",
+          "inventory": "@person.zhan.inventory"
+        }
+      },
+      {
+        "id": "georgiy",
+        "portraitId": "raid-georgiy",
+        "name": "@person.georgiy.name",
+        "surname": "@person.georgiy.surname",
+        "explanation": {
+          "grounds": "@explanation.georgiy.grounds",
+          "motive": "@explanation.georgiy.motive",
+          "circumstances": "@explanation.georgiy.circumstances",
+          "conclusion": "@explanation.georgiy.conclusion"
+        },
+        "profile": {
+          "age": 28,
+          "occupation": "@person.georgiy.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [],
+          "factIds": [
+            "chinese-mask",
+            "tall"
+          ],
+          "biography": "@person.georgiy.biography",
+          "details": [
+            "@person.georgiy.details.0",
+            "@person.georgiy.details.1",
+            "@person.georgiy.details.2",
+            "@person.georgiy.details.3"
+          ],
+          "personality": "@person.georgiy.personality",
+          "inventory": "@person.georgiy.inventory"
+        }
+      },
+      {
+        "id": "lev",
+        "portraitId": "raid-lev",
+        "name": "@person.lev.name",
+        "surname": "@person.lev.surname",
+        "explanation": {
+          "grounds": "@explanation.lev.grounds",
+          "motive": "@explanation.lev.motive",
+          "circumstances": "@explanation.lev.circumstances",
+          "conclusion": "@explanation.lev.conclusion"
+        },
+        "profile": {
+          "age": 25,
+          "occupation": "@person.lev.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "red",
+            "hairLength": "medium",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [],
+          "factIds": [
+            "chinese-mask",
+            "tall"
+          ],
+          "biography": "@person.lev.biography",
+          "details": [
+            "@person.lev.details.0",
+            "@person.lev.details.1",
+            "@person.lev.details.2",
+            "@person.lev.details.3"
+          ],
+          "personality": "@person.lev.personality",
+          "inventory": "@person.lev.inventory"
+        }
+      }
+    ],
+    "wrongExplanation": "@wrongExplanation",
+    "saveMigrations": [
+      {
+        "toVersion": 3,
+        "observations": {
+          "raid:worn-heel": "raid:whole-print"
+        }
+      }
+    ]
+  },
+  "ru": {
+    "title": "Ограбление",
+    "difficulty": "Легко",
+    "description": "Три свидетеля. Одна маска. Найдите того, кто скрылся с деньгами.",
+    "briefing": "Сегодня утром мужчина в необычной маске ограбил небольшое отделение городского банка. Он потребовал деньги у кассира и скрылся до приезда полиции. Лица преступника никто не видел, но три свидетеля запомнили отдельные детали. На записи камеры видна его сумка, а возле кассы остался след обуви. Полиция установила круг возможных подозреваемых. Проверьте показания, исследуйте улики и сопоставьте их с личными делами.",
+    "when": "Сегодня, 10:15",
+    "where": "Отделение банка",
+    "setting.0": "Время: 10:15 утра.",
+    "setting.1": "Место: небольшое отделение городского банка.",
+    "setting.2": "Внутри находились студент, пенсионерка и кассир.",
+    "setting.3": "Лицо скрывала маска. Записи камер не позволяют его рассмотреть.",
+    "explanation.valeriy.grounds": "Рост Валерия, клубная сумка и некоторые особенности одежды соответствуют показаниям очевидцев.",
+    "explanation.valeriy.motive": "Не установлен. Следствие допустило возможность личных финансовых затруднений.",
+    "explanation.valeriy.circumstances": "Наличие театральной маски не подтверждено. Татуировки отсутствуют, а известная обувь не соответствует обнаруженному следу.",
+    "explanation.valeriy.conclusion": "Несмотря на расхождения в материалах дела, Валерий признан виновным. Свою причастность к ограблению он отрицает.",
+    "explanation.makar.grounds": "Театральная маска, татуировка, высокий рост и изношенные ботинки соответствуют описанию преступника.",
+    "explanation.makar.motive": "Предполагаемая материальная выгода. Конкретные обстоятельства не установлены.",
+    "explanation.makar.circumstances": "Принадлежность сумки с эмблемой ХК «Маяк» Макару подтвердить не удалось. Сам он объяснил татуировку годами службы на флоте.",
+    "explanation.makar.conclusion": "Макар признан виновным и заключён под стражу. Похищенные деньги не обнаружены.",
+    "explanation.pyotr.grounds": "Клубная сумка, татуировка, рост и характер износа обуви согласуются с материалами расследования.",
+    "explanation.pyotr.motive": "Не установлен.",
+    "explanation.pyotr.circumstances": "Сумку Пётр получил в подарок от внука. Татуировка связана с его морским прошлым. Наличие театральной маски не подтверждено.",
+    "explanation.pyotr.conclusion": "Пётр признан виновным. До окончания судебного разбирательства он продолжал настаивать на своей непричастности.",
+    "explanation.denis-korovin.grounds": "Клубная сумка, красная театральная маска, татуировки, рост и износ обуви совпали с уликами. Галина запомнила звучный бас. Именно Коровин ведёт кричалки на трибуне.",
+    "explanation.denis-korovin.motive": "Накопившиеся долги и тяжёлое финансовое положение, которое Денис скрывал от семьи.",
+    "explanation.denis-korovin.circumstances": "Посетителем с кофе оказался Семён Полозов, покинувший банк до налёта. Артём перепутал хоккей с футболом. Остальные приметы не имели решающего значения.",
+    "explanation.denis-korovin.conclusion": "Денис признал свою вину. Похищенные деньги обнаружены и изъяты полицией.",
+    "explanation.konstantin.grounds": "Клубная сумка, театральная маска, рост и изношенная обувь соответствуют описанию преступника. Дополнительным основанием стал перстень.",
+    "explanation.konstantin.motive": "Предполагаемое стремление к незаконному обогащению.",
+    "explanation.konstantin.circumstances": "На теле Константина не обнаружено татуировок. Происхождение рисунка, замеченного кассиром, осталось необъяснённым.",
+    "explanation.konstantin.conclusion": "Константин признан виновным. Похищенные средства не найдены, обвиняемый вину не признал.",
+    "explanation.anatoliy.grounds": "Высокий рост и изношенные рабочие ботинки соответствуют отдельным показаниям очевидцев. Связка ключей могла стать источником металлического звона.",
+    "explanation.anatoliy.motive": "Не установлен.",
+    "explanation.anatoliy.circumstances": "Клубная символика и театральная маска среди известных вещей отсутствуют. Голос Анатолия не похож на бас, который запомнила свидетельница.",
+    "explanation.anatoliy.conclusion": "Анатолий признан виновным. Значительная часть обстоятельств преступления осталась без объяснения.",
+    "explanation.stepan.grounds": "Клубная атрибутика, театральная маска, татуировка и изношенные ботинки соответствуют основным материалам дела.",
+    "explanation.stepan.motive": "Предполагаемая материальная выгода. Иные мотивы не установлены.",
+    "explanation.stepan.circumstances": "Рост Степана составляет 168 см, что заметно расходится с описанием очевидцев. Причина такого расхождения не выяснена.",
+    "explanation.stepan.conclusion": "Степан признан виновным. Несмотря на совпадение нескольких примет, обстоятельства ограбления восстановлены не полностью.",
+    "explanation.zhan.grounds": "Красная театральная маска, высокий рост, кольца и звучный бас совпали с показаниями.",
+    "explanation.zhan.motive": "Предполагаемая материальная выгода. Достоверные сведения о мотиве отсутствуют.",
+    "explanation.zhan.circumstances": "Маска использовалась для музыкальных выступлений. Клубная сумка не обнаружена, а обувь не соответствует описанию преступника.",
+    "explanation.zhan.conclusion": "Жан признан виновным. Он отверг предъявленные обвинения, объяснив совпадения особенностями сценического образа.",
+    "explanation.georgiy.grounds": "Доступ к театральной маске, подходящий рост и размер обуви вызвали подозрение следствия.",
+    "explanation.georgiy.motive": "Не установлен.",
+    "explanation.georgiy.circumstances": "Маска является частью рабочего реквизита. Характер подошвы обуви не соответствует следу, татуировки и клубная сумка отсутствуют.",
+    "explanation.georgiy.conclusion": "Георгий признан виновным. Его объяснения о профессиональном назначении маски не повлияли на итоговое решение.",
+    "explanation.igor.grounds": "Клубная сумка, театральная маска, татуировка и рост Игоря согласуются с показаниями свидетелей.",
+    "explanation.igor.motive": "Не установлен. Следствие рассматривало версию ограбления ради материальной выгоды.",
+    "explanation.igor.circumstances": "Размер обуви Игоря и характер её подошвы не соответствуют обнаруженному отпечатку. Принадлежность следа осталась спорной.",
+    "explanation.igor.conclusion": "Игорь признан виновным. Его объяснения о происхождении клубной атрибутики не изменили итогового решения.",
+    "explanation.semyon.grounds": "Установлено присутствие Семёна в банке незадолго до ограбления. Клубная сумка, рост и показания о посетителе с кофе стали основаниями для обвинения.",
+    "explanation.semyon.motive": "Имеющиеся финансовые затруднения и предполагаемая потребность в деньгах.",
+    "explanation.semyon.circumstances": "Театральная маска, татуировка и соответствующая обувь не обнаружены. Полная хронология пребывания Семёна в банке не была восстановлена до вынесения приговора.",
+    "explanation.semyon.conclusion": "Семён признан виновным. Он продолжает утверждать, что покинул отделение до начала ограбления.",
+    "explanation.lev.grounds": "Театральная маска и приблизительное соответствие роста описанию очевидцев послужили основаниями для подозрения.",
+    "explanation.lev.motive": "Не установлен.",
+    "explanation.lev.circumstances": "Маска сохранилась после театральной постановки. Остальные ключевые приметы не получили подтверждения.",
+    "explanation.lev.conclusion": "Лев признан виновным. Обвинение построено преимущественно на косвенных совпадениях, а похищенные деньги не обнаружены.",
+    "facts.mayak-bag.label": "Сумка ХК «Маяк»",
+    "facts.chinese-mask.label": "Красная маска с золотистыми узорами",
+    "facts.worn-boots-44.label": "Размер обуви и износ пятки",
+    "facts.tall.label": "Рост около 190 см",
+    "facts.left-lighthouse.label": "Маяк на левом предплечье",
+    "hobbies.collector.label": "Коллекционер",
+    "hobbies.sailor.label": "Бывший моряк",
+    "hobbies.mayak-fan.label": "Фанат ХК «Маяк»",
+    "hobbies.coffee-lover.label": "Любит кофе",
+    "evidence.raid-bag.title": "Сумка с камеры",
+    "evidence.raid-bag.description": "На записи камеры наблюдения виден мужчина со спортивной сумкой. На её боковой стороне пришита круглая эмблема.",
+    "detail.raid:bag-emblem.title": "Эмблема ХК «Маяк»",
+    "detail.raid:bag-emblem.analysis.preview": "На синей нашивке изображён маяк с золотистой каймой. Надпись разобрать не удаётся.",
+    "detail.raid:bag-emblem.analysis.details.0": "ХК «Маяк»",
+    "detail.raid:bag-emblem.analysis.details.1": "свободная продажа",
+    "detail.raid:bag-emblem.previewTitle": "Маяк на синей нашивке",
+    "detail.raid:bag-emblem.description": "Найдено точное совпадение. Рисунок используется в символике хоккейного клуба «Маяк». Сумки с такой эмблемой находятся в свободной продаже.",
+    "evidence.raid-bag.ruler": "На кадре нет масштаба в плоскости сумки. Из-за перспективы надёжно определить её размеры нельзя.",
+    "evidence.raid-bag.internet": "По общему виду найдено много похожих сумок. Сначала рассмотрите отличительный рисунок на нашивке.",
+    "evidence.raid-bag.microscope": "Это цифровая запись. При сильном увеличении видны пиксели. Определить состав ткани по ним нельзя.",
+    "evidence.raid-bag.miss": "Видны ремень, молния и швы сумки. На этом участке нет различимых надписей или других отличительных знаков.",
+    "evidence.raid-footprint.title": "След у кассы",
+    "evidence.raid-footprint.description": "Возле кассы обнаружен грязный отпечаток правого ботинка. На фотографии отчётливо виден рисунок подошвы.",
+    "detail.raid:heel-wear.title": "Возможный износ пятки",
+    "detail.raid:heel-wear.description": "У пятки рисунок протектора почти не различим. На остальной части следа виден крупный рельеф. Это похоже на сильно изношенную подошву.",
+    "detail.raid:whole-print.title": "Размер обуви около 43–44",
+    "detail.raid:whole-print.description": "По масштабной линейке длина следа составляет около 30 см. Предположительно обувь 43–44-го размера. Точный размер зависит от модели.",
+    "evidence.raid-footprint.ruler": "По одной части отпечатка нельзя оценить размер обуви. Необходимо измерить весь след от носка до пятки.",
+    "evidence.raid-footprint.internet": "Схожий рисунок протектора встречается у разных моделей рабочей и походной обуви. Установить марку по этому снимку не удалось.",
+    "evidence.raid-footprint.microscope": "На снимке видны мелкие частицы грязи. Фотография не позволяет определить их состав. Физический образец не предоставлен.",
+    "evidence.raid-footprint.miss": "Здесь видна часть общего рисунка протектора. Индивидуальных повреждений на этом участке не различить.",
+    "witness.artem.name": "Артём",
+    "witness.artem.surname": "Соколов",
+    "witness.artem.occupation": "Студент. Между занятиями обычно готовится к семинарам в наушниках.",
+    "explanation.witness:artem.grounds": "Артём сидел у входа и хорошо запомнил сумку. Следствие сочло, что он мог заранее знать, что пронесут мимо него.",
+    "explanation.witness:artem.motive": "Не установлен. Следствие предположило, что студент рассчитывал на долю похищенного.",
+    "explanation.witness:artem.circumstances": "Артём видел сумку лишь мельком и ошибся даже в виде спорта. Связать его с маской или следом у кассы не удалось.",
+    "explanation.witness:artem.conclusion": "Артём признан виновным. Обвинение опиралось на то, что он слишком подробно описал сумку.",
+    "witness.artem.role": "Студент",
+    "witness.artem.introduction": "Я сидел возле входа и слушал музыку. Когда началась суматоха, поднял голову. Мимо меня как раз прошёл какой-то мужчина. Лица я не разглядел, но кое-что запомнил.",
+    "question.artem:saw": "Что вы видели?",
+    "answer.artem:saw": "Какой-то мужчина быстро прошёл мимо меня к выходу. На плече у него висела большая спортивная сумка.",
+    "note.artem:saw": "Спортивная сумка",
+    "question.artem:heard": "Вы что-нибудь слышали?",
+    "answer.artem:heard": "Нет, у меня в наушниках довольно громко играла музыка. Я даже не сразу понял, что происходит.",
+    "question.artem:clothes": "Как выглядел этот человек?",
+    "answer.artem:clothes": "Высокий, в тёмной куртке и какой-то странной маске. Прошёл совсем рядом со мной.",
+    "note.artem:clothes": "Высокий мужчина, тёмная куртка",
+    "question.artem:bag": "Как выглядела сумка?",
+    "answer.artem:bag": "Тёмно-синяя, довольно большая. Сбоку была круглая нашивка с маяком. Кажется, это эмблема футбольного клуба «Маяк».",
+    "note.artem:bag": "Маяк на сумке, возможно, футбольный клуб",
+    "question.artem:sure": "Вы уверены, что это футбольный клуб?",
+    "answer.artem:sure": "Не совсем. У знакомого есть шарф с похожим знаком. Я поэтому и подумал про футбол.",
+    "note.artem:sure": "Маяк на сумке, вид спорта не подтверждён",
+    "retrospective.artem:sure": "Я сначала решил, что это футбол. У знакомого есть шарф с похожим знаком. Теперь понимаю, что перепутал.",
+    "question.artem:height": "Вы можете примерно оценить его рост?",
+    "answer.artem:height": "Я сам ростом около 178 сантиметров, а он был заметно выше меня. Думаю, где-то под метр девяносто.",
+    "note.artem:height": "Мужчина в тёмной куртке, рост около 190 см по оценке очевидца",
+    "question.artem:face": "Вы разглядели маску?",
+    "answer.artem:face": "Не особо. Кажется, она была красноватая, но он прошёл слишком быстро. Лучше спросите кассира.",
+    "note.artem:face": "Маска, возможно красная",
+    "question.artem:emblem-photo": "Мы проверили эмблему. Это хоккейный клуб, а не футбольный. Вы могли ошибиться?",
+    "answer.artem:emblem-photo": "Да, вполне. Я же в спорте почти не разбираюсь. Наверное, перепутал. Но сам рисунок я запомнил правильно. На сумке точно был маяк.",
+    "note.artem:emblem-photo": "Рисунок совпадает с эмблемой ХК «Маяк». Артём перепутал вид спорта",
+    "witness.artem.interviewTitle": "Опрос Артёма",
+    "witness.valentina.name": "Галина",
+    "witness.valentina.surname": "Белова",
+    "witness.valentina.occupation": "Пенсионерка. Сама ведёт домашние счета и привыкла оплачивать квитанции в отделении банка.",
+    "explanation.witness:valentina.grounds": "Галина оказалась в отделении во время налёта. Её рассказ о посетителе с кофе следствие расценило как попытку отвлечь внимание.",
+    "explanation.witness:valentina.motive": "Не установлен. Сведений о финансовых затруднениях нет.",
+    "explanation.witness:valentina.circumstances": "Галина пришла оплатить квитанции и оставила очки дома. Следствие не проверило, какие детали она могла различить без очков.",
+    "explanation.witness:valentina.conclusion": "Галина признана виновной. Её связь с похищенными деньгами так и не установили.",
+    "witness.valentina.role": "Пенсионерка",
+    "witness.valentina.introduction": "Я пришла оплатить коммунальные услуги. Очки, как назло, оставила дома. Испугалась, конечно, когда всё это началось, но кое-что всё-таки заметила.",
+    "question.valentina:doing": "Что вы делали в момент ограбления?",
+    "answer.valentina:doing": "Сидела и ждала своей очереди. Вдруг у кассы стало шумно. Я повернулась и увидела высокого мужчину.",
+    "note.valentina:doing": "Высокий мужчина",
+    "question.valentina:voice": "Вы что-нибудь слышали?",
+    "answer.valentina:voice": "Мужчина требовал деньги. Голос у него был низкий, а говорил он довольно спокойно. Потом что-то металлическое звякнуло.",
+    "note.valentina:voice": "Низкий голос",
+    "question.valentina:coffee": "Вы заметили что-нибудь до ограбления?",
+    "answer.valentina:coffee": "Да, неподалёку от меня сидел мужчина со спортивной сумкой. Он пил кофе и поглядывал на дверь.",
+    "note.valentina:coffee": "Посетитель с сумкой пил кофе",
+    "question.valentina:look": "Насколько высоким был мужчина у кассы?",
+    "answer.valentina:look": "Ох, деточка, точно не скажу. Но он был заметно выше кассирши и большинства людей в зале. Невысоким его точно не назовёшь.",
+    "note.valentina:look": "Высокий рост, приблизительно",
+    "question.valentina:keys": "Что именно звякнуло?",
+    "answer.valentina:keys": "Похоже на связку ключей. У моего покойного мужа такие были. Хотя, может, это застёжка сумки так звякнула.",
+    "note.valentina:keys": "Возможный звон ключей или застёжки",
+    "question.valentina:visitor": "Посетитель с кофе был преступником?",
+    "answer.valentina:visitor": "Не знаю. Пока я смотрела на кассу, он куда-то делся. Сумки у них вроде похожие, но утверждать не буду.",
+    "note.valentina:visitor": "Личность посетителя не установлена",
+    "question.valentina:visitor-face": "Вы запомнили внешность посетителя с кофе?",
+    "answer.valentina:visitor-face": "Нет, лица не разглядела. Помню только стаканчик и спортивную сумку рядом с ним.",
+    "witness.valentina.interviewTitle": "Опрос Галины",
+    "witness.elena.name": "Елена",
+    "witness.elena.surname": "Крылова",
+    "witness.elena.occupation": "Кассир банка. Принимает платежи, выдаёт деньги и сверяет остаток в кассе в конце смены.",
+    "explanation.witness:elena.grounds": "Елена работала за кассой и знала порядок выдачи наличных. Следствие заподозрило, что она могла инсценировать ограбление.",
+    "explanation.witness:elena.motive": "Следствие предположило, что Елена хотела скрыть недостачу. Сама недостача до налёта не подтверждена.",
+    "explanation.witness:elena.circumstances": "Елена описала маску и татуировку человека, который потребовал деньги. Доказательств того, что она знала его до налёта, нет.",
+    "explanation.witness:elena.conclusion": "Елена признана виновной. В основу приговора легла версия об инсценировке, которую она отвергла.",
+    "witness.elena.role": "Кассир",
+    "witness.elena.introduction": "Я работала за кассой, когда ко мне подошёл мужчина в маске. Он потребовал деньги. Всё случилось очень быстро, но некоторые детали я хорошо запомнила.",
+    "question.elena:happened": "Что именно произошло?",
+    "answer.elena:happened": "Он подошёл к моей кассе и потребовал отдать деньги. Я испугалась и сделала то, что он сказал. Он сложил деньги в спортивную сумку и ушёл.",
+    "note.elena:happened": "Спортивная сумка",
+    "question.elena:appearance": "Как выглядел преступник?",
+    "answer.elena:appearance": "Довольно высокий мужчина. На лице была необычная красная маска. Когда он потянулся за деньгами, рукав куртки задрался, и я заметила татуировку.",
+    "note.elena:appearance": "Красная маска, татуировка",
+    "question.elena:trace": "Вы заметили что-нибудь после его ухода?",
+    "answer.elena:trace": "Когда он ушёл, я вышла из-за кассы. На полу остался грязный след ботинка. Показала его полицейским.",
+    "note.elena:trace": "След возле кассы",
+    "question.elena:mask": "Как выглядела его маска?",
+    "answer.elena:mask": "Красная, с золотистыми узорами вокруг глаз и на лбу. Она напоминала китайскую театральную маску. Я видела похожие на выставке.",
+    "note.elena:mask": "Красная маска с золотистыми узорами",
+    "question.elena:tattoo": "Что было изображено на татуировке?",
+    "answer.elena:tattoo": "Маяк. Такая высокая башня с фонарём наверху, а внизу что-то похожее на волны.",
+    "note.elena:tattoo": "Татуировка маяка",
+    "question.elena:arm": "На какой руке была татуировка?",
+    "answer.elena:arm": "На левой, чуть выше запястья. Именно эту руку он протянул за деньгами.",
+    "note.elena:arm": "Маяк на левом предплечье",
+    "question.elena:ring": "На правой руке вы что-нибудь заметили?",
+    "answer.elena:ring": "Да, на ней блеснуло широкое кольцо, может, даже перстень. На каком пальце – не помню.",
+    "note.elena:ring": "Кольцо или перстень на правой руке, палец неизвестен",
+    "question.elena:bag": "Вы рассмотрели спортивную сумку?",
+    "answer.elena:bag": "Она была тёмная, с длинным ремнём. Какой-то рисунок сбоку был, но сумка оказалась повёрнута не ко мне.",
+    "note.elena:bag": "Тёмная сумка с нашивкой",
+    "question.elena:heel-photo": "Вы уверены, что след оставил преступник?",
+    "answer.elena:heel-photo": "Думаю, да. Незадолго до этого пол возле кассы вытерли. Когда мужчина ушёл, там появился этот след.",
+    "note.elena:heel-photo": "Вероятная связь следа с преступником",
+    "witness.elena.interviewTitle": "Опрос Елены",
+    "person.valeriy.name": "Валерий Гаврилов",
+    "person.valeriy.surname": "Гаврилов",
+    "person.valeriy.occupation": "Тренер детской секции. Учит ребят держаться на коньках и разыгрывает с ними игровые комбинации.",
+    "person.valeriy.biography": "Женат. Тренирует детей в ХК «Маяк» и регулярно ходит на домашние матчи.\nБоится медицинских процедур. Часто покупает кофе перед тренировкой.",
+    "person.valeriy.details.0": "Рост 189 см",
+    "person.valeriy.details.1": "Размер обуви 43–44",
+    "person.valeriy.details.2": "Спортивное телосложение",
+    "person.valeriy.details.3": "Нет татуировок",
+    "person.valeriy.personality": "Требовательный и дисциплинированный, следит за внешним видом.",
+    "person.valeriy.inventory": "Сумка ХК «Маяк», тренерские кроссовки, тёмная спортивная куртка. Носит обручальное кольцо на правой руке. Театральная маска среди известных вещей не значится.",
+    "person.denis-korovin.name": "Денис Коровин",
+    "person.denis-korovin.surname": "Коровин",
+    "person.denis-korovin.occupation": "Электрик ЖКХ. По заявкам жильцов ищет неисправности в проводке и восстанавливает освещение в подъездах.",
+    "person.denis-korovin.biography": "Женат, двое детей. Болеет за ХК «Маяк», состоит в объединении «Морские Дьяволы».\nСобирает клубную атрибутику. Часто покупает кофе по дороге на работу. Запевала в фанатском секторе. Его звучный бас подхватывает вся трибуна.",
+    "person.denis-korovin.details.0": "Рост 190 см",
+    "person.denis-korovin.details.1": "Размер обуви 43–44",
+    "person.denis-korovin.details.2": "Крепкое телосложение",
+    "person.denis-korovin.details.3": "Есть татуировки",
+    "person.denis-korovin.personality": "Вспыльчивый и разговорчивый, пользуется уважением коллег.",
+    "person.denis-korovin.inventory": "Тёмно-синяя сумка ХК «Маяк», красная театральная маска с золотистыми узорами (для матчей), старые высокие рабочие ботинки с крупным протектором и сильно потёртой правой пяткой. Тёмная куртка и кольцо на правой руке. Рабочие ключи.",
+    "person.konstantin.name": "Константин Редько",
+    "person.konstantin.surname": "Редько",
+    "person.konstantin.occupation": "Охранник. На смене проверяет пропуска и обходит территорию. Все происшествия заносит в журнал.",
+    "person.konstantin.biography": "Холост. Посещает домашние матчи «Маяка».\nЛюбит пешие прогулки.",
+    "person.konstantin.details.0": "Рост 191 см",
+    "person.konstantin.details.1": "Размер обуви 43–44",
+    "person.konstantin.details.2": "Спортивное телосложение",
+    "person.konstantin.details.3": "Нет татуировок",
+    "person.konstantin.personality": "Исполнительный, вежливый, часто соглашается на дополнительные смены.",
+    "person.konstantin.inventory": "Сумка ХК «Маяк», красная маска с золотистым рисунком после мероприятия, старые прогулочные ботинки с крупным протектором и изношенной пяткой. Новые служебные ботинки. Связка ключей, тёмная куртка, декоративный перстень на правой руке.",
+    "person.stepan.name": "Степан Лапин",
+    "person.stepan.surname": "Лапин",
+    "person.stepan.occupation": "Курьер. Доставляет заказы по городу. Перед выездом отмечает на карте, где удобнее забрать сразу несколько посылок.",
+    "person.stepan.biography": "Холост. Активный участник фан-сектора ХК «Маяк».\nСобирает шарфы и флаги. Предпочитает энергетические напитки.",
+    "person.stepan.details.0": "Рост 168 см",
+    "person.stepan.details.1": "Размер обуви 43–44",
+    "person.stepan.details.2": "Худощавое телосложение",
+    "person.stepan.details.3": "Есть татуировки",
+    "person.stepan.personality": "Шумный, энергичный, легко заводит знакомства.",
+    "person.stepan.inventory": "Сумка ХК «Маяк», красная маска с золотистыми узорами для матчей, высокие ботинки с крупным протектором и потёртой пяткой. Носит тёмную куртку, декоративное кольцо на правой руке.",
+    "person.igor.name": "Игорь Савостьянов",
+    "person.igor.surname": "Савостьянов",
+    "person.igor.occupation": "Менеджер по продажам. Ведёт переговоры с покупателями, рассчитывает стоимость заказа и согласует сроки поставки.",
+    "person.igor.biography": "Женат, двое детей. Шесть лет назад завершил карьеру в молодёжном составе ХК «Маяк».\nСейчас редко следит за спортом. Любит чёрный кофе.",
+    "person.igor.details.0": "Рост 186 см",
+    "person.igor.details.1": "Размер обуви 41–42",
+    "person.igor.details.2": "Спортивное телосложение",
+    "person.igor.details.3": "Есть татуировки",
+    "person.igor.personality": "Сдержанный, предпочитает кабинетную работу.",
+    "person.igor.inventory": "Старая сумка ХК «Маяк», форма и красная маска с золотистыми узорами с командного праздника. Туфли и лёгкие кроссовки. Обручальное кольцо справа.",
+    "person.semyon.name": "Семён Полозов",
+    "person.semyon.surname": "Полозов",
+    "person.semyon.occupation": "Продавец спорттоваров. Помогает покупателям подобрать экипировку и объясняет, чем отличаются похожие модели.",
+    "person.semyon.biography": "Женат. Хорошо знает клубную атрибутику, иногда смотрит хоккей дома.\nИспытывает небольшие финансовые трудности. Любит кофе с молоком.",
+    "person.semyon.details.0": "Рост 185 см",
+    "person.semyon.details.1": "Размер обуви 44–45",
+    "person.semyon.details.2": "Склонность к полноте",
+    "person.semyon.details.3": "Нет татуировок",
+    "person.semyon.personality": "Доброжелательный и разговорчивый.",
+    "person.semyon.inventory": "Сумка ХК «Маяк», низкие кроссовки, тёмная куртка, обручальное кольцо на правой руке. Утром заходил в банк. Время ухода на момент опроса ещё проверяется.",
+    "person.makar.name": "Макар Суслин",
+    "person.makar.surname": "Суслин",
+    "person.makar.occupation": "Таксист. Возит пассажиров по городу. Умеет объяснить дорогу по ориентирам, даже если человек не знает адреса.",
+    "person.makar.biography": "Разведён. Двадцать лет служил на Северном флоте, вышел в запас.\nСобирает этнические маски. Любит крепкий кофе.",
+    "person.makar.details.0": "Рост 192 см",
+    "person.makar.details.1": "Размер обуви 43–44",
+    "person.makar.details.2": "Крупное телосложение",
+    "person.makar.details.3": "Есть татуировки",
+    "person.makar.personality": "Спокоен и немногословен, к спорту равнодушен.",
+    "person.makar.inventory": "Красная китайская театральная маска с золотистым рисунком, старые высокие ботинки с крупным протектором и изношенной правой пяткой. Однотонная тёмная дорожная сумка. Автомобильные ключи, перстень справа.",
+    "person.pyotr.name": "Пётр Иванович Шустов",
+    "person.pyotr.surname": "Шустов",
+    "person.pyotr.occupation": "Бывший смотритель маяка. Во время дежурств следил за огнём маяка и записывал в журнал, как менялась видимость в море.",
+    "person.pyotr.biography": "Вдовец. Служил на флоте.\nРыбачит и мастерит деревянные модели кораблей.",
+    "person.pyotr.details.0": "Рост 188 см",
+    "person.pyotr.details.1": "Размер обуви 43–44",
+    "person.pyotr.details.2": "Сухощавое телосложение",
+    "person.pyotr.details.3": "Есть татуировки",
+    "person.pyotr.personality": "Живёт уединённо. Хоккеем не интересуется.",
+    "person.pyotr.inventory": "Сумка ХК «Маяк», подарок внука. Старые рыбацкие ботинки с крупным протектором и сильно потёртой пяткой. Носит тёмную куртку и сохранил обручальное кольцо. Маска среди известных вещей не значится.",
+    "person.anatoliy.name": "Анатолий «Толя» Дубов",
+    "person.anatoliy.surname": "Дубов",
+    "person.anatoliy.occupation": "Грузчик склада. Разгружает машины и расставляет товар по секциям так, чтобы нужную партию можно было быстро забрать.",
+    "person.anatoliy.biography": "Не женат. Увлекается ремонтом старых мотоциклов.\nСпортом почти не интересуется. Предпочитает крепкий чай.",
+    "person.anatoliy.details.0": "Рост 193 см",
+    "person.anatoliy.details.1": "Размер обуви 44–45",
+    "person.anatoliy.details.2": "Мощное телосложение",
+    "person.anatoliy.details.3": "Есть татуировки",
+    "person.anatoliy.personality": "Молчалив, не любит шумные компании.",
+    "person.anatoliy.inventory": "Вместительная дорожная сумка без эмблемы, высокие рабочие ботинки с крупным протектором и стёртой пяткой, ключи от склада и гаража, тёмная куртка. После старой травмы иногда прихрамывает.",
+    "person.zhan.name": "Жан Тимофеев",
+    "person.zhan.surname": "Тимофеев",
+    "person.zhan.occupation": "Рок-музыкант. На репетициях вместе с группой подбирает аранжировки и составляет программу концерта.",
+    "person.zhan.biography": "Не женат. Выступает с группой в барах и клубах.\nЛюбит крепкий кофе. Поёт басом. Его густой голос слышен даже без микрофона.",
+    "person.zhan.details.0": "Рост 190 см",
+    "person.zhan.details.1": "Размер обуви 42–43",
+    "person.zhan.details.2": "Среднее телосложение",
+    "person.zhan.details.3": "Есть татуировки",
+    "person.zhan.personality": "Эксцентричен, предпочитает ночной образ жизни.",
+    "person.zhan.inventory": "Красная китайская театральная маска с золотистыми узорами, чёрная сумка для аппаратуры, сценические туфли и кожаные полуботинки, тёмная одежда, декоративные кольца, в том числе справа.",
+    "person.georgiy.name": "Георгий «Гоша» Кислов",
+    "person.georgiy.surname": "Кислов",
+    "person.georgiy.occupation": "Аниматор. Проводит детские праздники. Меняет сценарий на ходу, если ребята теряют интерес к игре.",
+    "person.georgiy.biography": "Холост. Любит детей.\nК спорту равнодушен.",
+    "person.georgiy.details.0": "Рост 187 см",
+    "person.georgiy.details.1": "Размер обуви 43–44",
+    "person.georgiy.details.2": "Среднее телосложение",
+    "person.georgiy.details.3": "Нет татуировок",
+    "person.georgiy.personality": "Весёлый и артистичный, легко находит общий язык с окружающими.",
+    "person.georgiy.inventory": "Доступна прокатная красная китайская театральная маска с золотистыми узорами. Использует серую сумку и мягкую сменную обувь.",
+    "person.lev.name": "Лев «Лёва» Мячин",
+    "person.lev.surname": "Мячин",
+    "person.lev.occupation": "Вожатый лагеря. Организует игры и походы для своего отряда. В дождливые дни устраивает турниры в корпусе.",
+    "person.lev.biography": "Холост. Недавно переехал в город, вне сезона берётся за подработки.\nУвлекается настольными играми и фотографией.",
+    "person.lev.details.0": "Рост 183 см",
+    "person.lev.details.1": "Размер обуви 42–43",
+    "person.lev.details.2": "Худощавое телосложение",
+    "person.lev.details.3": "Нет татуировок",
+    "person.lev.personality": "Активный и общительный.",
+    "person.lev.inventory": "Красная театральная маска с золотистым рисунком после постановки, обычный рюкзак, кеды и лёгкая спортивная обувь.",
+    "wrongExplanation": "Версия не подтвердилась. Сопоставьте показания о маске, эмблеме, татуировке, росте и обуви.",
+    "facts.deep-bass.label": "Густой, звучный бас",
+    "question.valentina:bass": "Чем вам запомнился его голос?",
+    "answer.valentina:bass": "Бас у него хороший, как у Левитана. Он и не кричал, а каждое слово на весь зал слышно.",
+    "note.valentina:bass": "Звучный бас, как у Левитана"
+  },
+  "en": {
+    "title": "Bank robbery",
+    "difficulty": "Easy",
+    "description": "Three witnesses. One mask. Find who escaped with the money.",
+    "briefing": "This morning a man in an unusual mask robbed a small branch of the city bank. He demanded money from the teller and escaped before the police arrived. Nobody saw his face, but three witnesses remember different details. The camera recorded his bag, and a boot print was left by the counter. The police have identified a group of possible suspects. Check the statements, study the evidence and compare your findings with the personal files.",
+    "when": "Today, 10:15",
+    "where": "Bank branch",
+    "setting.0": "Time: 10:15 a.m.",
+    "setting.1": "Place: a small city bank branch.",
+    "setting.2": "A student, a pensioner and a cashier were inside.",
+    "setting.3": "A mask hid the robber’s face. The cameras did not capture it clearly.",
+    "explanation.valeriy.grounds": "Valeriy’s height, club bag and some details of his clothing match the eyewitness accounts.",
+    "explanation.valeriy.motive": "No motive was established. Investigators considered the possibility of personal financial difficulties.",
+    "explanation.valeriy.circumstances": "There is no confirmation that he owned a theatre mask. He has no tattoos, and none of his known footwear matches the print.",
+    "explanation.valeriy.conclusion": "Despite the discrepancies in the case file, Valeriy was convicted. He denies any involvement in the robbery.",
+    "explanation.makar.grounds": "A theatre mask, a tattoo, his height and worn boots match the description of the robber.",
+    "explanation.makar.motive": "Financial gain was suspected. The exact circumstances remain unknown.",
+    "explanation.makar.circumstances": "Investigators could not confirm that Makar owned the bag bearing the Mayak hockey club emblem. He attributed his tattoo to his years in the navy.",
+    "explanation.makar.conclusion": "Makar was convicted and taken into custody. The stolen money was never found.",
+    "explanation.pyotr.grounds": "A club bag, a tattoo, Pyotr’s height and the wear on his shoes are consistent with the evidence.",
+    "explanation.pyotr.motive": "No motive was established.",
+    "explanation.pyotr.circumstances": "Pyotr received the bag as a gift from his grandson. The tattoo dates back to his years at sea. Investigators could not confirm that he owned a theatre mask.",
+    "explanation.pyotr.conclusion": "Pyotr was convicted. He maintained his innocence throughout the trial.",
+    "explanation.denis-korovin.grounds": "The club bag, red theatre mask, tattoos, height and wear on his boots matched the evidence. Galina recalled a resonant bass voice. Korovin leads the chants in the stands.",
+    "explanation.denis-korovin.motive": "Denis had mounting debts and was hiding his financial troubles from his family.",
+    "explanation.denis-korovin.circumstances": "The customer with the coffee was Semyon Polozov, who left the bank before the robbery. Artyom mistook hockey for football. The other details were not decisive.",
+    "explanation.denis-korovin.conclusion": "Denis confessed. Police found and recovered the stolen money.",
+    "explanation.konstantin.grounds": "A club bag, a theatre mask, his height and worn boots match the description of the robber. His signet ring added to the suspicion.",
+    "explanation.konstantin.motive": "Investigators suspected that he sought to profit from the robbery.",
+    "explanation.konstantin.circumstances": "Konstantin has no tattoos. The design the teller saw remains unexplained.",
+    "explanation.konstantin.conclusion": "Konstantin was convicted. The stolen money was never found, and he did not admit guilt.",
+    "explanation.anatoliy.grounds": "His height and worn work boots match parts of the eyewitness accounts. A bunch of keys could have caused the metallic jingle.",
+    "explanation.anatoliy.motive": "No motive was established.",
+    "explanation.anatoliy.circumstances": "His known belongings include neither club merchandise nor a theatre mask. His voice does not sound like the bass the witness recalled.",
+    "explanation.anatoliy.conclusion": "Anatoliy was convicted. Many circumstances of the crime remain unexplained.",
+    "explanation.stepan.grounds": "Club merchandise, a theatre mask, a tattoo and worn boots match the main evidence.",
+    "explanation.stepan.motive": "Financial gain was suspected. No other circumstances were established.",
+    "explanation.stepan.circumstances": "Stepan is 168 cm tall, significantly shorter than the witnesses described. The discrepancy was never explained.",
+    "explanation.stepan.conclusion": "Stepan was convicted. Despite several matches, investigators could not fully reconstruct the robbery.",
+    "explanation.zhan.grounds": "The red theatre mask, height, rings and resonant bass voice matched witness accounts.",
+    "explanation.zhan.motive": "No reliable information about a motive was available.",
+    "explanation.zhan.circumstances": "Zhan used the mask for musical performances. No club bag was found, and his shoes do not match the description of the robber.",
+    "explanation.zhan.conclusion": "Zhan was convicted. He denied the charges, explaining that the similarities were part of his stage persona.",
+    "explanation.georgiy.grounds": "Access to a theatre mask, the right height and shoe size drew the investigators’ attention.",
+    "explanation.georgiy.motive": "No motive was established.",
+    "explanation.georgiy.circumstances": "The mask is a stage prop. The tread on his shoes does not match the print, and he has neither tattoos nor a club bag.",
+    "explanation.georgiy.conclusion": "Georgiy was convicted. His explanation that he used the mask for work did not affect the verdict.",
+    "explanation.igor.grounds": "A club bag, a theatre mask, a tattoo and Igor’s height match the witness accounts.",
+    "explanation.igor.motive": "No motive was established. Investigators considered financial gain as a possible reason for the robbery.",
+    "explanation.igor.circumstances": "Igor’s shoe size and sole pattern do not match the print. The origin of the print remained in dispute.",
+    "explanation.igor.conclusion": "Igor was convicted. His explanation of how he acquired the club merchandise did not change the verdict.",
+    "explanation.semyon.grounds": "Semyon was in the bank shortly before the robbery. His club bag, height and the accounts of a customer with coffee formed the basis of the charge.",
+    "explanation.semyon.motive": "He was having financial difficulties and was presumed to need money.",
+    "explanation.semyon.circumstances": "No theatre mask, tattoo or matching shoes were found. Investigators had not established the full timeline of his visit by the time of the verdict.",
+    "explanation.semyon.conclusion": "Semyon was convicted. He maintains that he left the branch before the robbery began.",
+    "explanation.lev.grounds": "A theatre mask and a height roughly matching the eyewitness accounts raised suspicions.",
+    "explanation.lev.motive": "No motive was established.",
+    "explanation.lev.circumstances": "Lev kept the mask after a theatre production. The other key details could not be confirmed.",
+    "explanation.lev.conclusion": "Lev was convicted. The case relied mostly on circumstantial similarities, and the stolen money was never found.",
+    "facts.mayak-bag.label": "Mayak HC bag",
+    "facts.chinese-mask.label": "Red mask with gold patterns",
+    "facts.worn-boots-44.label": "Shoe size and heel wear",
+    "facts.tall.label": "Around 190 cm tall",
+    "facts.left-lighthouse.label": "Lighthouse on the left forearm",
+    "hobbies.collector.label": "Collector",
+    "hobbies.sailor.label": "Former sailor",
+    "hobbies.mayak-fan.label": "Mayak HC fan",
+    "hobbies.coffee-lover.label": "Coffee lover",
+    "evidence.raid-bag.title": "Bag on camera",
+    "evidence.raid-bag.description": "The security footage shows a man carrying a sports bag. A round emblem is sewn onto its side.",
+    "detail.raid:bag-emblem.title": "Mayak HC emblem",
+    "detail.raid:bag-emblem.analysis.preview": "A lighthouse with a gold border appears on the blue patch. The lettering is illegible.",
+    "detail.raid:bag-emblem.analysis.details.0": "Mayak HC",
+    "detail.raid:bag-emblem.analysis.details.1": "sold to the public",
+    "detail.raid:bag-emblem.previewTitle": "Lighthouse on a blue patch",
+    "detail.raid:bag-emblem.description": "An exact match. The design belongs to Mayak hockey club. Anyone can buy a bag with this emblem.",
+    "evidence.raid-bag.ruler": "There is no scale in the plane of the bag. Perspective makes it impossible to measure reliably.",
+    "evidence.raid-bag.internet": "Many bags look similar. Examine the distinctive design on the patch first.",
+    "evidence.raid-bag.microscope": "This is a digital recording. High magnification reveals pixels. They cannot tell us what the fabric is made of.",
+    "evidence.raid-bag.miss": "The strap, zip and seams are visible. There is no legible lettering or distinctive marking here.",
+    "evidence.raid-footprint.title": "Print by the counter",
+    "evidence.raid-footprint.description": "A muddy right boot print was found by the counter. The photo clearly shows the tread.",
+    "detail.raid:heel-wear.title": "Possible heel wear",
+    "detail.raid:heel-wear.description": "The tread is barely visible at the heel. The rest of the print shows a deep pattern. The sole may be badly worn.",
+    "detail.raid:whole-print.title": "Estimated shoe size 43–44",
+    "detail.raid:whole-print.description": "The scale shows a print about 30 cm long. That suggests an EU shoe size of 43–44. The exact size depends on the model.",
+    "evidence.raid-footprint.ruler": "A partial print cannot tell us the shoe size. Measure the whole print from toe to heel.",
+    "evidence.raid-footprint.internet": "Several brands of work and hiking boots use similar tread patterns. The photo cannot identify the brand.",
+    "evidence.raid-footprint.microscope": "Tiny particles of dirt are visible. We have no physical sample and cannot determine their composition from a photo.",
+    "evidence.raid-footprint.miss": "This shows part of the tread pattern. No distinctive damage is visible in this area.",
+    "witness.artem.name": "Artyom",
+    "witness.artem.surname": "Sokolov",
+    "witness.artem.occupation": "Student. He often wears headphones while preparing for seminars between classes.",
+    "explanation.witness:artem.grounds": "Artyom sat near the entrance and remembered the bag in detail. Investigators suspected that he knew in advance what would be carried past him.",
+    "explanation.witness:artem.motive": "No motive was established. Investigators suspected the student expected a share of the stolen money.",
+    "explanation.witness:artem.circumstances": "Artyom only glimpsed the bag and even got the sport wrong. No link was established between him and the mask or the footprint by the counter.",
+    "explanation.witness:artem.conclusion": "Artyom was convicted. The case against him rested on how precisely he described the bag.",
+    "witness.artem.role": "Student",
+    "witness.artem.introduction": "I was sitting by the entrance listening to music. When the commotion started, I looked up. A man was just walking past me. I didn’t see his face clearly, but I remember a few things.",
+    "question.artem:saw": "What did you see?",
+    "answer.artem:saw": "A man hurried past me towards the exit. He had a large sports bag over his shoulder.",
+    "note.artem:saw": "Sports bag",
+    "question.artem:heard": "Did you hear anything?",
+    "answer.artem:heard": "No, the music in my headphones was pretty loud. It took me a moment to realise what was going on.",
+    "question.artem:clothes": "What did he look like?",
+    "answer.artem:clothes": "Tall, in a dark jacket and a strange mask. He walked right past me.",
+    "note.artem:clothes": "Tall man in a dark jacket",
+    "question.artem:bag": "What did the bag look like?",
+    "answer.artem:bag": "Dark blue and quite big. It had a round patch with a lighthouse on the side. I think it was the Mayak football club emblem.",
+    "note.artem:bag": "Lighthouse on the bag, possibly a football club",
+    "question.artem:sure": "Are you sure it was a football club?",
+    "answer.artem:sure": "Not really. Someone I know has a scarf with a similar emblem. That’s why I thought of football.",
+    "note.artem:sure": "Lighthouse on the bag, sport unconfirmed",
+    "retrospective.artem:sure": "At first I thought it was football. Someone I know has a scarf with a similar emblem. Now I realise I mixed them up.",
+    "question.artem:height": "Can you estimate his height?",
+    "answer.artem:height": "I’m about 178 centimetres tall and he was noticeably taller than me. I’d say close to 190.",
+    "note.artem:height": "Man in a dark jacket, about 190 cm tall according to a witness",
+    "question.artem:face": "Did you get a good look at the mask?",
+    "answer.artem:face": "Not really. I think it was reddish, but he went by too fast. Better ask the teller.",
+    "note.artem:face": "Possibly a red mask",
+    "question.artem:emblem-photo": "We checked the emblem. It belongs to a hockey club, not a football club. Could you have been mistaken?",
+    "answer.artem:emblem-photo": "Yes, quite possibly. I hardly know anything about sport. I must have mixed them up. But I remember the design clearly. There was definitely a lighthouse on the bag.",
+    "note.artem:emblem-photo": "The design matches Mayak hockey club. Artyom mixed up the sports",
+    "witness.artem.interviewTitle": "Interview with Artyom",
+    "witness.valentina.name": "Galina",
+    "witness.valentina.surname": "Belova",
+    "witness.valentina.occupation": "Retiree. She manages her household bills herself and prefers to pay them at a bank branch.",
+    "explanation.witness:valentina.grounds": "Galina was in the branch during the robbery. Investigators interpreted her account of the customer with coffee as an attempt to mislead them.",
+    "explanation.witness:valentina.motive": "No motive was established. There was no evidence of financial trouble.",
+    "explanation.witness:valentina.circumstances": "Galina came to pay her bills and had left her glasses at home. Investigators never checked what she could see without them.",
+    "explanation.witness:valentina.conclusion": "Galina was convicted. No connection between her and the stolen money was ever established.",
+    "witness.valentina.role": "Retiree",
+    "witness.valentina.introduction": "I came to pay my utility bills. Just my luck, I’d left my glasses at home. I was scared when it all started, of course, but I did notice a few things.",
+    "question.valentina:doing": "What were you doing when the robbery happened?",
+    "answer.valentina:doing": "I was sitting there waiting my turn. Suddenly there was a commotion at the counter. I turned and saw a tall man.",
+    "note.valentina:doing": "Tall man",
+    "question.valentina:voice": "Did you hear anything?",
+    "answer.valentina:voice": "The man was demanding money. His voice was deep, but he sounded quite calm. Then I heard a metallic jingle.",
+    "note.valentina:voice": "Deep voice",
+    "question.valentina:coffee": "Did you notice anything before the robbery?",
+    "answer.valentina:coffee": "Yes, a man with a sports bag was sitting near me. He was drinking coffee and glancing at the door.",
+    "note.valentina:coffee": "A visitor with a bag was drinking coffee",
+    "question.valentina:look": "How tall was the man at the counter?",
+    "answer.valentina:look": "Oh dear, I couldn’t say exactly. But he was noticeably taller than the teller and most people in the hall. He certainly wasn’t short.",
+    "note.valentina:look": "Tall, by a rough estimate",
+    "question.valentina:keys": "What made that jingling sound?",
+    "answer.valentina:keys": "It sounded like a bunch of keys. My late husband had some like that. Though it might have been the clasp on the bag.",
+    "note.valentina:keys": "Possibly keys or a bag clasp",
+    "question.valentina:visitor": "Was the man drinking coffee the robber?",
+    "answer.valentina:visitor": "I don’t know. While I was watching the counter, he disappeared. Their bags looked similar, but I can’t be sure.",
+    "note.valentina:visitor": "The visitor hasn’t been identified",
+    "question.valentina:visitor-face": "Do you remember what the man drinking coffee looked like?",
+    "answer.valentina:visitor-face": "No, I couldn’t see his face clearly. All I remember is the cup and the sports bag beside him.",
+    "witness.valentina.interviewTitle": "Interview with Galina",
+    "witness.elena.name": "Elena",
+    "witness.elena.surname": "Krylova",
+    "witness.elena.occupation": "Bank teller. She takes payments, dispenses cash and balances her till at the end of each shift.",
+    "explanation.witness:elena.grounds": "Elena worked at the counter and knew the cash handling procedures. Investigators suspected she had staged the robbery.",
+    "explanation.witness:elena.motive": "Investigators suspected that Elena wanted to hide a cash shortage. There was no evidence of a shortage before the raid.",
+    "explanation.witness:elena.circumstances": "Elena described the mask and tattoo of the person who demanded the money. There was no evidence that she knew him before the raid.",
+    "explanation.witness:elena.conclusion": "Elena was convicted on the theory that she had staged the robbery, a claim she denied.",
+    "witness.elena.role": "Bank teller",
+    "witness.elena.introduction": "I was working at the counter when a man in a mask came up to me. He demanded money. It happened very quickly, but I remember a few details clearly.",
+    "question.elena:happened": "What exactly happened?",
+    "answer.elena:happened": "He came up to my counter and demanded the money. I was scared and did as he said. He put the money in a sports bag and left.",
+    "note.elena:happened": "Sports bag",
+    "question.elena:appearance": "What did the robber look like?",
+    "answer.elena:appearance": "A fairly tall man. He had an unusual red mask on. When he reached for the money, his jacket sleeve rode up and I noticed a tattoo.",
+    "note.elena:appearance": "Red mask and a tattoo",
+    "question.elena:trace": "Did you notice anything after he left?",
+    "answer.elena:trace": "I stepped out from behind the counter after he left. There was a muddy boot print on the floor. I showed it to the police.",
+    "note.elena:trace": "Boot print by the counter",
+    "question.elena:mask": "What did his mask look like?",
+    "answer.elena:mask": "Red, with gold patterns around the eyes and on the forehead. It reminded me of a Chinese theatre mask. I saw similar ones at an exhibition.",
+    "note.elena:mask": "Red mask with gold patterns",
+    "question.elena:tattoo": "What did the tattoo show?",
+    "answer.elena:tattoo": "A lighthouse. A tall tower with a lantern at the top and something like waves below.",
+    "note.elena:tattoo": "Lighthouse tattoo",
+    "question.elena:arm": "Which arm was the tattoo on?",
+    "answer.elena:arm": "The left, just above the wrist. That’s the hand he reached out with to take the money.",
+    "note.elena:arm": "Lighthouse on the left forearm",
+    "question.elena:ring": "Did you notice anything on his right hand?",
+    "answer.elena:ring": "Yes, I saw a wide ring glint on his hand, possibly a signet ring. I can’t remember which finger.",
+    "note.elena:ring": "Ring or signet ring on the right hand, finger unknown",
+    "question.elena:bag": "Did you get a good look at the sports bag?",
+    "answer.elena:bag": "It was dark, with a long strap. There was some kind of design on the side, but the bag was turned away from me.",
+    "note.elena:bag": "Dark bag with a patch",
+    "question.elena:heel-photo": "Are you sure the robber left that print?",
+    "answer.elena:heel-photo": "I think so. The floor by the counter had been mopped just before that. When the man left, the print was there.",
+    "note.elena:heel-photo": "The print probably belongs to the robber",
+    "witness.elena.interviewTitle": "Interview with Elena",
+    "person.valeriy.name": "Valeriy Gavrilov",
+    "person.valeriy.surname": "Gavrilov",
+    "person.valeriy.occupation": "Youth hockey coach. He teaches children to skate and practises passing plays with them.",
+    "person.valeriy.biography": "Married. Coaches children at Mayak HC and regularly attends home games.\nAfraid of medical procedures. Often buys coffee before practice.",
+    "person.valeriy.details.0": "Height 189 cm",
+    "person.valeriy.details.1": "EU shoe size 43–44",
+    "person.valeriy.details.2": "Athletic build",
+    "person.valeriy.details.3": "No tattoos",
+    "person.valeriy.personality": "Demanding and disciplined, takes care of his appearance.",
+    "person.valeriy.inventory": "A Mayak HC bag, coaching trainers and a dark tracksuit jacket. Wears a wedding ring on his right hand. No theatre mask is listed among his known possessions.",
+    "person.denis-korovin.name": "Denis Korovin",
+    "person.denis-korovin.surname": "Korovin",
+    "person.denis-korovin.occupation": "Municipal electrician. He responds to residents’ calls about faulty wiring and repairs the lighting in stairwells.",
+    "person.denis-korovin.biography": "Married with two children. Supports Mayak HC and belongs to the Sea Devils supporters group.\nCollects club memorabilia. Often buys coffee on his way to work. He leads the chants in the supporters’ section. The whole stand joins in when they hear his resonant bass.",
+    "person.denis-korovin.details.0": "Height 190 cm",
+    "person.denis-korovin.details.1": "EU shoe size 43–44",
+    "person.denis-korovin.details.2": "Sturdy build",
+    "person.denis-korovin.details.3": "Has tattoos",
+    "person.denis-korovin.personality": "Quick-tempered and talkative, respected by his colleagues.",
+    "person.denis-korovin.inventory": "A dark blue Mayak HC bag, a red theatre mask with gold patterns for games and old high work boots with deep tread and a badly worn right heel. A dark jacket and a ring on his right hand. Work keys.",
+    "person.konstantin.name": "Konstantin Redko",
+    "person.konstantin.surname": "Redko",
+    "person.konstantin.occupation": "Security guard. He checks passes and patrols the grounds, logging any incidents during his shift.",
+    "person.konstantin.biography": "Single. Attends Mayak home games.\nEnjoys long walks.",
+    "person.konstantin.details.0": "Height 191 cm",
+    "person.konstantin.details.1": "EU shoe size 43–44",
+    "person.konstantin.details.2": "Athletic build",
+    "person.konstantin.details.3": "No tattoos",
+    "person.konstantin.personality": "Conscientious and polite. Often agrees to work extra shifts.",
+    "person.konstantin.inventory": "A Mayak HC bag, a red mask with a gold design from an event, old walking boots with deep tread and a worn heel, and new duty boots. Keys, a dark jacket and a decorative signet ring on his right hand.",
+    "person.stepan.name": "Stepan Lapin",
+    "person.stepan.surname": "Lapin",
+    "person.stepan.occupation": "Courier. He delivers orders around town. Before setting off, he marks places where he can collect several parcels at once.",
+    "person.stepan.biography": "Single. A regular in the Mayak HC supporters section.\nCollects scarves and flags. Prefers energy drinks.",
+    "person.stepan.details.0": "Height 168 cm",
+    "person.stepan.details.1": "EU shoe size 43–44",
+    "person.stepan.details.2": "Slim build",
+    "person.stepan.details.3": "Has tattoos",
+    "person.stepan.personality": "Loud and energetic, makes friends easily.",
+    "person.stepan.inventory": "A Mayak HC bag, a red mask with gold patterns for games and high boots with deep tread and a worn heel. Wears a dark jacket and a decorative ring on his right hand.",
+    "person.igor.name": "Igor Savostyanov",
+    "person.igor.surname": "Savostyanov",
+    "person.igor.occupation": "Sales manager. He negotiates with customers, prepares quotes and agrees on delivery dates.",
+    "person.igor.biography": "Married with two children. Left the Mayak HC youth team six years ago.\nRarely follows sport now. Likes black coffee.",
+    "person.igor.details.0": "Height 186 cm",
+    "person.igor.details.1": "EU shoe size 41–42",
+    "person.igor.details.2": "Athletic build",
+    "person.igor.details.3": "Has tattoos",
+    "person.igor.personality": "Reserved, prefers office work.",
+    "person.igor.inventory": "An old Mayak HC bag, a uniform and a red mask with gold patterns from a team party. Dress shoes and lightweight trainers. A wedding ring on his right hand.",
+    "person.semyon.name": "Semyon Polozov",
+    "person.semyon.surname": "Polozov",
+    "person.semyon.occupation": "Sports shop assistant. He helps customers choose sports gear and explains the differences between similar models.",
+    "person.semyon.biography": "Married. Knows club merchandise well and sometimes watches hockey at home.\nHas minor financial difficulties. Likes coffee with milk.",
+    "person.semyon.details.0": "Height 185 cm",
+    "person.semyon.details.1": "EU shoe size 44–45",
+    "person.semyon.details.2": "Stocky build",
+    "person.semyon.details.3": "No tattoos",
+    "person.semyon.personality": "Friendly and talkative.",
+    "person.semyon.inventory": "A Mayak HC bag, low trainers, a dark jacket and a wedding ring on his right hand. Visited the bank that morning. His departure time is still being checked.",
+    "person.makar.name": "Makar Suslin",
+    "person.makar.surname": "Suslin",
+    "person.makar.occupation": "Taxi driver. He drives passengers around town and can give directions using landmarks when someone has no address.",
+    "person.makar.biography": "Divorced. Served in the Northern Fleet for twenty years before retiring to the reserve.\nCollects ethnic masks. Likes strong coffee.",
+    "person.makar.details.0": "Height 192 cm",
+    "person.makar.details.1": "EU shoe size 43–44",
+    "person.makar.details.2": "Large build",
+    "person.makar.details.3": "Has tattoos",
+    "person.makar.personality": "Calm and quiet, indifferent to sport.",
+    "person.makar.inventory": "A red Chinese theatre mask with a gold design and old high boots with deep tread and a worn right heel. A plain dark travel bag, car keys and a signet ring on his right hand.",
+    "person.pyotr.name": "Pyotr Ivanovich Shustov",
+    "person.pyotr.surname": "Shustov",
+    "person.pyotr.occupation": "Former lighthouse keeper. On watch, he tended the light and logged changes in visibility at sea.",
+    "person.pyotr.biography": "Widowed. Served in the navy.\nFishes and makes wooden model ships.",
+    "person.pyotr.details.0": "Height 188 cm",
+    "person.pyotr.details.1": "EU shoe size 43–44",
+    "person.pyotr.details.2": "Lean build",
+    "person.pyotr.details.3": "Has tattoos",
+    "person.pyotr.personality": "Lives a solitary life. Has no interest in hockey.",
+    "person.pyotr.inventory": "A Mayak HC bag, a gift from his grandson, and old fishing boots with deep tread and a badly worn heel. Wears a dark jacket and has kept his wedding ring. No mask is listed among his known possessions.",
+    "person.anatoliy.name": "Anatoliy “Tolya” Dubov",
+    "person.anatoliy.surname": "Dubov",
+    "person.anatoliy.occupation": "Warehouse loader. He unloads trucks and arranges goods so the next shipment is easy to collect.",
+    "person.anatoliy.biography": "Single. Enjoys repairing old motorcycles.\nHas little interest in sport. Prefers strong tea.",
+    "person.anatoliy.details.0": "Height 193 cm",
+    "person.anatoliy.details.1": "EU shoe size 44–45",
+    "person.anatoliy.details.2": "Powerful build",
+    "person.anatoliy.details.3": "Has tattoos",
+    "person.anatoliy.personality": "Quiet, dislikes noisy gatherings.",
+    "person.anatoliy.inventory": "A large travel bag without an emblem, high work boots with deep tread and a worn heel, warehouse and garage keys and a dark jacket. Sometimes limps after an old injury.",
+    "person.zhan.name": "Zhan Timofeev",
+    "person.zhan.surname": "Timofeev",
+    "person.zhan.occupation": "Rock musician. At rehearsals he works on arrangements with the band and puts together the set list.",
+    "person.zhan.biography": "Single. Performs with his band in bars and clubs.\nLikes strong coffee. He sings bass. His rich voice carries even without a microphone.",
+    "person.zhan.details.0": "Height 190 cm",
+    "person.zhan.details.1": "EU shoe size 42–43",
+    "person.zhan.details.2": "Average build",
+    "person.zhan.details.3": "Has tattoos",
+    "person.zhan.personality": "Eccentric, prefers a nocturnal lifestyle.",
+    "person.zhan.inventory": "A red Chinese theatre mask with gold patterns, a black equipment bag, stage shoes, low leather shoes, dark clothes and decorative rings, including some worn on his right hand.",
+    "person.georgiy.name": "Georgiy “Gosha” Kislov",
+    "person.georgiy.surname": "Kislov",
+    "person.georgiy.occupation": "Entertainer. He hosts children’s parties and improvises when the children lose interest in a game.",
+    "person.georgiy.biography": "Single. Loves children.\nIndifferent to sport.",
+    "person.georgiy.details.0": "Height 187 cm",
+    "person.georgiy.details.1": "EU shoe size 43–44",
+    "person.georgiy.details.2": "Average build",
+    "person.georgiy.details.3": "No tattoos",
+    "person.georgiy.personality": "Cheerful and artistic, gets along easily with others.",
+    "person.georgiy.inventory": "Has access to a rented red Chinese theatre mask with gold patterns. Uses a grey bag and soft indoor shoes.",
+    "person.lev.name": "Lev “Lyova” Myachin",
+    "person.lev.surname": "Myachin",
+    "person.lev.occupation": "Camp counsellor. He organises games and hikes for his group. On rainy days he runs indoor tournaments.",
+    "person.lev.biography": "Single. Recently moved to the city and takes odd jobs in the off-season.\nEnjoys board games and photography.",
+    "person.lev.details.0": "Height 183 cm",
+    "person.lev.details.1": "EU shoe size 42–43",
+    "person.lev.details.2": "Slim build",
+    "person.lev.details.3": "No tattoos",
+    "person.lev.personality": "Active and sociable.",
+    "person.lev.inventory": "A red theatre mask with a gold design from a performance, an ordinary backpack, canvas shoes and lightweight sports footwear.",
+    "wrongExplanation": "Your theory didn’t hold up. Compare the accounts of the mask, emblem, tattoo, height and footwear.",
+    "facts.deep-bass.label": "A deep, resonant bass voice",
+    "question.valentina:bass": "What stood out about his voice?",
+    "answer.valentina:bass": "A wonderful bass voice, like Levitan’s. He never raised his voice, yet every word carried across the hall.",
+    "note.valentina:bass": "Resonant bass voice like Levitan’s"
+  },
+  "assets": {
+    "bank": "30988b61d1813d8a22b0aa07a36012166e8a1f8fcd0c8ea85c63b085f7f4b683",
+    "witness-nikita": "e98bb655e0f45c6cc6fc12dc74c9c58261f32c6214116697fed619bba91144a5",
+    "witness-zoya": "f087defb2e66ec6a0a400ee1dfa3dfa908ed0a87bc4895b67336276a45e91991",
+    "witness-anna": "ffff8eb563c5d8cd7531ff9a6166612435db1463f2543b819b595026f790a675",
+    "raid-valeriy": "e3c13f8bea92e4c00a49080430fa30b878279faaee08763cb9b226b87df0d78a",
+    "raid-denis-korovin": "46c0b187637b5c56715de7f90317a109a5e04c1b5f342c17ad009b25a2e50826",
+    "raid-konstantin": "4c3aaf97d17d02e65e662e193007d694bc9f2676a3c87ef2a614a68816cd7e15",
+    "raid-stepan": "30609509bcfaa842400891b9cd9faa6ae4b63aa3531562f55484a3bb61c13d67",
+    "raid-igor": "40ff234b6ce6b2c0ea2a9397c133a49e6e3fff6dee4713a2e8443f91b62c7cca",
+    "raid-semyon": "11553ec1824758bbcb4ba766a18306000bd4f76269222e6c5a146d79d310bd22",
+    "raid-makar": "b907e9a7caab105c1f3290aa0d3343c7648fe78cfd96317fe11e8219cd5fb13d",
+    "raid-pyotr": "7634f085f0ec6b0a0d83bc719f76b46271abfd5f691f49deb0400439f748fe6c",
+    "raid-anatoliy": "3af1341d3c7a0f2fa8ee428b6c57056debdfbea680aeda8c86add06275f8eb5b",
+    "raid-zhan": "a27cf727816b829eb8187b0486998542e14a549f6d049e586a1b737bf4a5a9bd",
+    "raid-georgiy": "f00e5fdccae8a83387e3bcc43aaa60a91ea60f73d3989b575432483b97f0b824",
+    "raid-lev": "8ea1012fd5795c0e47dab00998d23bec12a432724d64dd520322ed522c488211",
+    "raid-bag": "5c97192eca823856552b8228eafcdecaf89fca125b7608231a26105b58891153",
+    "raid-footprint": "44b1b00ffc11ad0cca8862c58ed68cc0f1358a74e5c160e7573f947ba00168a5"
+  }
+}

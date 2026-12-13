@@ -1,0 +1,1490 @@
+{
+  "$schema": "../case.schema.json",
+  "_comment": "Копия встроенного дела. Игра отдаёт приоритет версии на устройстве.",
+  "story": {
+    "id": "empty-frame",
+    "number": 2,
+    "version": 1,
+    "scene": "gallery",
+    "title": "@title",
+    "difficulty": "@difficulty",
+    "profileLayout": [
+      "bag",
+      "glove",
+      "tag",
+      "about",
+      "whereabouts"
+    ],
+    "difficultyRating": 2,
+    "description": "@description",
+    "briefing": "@briefing",
+    "when": "@when",
+    "where": "@where",
+    "setting": [
+      "@setting.0",
+      "@setting.1",
+      "@setting.2",
+      "@setting.3"
+    ],
+    "references": [
+      {
+        "title": "Gardner Museum: empty frames after the theft",
+        "url": "https://www.gardnermuseum.org/about/theft"
+      },
+      {
+        "title": "Krannert Art Museum: Art Mystery lesson",
+        "url": "https://kam.illinois.edu/resource/art-mystery-lesson-plan-bow-gallery-krannert-art-museum"
+      }
+    ],
+    "culpritId": "sergey",
+    "explanation": "@explanation",
+    "facts": [
+      {
+        "id": "blue-tube",
+        "label": "@facts.blue-tube.label",
+        "key": true,
+        "art": "tube"
+      },
+      {
+        "id": "green-glove",
+        "label": "@facts.green-glove.label",
+        "key": true,
+        "art": "glove"
+      },
+      {
+        "id": "cat-badge",
+        "label": "@facts.cat-badge.label",
+        "key": true,
+        "art": "badge"
+      }
+    ],
+    "hobbies": [
+      {
+        "id": "collector",
+        "label": "@hobbies.collector.label",
+        "art": "mask"
+      },
+      {
+        "id": "sailor",
+        "label": "@hobbies.sailor.label",
+        "art": "brooch"
+      },
+      {
+        "id": "mayak-fan",
+        "label": "@hobbies.mayak-fan.label",
+        "art": "bag"
+      },
+      {
+        "id": "coffee-lover",
+        "label": "@hobbies.coffee-lover.label",
+        "art": "coffee"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "gallery",
+        "imageId": "gallery",
+        "kind": "trace",
+        "title": "@evidence.gallery.title",
+        "description": "@evidence.gallery.description",
+        "observations": [
+          {
+            "id": "gallery:frame",
+            "title": "@detail.gallery:frame.title",
+            "description": "@detail.gallery:frame.description",
+            "region": {
+              "x": 0.44,
+              "y": 0.18,
+              "width": 0.33,
+              "height": 0.37
+            },
+            "analysis": {
+              "tool": "ruler",
+              "preview": "@detail.gallery:frame.analysis.preview",
+              "details": [
+                "@detail.gallery:frame.analysis.details.0",
+                "@detail.gallery:frame.analysis.details.1"
+              ]
+            }
+          }
+        ],
+        "aspectRatio": 1,
+        "secondaryResults": {
+          "ruler": "@evidence.gallery.ruler",
+          "internet": "@evidence.gallery.internet",
+          "microscope": "@evidence.gallery.microscope"
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "artem",
+        "portraitId": "witness-nikita",
+        "name": "@witness.artem.name",
+        "surname": "@witness.artem.surname",
+        "age": 19,
+        "role": "@witness.artem.role",
+        "occupation": "@witness.artem.occupation",
+        "explanation": "@explanation.witness:artem",
+        "introduction": "@witness.artem.introduction",
+        "questions": [
+          {
+            "id": "gallery:artem:saw",
+            "text": "@question.gallery:artem:saw",
+            "answer": {
+              "text": "@answer.gallery:artem:saw",
+              "factIds": [],
+              "summary": "@note.gallery:artem:saw",
+              "summaryGroup": "tube",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "gallery:artem:strap",
+            "text": "@question.gallery:artem:strap",
+            "requiresQuestionIds": [
+              "gallery:artem:saw"
+            ],
+            "answer": {
+              "text": "@answer.gallery:artem:strap",
+              "factIds": [
+                "blue-tube"
+              ],
+              "summary": "@note.gallery:artem:strap",
+              "summaryGroup": "tube",
+              "summaryRank": 2
+            }
+          },
+          {
+            "id": "gallery:artem:face",
+            "text": "@question.gallery:artem:face",
+            "answer": {
+              "text": "@answer.gallery:artem:face",
+              "factIds": []
+            }
+          },
+          {
+            "id": "gallery:artem:doing",
+            "text": "@question.gallery:artem:doing",
+            "answer": {
+              "text": "@answer.gallery:artem:doing",
+              "factIds": []
+            }
+          },
+          {
+            "id": "gallery:artem:time",
+            "text": "@question.gallery:artem:time",
+            "answer": {
+              "text": "@answer.gallery:artem:time",
+              "factIds": [],
+              "summary": "@note.gallery:artem:time",
+              "art": "clock"
+            }
+          },
+          {
+            "id": "gallery:artem:sure",
+            "text": "@question.gallery:artem:sure",
+            "requiresQuestionIds": [
+              "gallery:artem:strap"
+            ],
+            "answer": {
+              "text": "@answer.gallery:artem:sure",
+              "factIds": [
+                "blue-tube"
+              ],
+              "summary": "@note.gallery:artem:sure",
+              "summaryGroup": "tube",
+              "summaryRank": 2
+            }
+          },
+          {
+            "id": "gallery:frame:inspect",
+            "text": "@question.gallery:frame:inspect",
+            "requiresObservationIds": [
+              "gallery:frame"
+            ],
+            "answer": {
+              "text": "@answer.gallery:frame:inspect",
+              "factIds": []
+            }
+          }
+        ],
+        "interviewTitle": "@witness.artem.interviewTitle"
+      },
+      {
+        "id": "valentina",
+        "portraitId": "witness-zoya",
+        "name": "@witness.valentina.name",
+        "surname": "@witness.valentina.surname",
+        "age": 74,
+        "role": "@witness.valentina.role",
+        "occupation": "@witness.valentina.occupation",
+        "explanation": "@explanation.witness:valentina",
+        "introduction": "@witness.valentina.introduction",
+        "questions": [
+          {
+            "id": "gallery:valentina:look",
+            "text": "@question.gallery:valentina:look",
+            "answer": {
+              "text": "@answer.gallery:valentina:look",
+              "factIds": [],
+              "summary": "@note.gallery:valentina:look",
+              "summaryGroup": "glove",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "gallery:valentina:glove",
+            "text": "@question.gallery:valentina:glove",
+            "requiresQuestionIds": [
+              "gallery:valentina:look"
+            ],
+            "answer": {
+              "text": "@answer.gallery:valentina:glove",
+              "factIds": [
+                "green-glove"
+              ],
+              "summary": "@note.gallery:valentina:glove",
+              "summaryGroup": "glove",
+              "summaryRank": 2
+            }
+          },
+          {
+            "id": "gallery:valentina:hair",
+            "text": "@question.gallery:valentina:hair",
+            "requiresQuestionIds": [
+              "gallery:valentina:look"
+            ],
+            "answer": {
+              "text": "@answer.gallery:valentina:hair",
+              "factIds": []
+            }
+          },
+          {
+            "id": "gallery:valentina:door",
+            "text": "@question.gallery:valentina:door",
+            "answer": {
+              "text": "@answer.gallery:valentina:door",
+              "factIds": [],
+              "summary": "@note.gallery:valentina:door",
+              "art": "door"
+            }
+          },
+          {
+            "id": "gallery:valentina:heard",
+            "text": "@question.gallery:valentina:heard",
+            "answer": {
+              "text": "@answer.gallery:valentina:heard",
+              "factIds": []
+            }
+          },
+          {
+            "id": "gallery:valentina:other",
+            "text": "@question.gallery:valentina:other",
+            "answer": {
+              "text": "@answer.gallery:valentina:other",
+              "factIds": [],
+              "summary": "@note.gallery:valentina:other",
+              "art": "clock"
+            }
+          }
+        ],
+        "interviewTitle": "@witness.valentina.interviewTitle"
+      },
+      {
+        "id": "elena",
+        "portraitId": "witness-anna",
+        "name": "@witness.elena.name",
+        "surname": "@witness.elena.surname",
+        "age": 32,
+        "role": "@witness.elena.role",
+        "occupation": "@witness.elena.occupation",
+        "explanation": "@explanation.witness:elena",
+        "introduction": "@witness.elena.introduction",
+        "questions": [
+          {
+            "id": "gallery:elena:saw",
+            "text": "@question.gallery:elena:saw",
+            "answer": {
+              "text": "@answer.gallery:elena:saw",
+              "factIds": [
+                "cat-badge"
+              ],
+              "summary": "@note.gallery:elena:saw",
+              "summaryGroup": "badge",
+              "summaryRank": 2
+            }
+          },
+          {
+            "id": "gallery:elena:tube",
+            "text": "@question.gallery:elena:tube",
+            "answer": {
+              "text": "@answer.gallery:elena:tube",
+              "factIds": [],
+              "summary": "@note.gallery:elena:tube",
+              "summaryGroup": "tube",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "gallery:elena:face",
+            "text": "@question.gallery:elena:face",
+            "answer": {
+              "text": "@answer.gallery:elena:face",
+              "factIds": []
+            }
+          },
+          {
+            "id": "gallery:elena:badge",
+            "text": "@question.gallery:elena:badge",
+            "requiresQuestionIds": [
+              "gallery:elena:saw"
+            ],
+            "answer": {
+              "text": "@answer.gallery:elena:badge",
+              "factIds": [
+                "cat-badge"
+              ],
+              "summary": "@note.gallery:elena:badge",
+              "summaryGroup": "badge",
+              "summaryRank": 2
+            }
+          },
+          {
+            "id": "gallery:elena:coat",
+            "text": "@question.gallery:elena:coat",
+            "answer": {
+              "text": "@answer.gallery:elena:coat",
+              "factIds": [],
+              "summary": "@note.gallery:elena:coat",
+              "art": "coat"
+            }
+          },
+          {
+            "id": "gallery:elena:time",
+            "text": "@question.gallery:elena:time",
+            "answer": {
+              "text": "@answer.gallery:elena:time",
+              "factIds": [],
+              "art": "clock"
+            }
+          }
+        ],
+        "interviewTitle": "@witness.elena.interviewTitle"
+      }
+    ],
+    "suspects": [
+      {
+        "id": "dmitry",
+        "portraitId": "suspect-dmitry",
+        "name": "@person.dmitry.name",
+        "surname": "@person.dmitry.surname",
+        "profile": {
+          "age": 29,
+          "occupation": "@person.dmitry.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.yes",
+            "@person.dmitry.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "andrey",
+        "portraitId": "suspect-andrey",
+        "name": "@person.andrey.name",
+        "surname": "@person.andrey.surname",
+        "profile": {
+          "age": 34,
+          "occupation": "@person.andrey.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "green-glove",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.yes",
+            "@person.andrey.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "viktor",
+        "portraitId": "suspect-viktor",
+        "name": "@person.viktor.name",
+        "surname": "@person.viktor.surname",
+        "profile": {
+          "age": 42,
+          "occupation": "@person.viktor.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "blonde",
+            "hairLength": "medium",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [],
+          "factIds": [
+            "blue-tube",
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.viktor.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "sergey",
+        "portraitId": "suspect-sergey",
+        "name": "@person.sergey.name",
+        "surname": "@person.sergey.surname",
+        "profile": {
+          "age": 31,
+          "occupation": "@person.sergey.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "hairLength": "short",
+            "eyeColor": "gray",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "green-glove",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.yes",
+            "@person.sergey.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "mikhail",
+        "portraitId": "mikhail",
+        "name": "@person.mikhail.name",
+        "surname": "@person.mikhail.surname",
+        "profile": {
+          "age": 38,
+          "occupation": "@person.mikhail.occupation",
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.no",
+            "@person.mikhail.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "alex",
+        "portraitId": "alex",
+        "name": "@person.alex.name",
+        "surname": "@person.alex.surname",
+        "profile": {
+          "age": 27,
+          "occupation": "@person.alex.occupation",
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.alex.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "pavel",
+        "portraitId": "pavel",
+        "name": "@person.pavel.name",
+        "surname": "@person.pavel.surname",
+        "profile": {
+          "age": 45,
+          "occupation": "@person.pavel.occupation",
+          "hobbyIds": [],
+          "factIds": [],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.no",
+            "@person.pavel.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "denis",
+        "portraitId": "denis",
+        "name": "@person.denis.name",
+        "surname": "@person.denis.surname",
+        "profile": {
+          "age": 33,
+          "occupation": "@person.denis.occupation",
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.yes",
+            "@person.denis.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "marina",
+        "portraitId": "suspect-marina",
+        "name": "@person.marina.name",
+        "surname": "@person.marina.surname",
+        "profile": {
+          "age": 28,
+          "occupation": "@person.marina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "purple",
+            "hairLength": "long",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "green-glove",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.yes",
+            "@person.marina.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "timur",
+        "portraitId": "timur",
+        "name": "@person.timur.name",
+        "surname": "@person.timur.surname",
+        "profile": {
+          "age": 30,
+          "occupation": "@person.timur.occupation",
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.timur.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "anna",
+        "portraitId": "nadia",
+        "name": "@person.anna.name",
+        "surname": "@person.anna.surname",
+        "profile": {
+          "age": 36,
+          "occupation": "@person.anna.occupation",
+          "hobbyIds": [],
+          "factIds": [
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.yes",
+            "@person.anna.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "zoya",
+        "portraitId": "suspect-zoya",
+        "name": "@person.zoya.name",
+        "surname": "@person.zoya.surname",
+        "profile": {
+          "age": 67,
+          "occupation": "@person.zoya.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "gray",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.no",
+            "@person.zoya.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "lina",
+        "portraitId": "lina",
+        "name": "@person.lina.name",
+        "surname": "@person.lina.surname",
+        "profile": {
+          "age": 26,
+          "occupation": "@person.lina.occupation",
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.lina.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "nikita",
+        "portraitId": "suspect-nikita",
+        "name": "@person.nikita.name",
+        "surname": "@person.nikita.surname",
+        "profile": {
+          "age": 17,
+          "occupation": "@person.nikita.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.no",
+            "@person.nikita.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "fatima",
+        "portraitId": "fatima",
+        "name": "@person.fatima.name",
+        "surname": "@person.fatima.surname",
+        "profile": {
+          "age": 32,
+          "occupation": "@person.fatima.occupation",
+          "hobbyIds": [],
+          "factIds": [
+            "blue-tube",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.yes",
+            "@person.fatima.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "oleg",
+        "portraitId": "oleg",
+        "name": "@person.oleg.name",
+        "surname": "@person.oleg.surname",
+        "profile": {
+          "age": 40,
+          "occupation": "@person.oleg.occupation",
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "green-glove",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.yes",
+            "@person.oleg.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "samir",
+        "portraitId": "suspect-samir",
+        "name": "@person.samir.name",
+        "surname": "@person.samir.surname",
+        "profile": {
+          "age": 35,
+          "occupation": "@person.samir.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "hairLength": "short",
+            "eyeColor": "brown",
+            "skinTone": "dark",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": true,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.samir.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "irina",
+        "portraitId": "suspect-irina",
+        "name": "@person.irina.name",
+        "surname": "@person.irina.surname",
+        "profile": {
+          "age": 39,
+          "occupation": "@person.irina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "red",
+            "hairLength": "long",
+            "eyeColor": "green",
+            "skinTone": "light",
+            "hasBeard": false,
+            "hasMustache": false,
+            "hasScar": false,
+            "hasVisibleTattoo": true
+          },
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.yes",
+            "@person.irina.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "maya",
+        "portraitId": "maya",
+        "name": "@person.maya.name",
+        "surname": "@person.maya.surname",
+        "profile": {
+          "age": 25,
+          "occupation": "@person.maya.occupation",
+          "hobbyIds": [],
+          "factIds": [
+            "blue-tube"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.no",
+            "@person.maya.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "gregor",
+        "portraitId": "suspect-gregor",
+        "name": "@person.gregor.name",
+        "surname": "@person.gregor.surname",
+        "profile": {
+          "age": 58,
+          "occupation": "@person.gregor.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "gray",
+            "hairLength": "long",
+            "eyeColor": "blue",
+            "skinTone": "light",
+            "hasBeard": true,
+            "hasMustache": true,
+            "hasScar": false,
+            "hasVisibleTattoo": false
+          },
+          "hobbyIds": [
+            "coffee-lover",
+            "sailor"
+          ],
+          "factIds": [
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.gregor.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "diana",
+        "portraitId": "diana",
+        "name": "@person.diana.name",
+        "surname": "@person.diana.surname",
+        "profile": {
+          "age": 29,
+          "occupation": "@person.diana.occupation",
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.no",
+            "@person.diana.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "slava",
+        "portraitId": "slava",
+        "name": "@person.slava.name",
+        "surname": "@person.slava.surname",
+        "profile": {
+          "age": 37,
+          "occupation": "@person.slava.occupation",
+          "hobbyIds": [
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.no",
+            "@detail.cat-badge.yes",
+            "@person.slava.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "brad",
+        "portraitId": "brad",
+        "name": "@person.brad.name",
+        "surname": "@person.brad.surname",
+        "profile": {
+          "age": 41,
+          "occupation": "@person.brad.occupation",
+          "hobbyIds": [
+            "mayak-fan",
+            "collector"
+          ],
+          "factIds": [
+            "green-glove",
+            "cat-badge"
+          ],
+          "details": [
+            "@detail.blue-tube.no",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.yes",
+            "@person.brad.details.3",
+            "@detail.route"
+          ]
+        }
+      },
+      {
+        "id": "karina",
+        "portraitId": "karina",
+        "name": "@person.karina.name",
+        "surname": "@person.karina.surname",
+        "profile": {
+          "age": 30,
+          "occupation": "@person.karina.occupation",
+          "hobbyIds": [
+            "mayak-fan",
+            "coffee-lover"
+          ],
+          "factIds": [
+            "blue-tube",
+            "green-glove"
+          ],
+          "details": [
+            "@detail.blue-tube.yes",
+            "@detail.green-glove.yes",
+            "@detail.cat-badge.no",
+            "@person.karina.details.3",
+            "@detail.route"
+          ]
+        }
+      }
+    ]
+  },
+  "ru": {
+    "title": "Кража холста",
+    "difficulty": "Средне",
+    "description": "Картина исчезла во время открытия выставки. Кто вынес её мимо трёх свидетелей?",
+    "briefing": "В небольшой городской галерее пропал пейзаж «Утренний сад». Рама осталась на стене. Во время короткого сбоя освещения кто-то вынес свёрнутый холст. Никто не рассмотрел лицо, но посетитель, смотрительница и сотрудница гардероба заметили разные вещи.",
+    "when": "18:20",
+    "where": "Городская галерея",
+    "setting.0": "Время: 18:20, открытие выставки.",
+    "setting.1": "Место: малый зал городской галереи.",
+    "setting.2": "Освещение мигало около минуты, выходы оставались открыты.",
+    "setting.3": "Рама пуста; лица на записи перекрыты посетителями.",
+    "explanation": "Сергей – единственный, у кого одновременно есть широкий тубус с синим ремнём, правая перчатка с зелёной краской и значок с белым котом на сумке. Артём разглядел ремень, Галина – перчатку в освещённом проходе, а Елена – значок у гардероба. Каждый признак встречается и у других людей, но все три совпадают только в его досье. Работа реставратором сама по себе ничего не доказывает.",
+    "facts.blue-tube.label": "Тубус с синим ремнём",
+    "facts.green-glove.label": "Зелёная краска на правой перчатке",
+    "facts.cat-badge.label": "Значок с белым котом",
+    "hobbies.collector.label": "Коллекционер",
+    "hobbies.sailor.label": "Бывший моряк",
+    "hobbies.mayak-fan.label": "Фанат ХК «Маяк»",
+    "hobbies.coffee-lover.label": "Любит кофе",
+    "evidence.gallery.title": "Малый зал",
+    "evidence.gallery.description": "Фотография зала после открытия выставки.",
+    "detail.gallery:frame.title": "Пустая рама",
+    "detail.gallery:frame.description": "Рама висит ровно. Размер светлого следа – 60 × 80 см. Исчез только холст.",
+    "detail.gallery:frame.analysis.preview": "В раме пусто. На внутренней кромке виден светлый прямоугольник.",
+    "detail.gallery:frame.analysis.details.0": "пустая рама",
+    "detail.gallery:frame.analysis.details.1": "холст 60 × 80 см",
+    "evidence.gallery.ruler": "Внутренний край рамы – примерно 60 на 80 см.",
+    "evidence.gallery.internet": "На сайте галереи до сих пор продаются открытки с этой картиной.",
+    "evidence.gallery.microscope": "В пазу рамы остались волокна льна. Края волокон ровно срезаны.",
+    "witness.artem.name": "Артём",
+    "witness.artem.surname": "Соколов",
+    "explanation.witness:artem": "В альбоме Артёма нашли набросок рамы. Он объясняет, почему Артём внимательно изучал картину. Связать его с тубусом, в котором вынесли холст, не удалось.",
+    "witness.artem.occupation": "Посетитель выставки. Пришёл с альбомом, чтобы зарисовать детали картинных рам.",
+    "witness.artem.role": "Посетитель",
+    "witness.artem.introduction": "Я рисовал раму в альбоме. Свет мигнул, и через зал кто-то прошёл с длинным тубусом. Я сначала решил, что это часть выставки.",
+    "question.gallery:artem:saw": "Что вы видели?",
+    "answer.gallery:artem:saw": "Человек снял что-то со стены и свернул. Потом я увидел у него широкий тубус.",
+    "note.gallery:artem:saw": "Широкий тубус",
+    "question.gallery:artem:strap": "Как выглядел тубус?",
+    "answer.gallery:artem:strap": "Тёмный, широкий, на ярко-синем ремне. Ремень я хорошо видел на светлом пальто.",
+    "note.gallery:artem:strap": "Тубус с синим ремнём",
+    "question.gallery:artem:face": "Вы видели лицо?",
+    "answer.gallery:artem:face": "Нет. Человек шёл спиной, а между нами стояли гости.",
+    "question.gallery:artem:doing": "Почему вы смотрели на стену?",
+    "answer.gallery:artem:doing": "Зарисовывал орнамент. Я учусь рисовать, поэтому и пришёл на открытие.",
+    "question.gallery:artem:time": "Когда это произошло?",
+    "answer.gallery:artem:time": "Почти сразу после того, как замигали лампы. Я ещё успел подумать, что рисовать будет трудно.",
+    "note.gallery:artem:time": "Во время сбоя света",
+    "question.gallery:artem:sure": "Вы уверены в цвете ремня?",
+    "answer.gallery:artem:sure": "Да. У меня краска такого же синего цвета. На этот оттенок я сразу обратил внимание.",
+    "note.gallery:artem:sure": "Тубус с синим ремнём",
+    "question.gallery:frame:inspect": "Как вынесли холст без рамы?",
+    "answer.gallery:frame:inspect": "Его свернули прямо у стены. Я рисовал эту раму и видел, как рядом открыли широкий тубус.",
+    "witness.artem.interviewTitle": "Опрос Артёма",
+    "witness.valentina.name": "Галина",
+    "witness.valentina.surname": "Белова",
+    "explanation.witness:valentina": "Галина дежурила у бокового прохода. Оттуда она видела следы краски на чужой перчатке. Следствие так и не установило, кому принадлежала перчатка.",
+    "witness.valentina.occupation": "Смотрительница галереи. Следит за порядком в зале и за тем, чтобы посетители не подходили слишком близко к картинам.",
+    "witness.valentina.role": "Смотрительница",
+    "witness.valentina.introduction": "Я дежурила у бокового прохода. В зале было сумрачно, зато проход оставался освещённым. Там я и заметила руку человека с тубусом.",
+    "question.gallery:valentina:look": "Вы рассмотрели человека?",
+    "answer.gallery:valentina:look": "Лица нет, только руки. Человек придерживал тубус правой рукой в рабочей перчатке.",
+    "note.gallery:valentina:look": "Рабочая перчатка справа",
+    "question.gallery:valentina:glove": "Что было на перчатке?",
+    "answer.gallery:valentina:glove": "На тыльной стороне правой перчатки было засохшее зелёное пятно. В проходе я его хорошо разглядела.",
+    "note.gallery:valentina:glove": "Зелёная краска на правой перчатке",
+    "question.gallery:valentina:hair": "Какого цвета были волосы?",
+    "answer.gallery:valentina:hair": "Не знаю, голова была закрыта капюшоном. Тут я ничего надёжного не скажу.",
+    "question.gallery:valentina:door": "Какой выход он выбрал?",
+    "answer.gallery:valentina:door": "Пошёл через гардероб, к главной двери. Я решила, что это сотрудник с материалами.",
+    "note.gallery:valentina:door": "Выход через гардероб",
+    "question.gallery:valentina:heard": "Вы что-нибудь слышали?",
+    "answer.gallery:valentina:heard": "Только разговоры гостей. Сигнализация не сработала: зал ещё был открыт для посетителей.",
+    "question.gallery:valentina:other": "Вы заметили что-нибудь ещё?",
+    "answer.gallery:valentina:other": "Когда свет замигал, гости двинулись к выходу. В толпе я потеряла человека из виду.",
+    "note.gallery:valentina:other": "Толпа у выхода",
+    "witness.valentina.interviewTitle": "Опрос Галины",
+    "witness.elena.name": "Елена",
+    "witness.elena.surname": "Крылова",
+    "explanation.witness:elena": "Елена запомнила значок с котом, пока посетитель поправлял сумку у стойки. В деле нет подтверждения, что сама сумка принадлежала Елене.",
+    "witness.elena.occupation": "Гардеробщица. Принимает верхнюю одежду гостей и возвращает её по номеркам.",
+    "witness.elena.role": "Гардеробщица",
+    "witness.elena.introduction": "Я возвращала пальто гостям. Человек с тубусом остановился рядом со стойкой, чтобы поправить сумку. На ремне что-то блеснуло.",
+    "question.gallery:elena:saw": "Что вы заметили на сумке?",
+    "answer.gallery:elena:saw": "На ремне был небольшой эмалевый значок. Белый кот с поднятым хвостом.",
+    "note.gallery:elena:saw": "Значок с белым котом",
+    "question.gallery:elena:tube": "У человека был тубус?",
+    "answer.gallery:elena:tube": "Да, широкий. Содержимого я не видела, он был закрыт.",
+    "note.gallery:elena:tube": "Закрытый широкий тубус",
+    "question.gallery:elena:face": "Вы видели лицо?",
+    "answer.gallery:elena:face": "Нет, человек наклонился к сумке и сразу отвернулся к двери.",
+    "question.gallery:elena:badge": "Значок точно был на ремне?",
+    "answer.gallery:elena:badge": "Да, не на одежде. Когда человек поднял сумку, значок поднялся вместе с ней.",
+    "note.gallery:elena:badge": "Значок с белым котом",
+    "question.gallery:elena:coat": "Человек забирал пальто?",
+    "answer.gallery:elena:coat": "Нет. Не подходил за номерком и ничего у меня не спрашивал.",
+    "note.gallery:elena:coat": "Не забирал пальто",
+    "question.gallery:elena:time": "Это было до закрытия зала?",
+    "answer.gallery:elena:time": "Да. Гости ещё входили. О пропаже объявили уже после того, как этот человек вышел.",
+    "witness.elena.interviewTitle": "Опрос Елены",
+    "person.dmitry.name": "Дмитрий",
+    "person.dmitry.surname": "Кузнецов",
+    "person.dmitry.occupation": "Автомеханик. На слух различает многие неполадки двигателя, но перед ремонтом всегда проводит диагностику.",
+    "detail.blue-tube.yes": "Пользуется широким тубусом с синим плечевым ремнём.",
+    "detail.green-glove.no": "Рабочие перчатки чистые, без зелёной краски.",
+    "detail.cat-badge.yes": "На ремне сумки закреплён эмалевый значок с белым котом.",
+    "person.dmitry.details.3": "Восстанавливает старые велосипеды. Увлекается китайской историей. Болеет за ХК «Маяк».",
+    "detail.route": "В этот день: в городе. Точный маршрут пока не установлен.",
+    "person.andrey.name": "Андрей",
+    "person.andrey.surname": "Волков",
+    "person.andrey.occupation": "Курьер. Развозит посылки и заранее уточняет у получателей, когда им удобно принять заказ.",
+    "detail.blue-tube.no": "Широкого тубуса с синим ремнём нет.",
+    "detail.green-glove.yes": "На правой рабочей перчатке есть старое пятно зелёной краски.",
+    "person.andrey.details.3": "По выходным ходит в походы. Болеет за ХК «Маяк».",
+    "person.viktor.name": "Виктор",
+    "person.viktor.surname": "Орлов",
+    "person.viktor.occupation": "Архитектор. Проектирует здания. Прежде чем закончить планировку, проверяет, как людям будет удобно перемещаться между помещениями.",
+    "detail.cat-badge.no": "На сумке нет значка с котом.",
+    "person.viktor.details.3": "Рисует городские пейзажи. Увлекается китайской историей.",
+    "person.sergey.name": "Сергей",
+    "person.sergey.surname": "Морозов",
+    "person.sergey.occupation": "Реставратор. Перед началом реставрации изучает материал и отмечает повреждения, чтобы сохранить как можно больше подлинных деталей.",
+    "person.sergey.details.3": "Играет в настольные игры. Увлекается китайской историей. Болеет за ХК «Маяк».",
+    "person.mikhail.name": "Михаил",
+    "person.mikhail.surname": "Смирнов",
+    "person.mikhail.occupation": "Инженер. Проверяет расчёты и чертежи, а после испытаний вносит поправки в проект.",
+    "person.mikhail.details.3": "Ухаживает за домашними растениями.",
+    "person.alex.name": "Алекс",
+    "person.alex.surname": "Миллер",
+    "person.alex.occupation": "Программист. Пишет программы и разбирает сообщения об ошибках. Сначала старается воспроизвести сбой сам.",
+    "person.alex.details.3": "Изучает астрономию. Болеет за ХК «Маяк».",
+    "person.pavel.name": "Павел",
+    "person.pavel.surname": "Фролов",
+    "person.pavel.occupation": "Учитель. Готовит уроки и придумывает для учеников задачи с несколькими способами решения.",
+    "person.pavel.details.3": "Ведёт школьный шахматный кружок. Увлекается китайской историей.",
+    "person.denis.name": "Денис",
+    "person.denis.surname": "Данилов",
+    "person.denis.occupation": "Повар. Готовит блюда на заказ и следит, чтобы все за одним столиком получили горячее одновременно.",
+    "person.denis.details.3": "Печёт хлеб для друзей.",
+    "person.marina.name": "Марина",
+    "person.marina.surname": "Власова",
+    "person.marina.occupation": "Флорист. Составляет букеты и подбирает растения для оформления залов. Знает, какие цветы дольше простоят без воды.",
+    "person.marina.details.3": "Выращивает орхидеи. Увлекается китайской историей. Болеет за ХК «Маяк».",
+    "person.timur.name": "Тимур",
+    "person.timur.surname": "Каримов",
+    "person.timur.occupation": "Тренер. Планирует тренировки и разбирает с подопечными, какие упражнения даются им труднее всего.",
+    "person.timur.details.3": "Тренирует детскую команду. Болеет за ХК «Маяк».",
+    "person.anna.name": "Анна",
+    "person.anna.surname": "Лебедева",
+    "person.anna.occupation": "Переводчик. Переводит тексты и сверяет спорные выражения с оригиналом. Особенно тщательно подбирает слова для диалогов.",
+    "person.anna.details.3": "Переводит детские книги. Увлекается китайской историей.",
+    "person.zoya.name": "Зоя",
+    "person.zoya.surname": "Зимина",
+    "person.zoya.occupation": "Библиотекарь. Ведёт каталог и помогает читателям найти книгу, даже если они помнят только сюжет.",
+    "person.zoya.details.3": "Проводит литературные встречи.",
+    "person.lina.name": "Лина",
+    "person.lina.surname": "Миронова",
+    "person.lina.occupation": "Дизайнер. Обсуждает с заказчиками будущий проект и готовит несколько вариантов оформления.",
+    "person.lina.details.3": "Шьёт одежду для кукол. Увлекается китайской историей.",
+    "person.nikita.name": "Никита",
+    "person.nikita.surname": "Белов",
+    "person.nikita.occupation": "Фотограф. Снимает людей и городские события. После съёмки отбирает кадры и выравнивает цвет.",
+    "person.nikita.details.3": "Фотографирует птиц в парке. Болеет за ХК «Маяк».",
+    "person.fatima.name": "Фатима",
+    "person.fatima.surname": "Алиева",
+    "person.fatima.occupation": "Врач. Принимает пациентов и объясняет им результаты обследований простыми словами.",
+    "person.fatima.details.3": "Играет на фортепиано.",
+    "person.oleg.name": "Олег",
+    "person.oleg.surname": "Зайцев",
+    "person.oleg.occupation": "Электрик. Прокладывает кабель, устанавливает светильники и проверяет состояние проводки.",
+    "person.oleg.details.3": "Мастерит деревянные модели. Увлекается китайской историей. Болеет за ХК «Маяк».",
+    "person.samir.name": "Самир",
+    "person.samir.surname": "Халиль",
+    "person.samir.occupation": "Водитель. Проводит большую часть рабочего дня в дороге. Перед выездом проверяет машину и уточняет маршрут.",
+    "person.samir.details.3": "Участвует в городских забегах. Болеет за ХК «Маяк».",
+    "person.irina.name": "Ирина",
+    "person.irina.surname": "Петрова",
+    "person.irina.occupation": "Бухгалтер. Сверяет платежи с документами и готовит отчётность. Замечает даже небольшие расхождения в суммах.",
+    "person.irina.details.3": "Играет в любительском оркестре. Увлекается китайской историей.",
+    "person.maya.name": "Майя",
+    "person.maya.surname": "Новикова",
+    "person.maya.occupation": "Художник. Работает над картинами по собственным эскизам. Перед началом работы пробует сочетания красок на бумаге.",
+    "person.maya.details.3": "Иллюстрирует сказки. Увлекается китайской историей.",
+    "person.gregor.name": "Грегор",
+    "person.gregor.surname": "Вайс",
+    "person.gregor.occupation": "Столяр. Подбирает древесину, делает заготовки по чертежам и вручную подгоняет детали.",
+    "person.gregor.details.3": "Собирает старые открытки. Бывший моряк.",
+    "person.diana.name": "Диана",
+    "person.diana.surname": "Ларина",
+    "person.diana.occupation": "Журналист. Берёт интервью и проверяет детали будущей статьи по нескольким источникам.",
+    "person.diana.details.3": "Ведёт колонку о путешествиях. Болеет за ХК «Маяк».",
+    "person.slava.name": "Слава",
+    "person.slava.surname": "Грачёв",
+    "person.slava.occupation": "Садовник. Ухаживает за посадками и планирует сезонные работы с учётом погоды.",
+    "person.slava.details.3": "Увлекается наблюдением за птицами.",
+    "person.brad.name": "Брэд",
+    "person.brad.surname": "Паркер",
+    "person.brad.occupation": "Менеджер. Распределяет задачи в команде и договаривается с заказчиками о сроках.",
+    "person.brad.details.3": "Коллекционирует виниловые пластинки. Болеет за ХК «Маяк».",
+    "person.karina.name": "Карина",
+    "person.karina.surname": "Мирская",
+    "person.karina.occupation": "Кондитер. Готовит десерты на заказ и рисует эскизы украшений для тортов.",
+    "person.karina.details.3": "Готовит десерты для городских ярмарок. Увлекается китайской историей. Болеет за ХК «Маяк»."
+  },
+  "en": {
+    "title": "Stolen canvas",
+    "difficulty": "Medium",
+    "description": "A painting vanished during an exhibition opening. Who carried it past three witnesses?",
+    "briefing": "The landscape Morning Garden disappeared from a small city gallery. Its frame stayed on the wall. During a brief lighting fault, someone carried away the rolled canvas. Nobody saw the face clearly, but a visitor, a gallery attendant and a cloakroom attendant noticed different things.",
+    "when": "18:20",
+    "where": "City gallery",
+    "setting.0": "Time: 6:20 p.m., exhibition opening.",
+    "setting.1": "Place: the city gallery’s small hall.",
+    "setting.2": "Lights flickered for about a minute; the exits stayed open.",
+    "setting.3": "The frame is empty; visitors obscure faces on camera.",
+    "explanation": "Sergey alone matches all three details: a wide tube with a blue strap, green paint on the right glove and a white cat badge on the bag. Artyom saw the strap, Galina saw the glove in the lit passage, and Elena saw the badge at the cloakroom. Other people share individual traits; only his profile matches all three. Being a restorer proves nothing by itself.",
+    "facts.blue-tube.label": "Tube with a blue strap",
+    "facts.green-glove.label": "Green paint on the right glove",
+    "facts.cat-badge.label": "White cat badge",
+    "hobbies.collector.label": "Collector",
+    "hobbies.sailor.label": "Former sailor",
+    "hobbies.mayak-fan.label": "Mayak HC fan",
+    "hobbies.coffee-lover.label": "Coffee lover",
+    "evidence.gallery.title": "Small gallery",
+    "evidence.gallery.description": "The gallery after the exhibition opened.",
+    "detail.gallery:frame.title": "Empty frame",
+    "detail.gallery:frame.description": "The frame hangs straight. The pale outline measures 60 by 80 cm. Only the canvas is missing.",
+    "detail.gallery:frame.analysis.preview": "The frame is empty. A pale rectangle runs along its inner edge.",
+    "detail.gallery:frame.analysis.details.0": "empty frame",
+    "detail.gallery:frame.analysis.details.1": "60 × 80 cm canvas",
+    "evidence.gallery.ruler": "The frame opening is about 60 by 80 cm.",
+    "evidence.gallery.internet": "The gallery still sells postcards of the painting online.",
+    "evidence.gallery.microscope": "Flax fibres remain in the frame groove. Their ends are cleanly cut.",
+    "witness.artem.name": "Artyom",
+    "witness.artem.surname": "Sokolov",
+    "explanation.witness:artem": "A sketch of the frame in Artyom’s notebook explains why he studied the painting so closely. Nothing links him to the tube used to carry the canvas away.",
+    "witness.artem.occupation": "Exhibition visitor. He brought a sketchbook to draw details of the picture frames.",
+    "witness.artem.role": "Visitor",
+    "witness.artem.introduction": "I was sketching the frame. The lights flickered and someone crossed the hall with a long tube. At first I thought it was part of the exhibition.",
+    "question.gallery:artem:saw": "What did you see?",
+    "answer.gallery:artem:saw": "Someone took something off the wall and rolled it up. Then I saw a wide tube.",
+    "note.gallery:artem:saw": "Wide tube",
+    "question.gallery:artem:strap": "What did the tube look like?",
+    "answer.gallery:artem:strap": "Dark and wide, with a bright blue strap. I could clearly see the strap against a light coat.",
+    "note.gallery:artem:strap": "Tube with a blue strap",
+    "question.gallery:artem:face": "Did you see the face?",
+    "answer.gallery:artem:face": "No. The person had their back to me, with guests between us.",
+    "question.gallery:artem:doing": "Why were you looking at the wall?",
+    "answer.gallery:artem:doing": "I was sketching the ornament. I’m learning to draw, so I came to the opening.",
+    "question.gallery:artem:time": "When did it happen?",
+    "answer.gallery:artem:time": "Just after the lamps started flickering. I remember thinking it would be hard to draw.",
+    "note.gallery:artem:time": "During the lighting fault",
+    "question.gallery:artem:sure": "Are you sure about the strap colour?",
+    "answer.gallery:artem:sure": "Yes. I have paint that exact shade of blue. It caught my attention straight away.",
+    "note.gallery:artem:sure": "Tube with a blue strap",
+    "question.gallery:frame:inspect": "How did they carry the canvas without the frame?",
+    "answer.gallery:frame:inspect": "They rolled it up by the wall. I was sketching that frame and saw someone open a wide tube beside it.",
+    "witness.artem.interviewTitle": "Interview with Artyom",
+    "witness.valentina.name": "Galina",
+    "witness.valentina.surname": "Belova",
+    "explanation.witness:valentina": "Galina was on duty at the side passage, where she saw paint on someone else’s glove. The investigation never established who owned it.",
+    "witness.valentina.occupation": "Gallery attendant. She watches over the exhibition and makes sure visitors keep their distance from the paintings.",
+    "witness.valentina.role": "Gallery attendant",
+    "witness.valentina.introduction": "I was by the side passage. The hall was dim, but the passage stayed lit. That’s where I noticed the hand of the person with the tube.",
+    "question.gallery:valentina:look": "Did you get a good look?",
+    "answer.gallery:valentina:look": "Not the face, just the hands. The person steadied the tube with a work-gloved right hand.",
+    "note.gallery:valentina:look": "Work glove on the right",
+    "question.gallery:valentina:glove": "What was on the glove?",
+    "answer.gallery:valentina:glove": "There was a dried green stain on the back of the right glove. I saw it clearly in the passage.",
+    "note.gallery:valentina:glove": "Green paint on the right glove",
+    "question.gallery:valentina:hair": "What colour was the hair?",
+    "answer.gallery:valentina:hair": "I don’t know. A hood covered the head. I can’t give a reliable answer.",
+    "question.gallery:valentina:door": "Which exit did the person use?",
+    "answer.gallery:valentina:door": "Through the cloakroom towards the front door. I thought it was an employee carrying materials.",
+    "note.gallery:valentina:door": "Exit through the cloakroom",
+    "question.gallery:valentina:heard": "Did you hear anything?",
+    "answer.gallery:valentina:heard": "Only the guests talking. No alarm sounded; the hall was still open to visitors.",
+    "question.gallery:valentina:other": "Anything else?",
+    "answer.gallery:valentina:other": "When the lights flickered, the guests moved towards the exit. I lost sight of the person in the crowd.",
+    "note.gallery:valentina:other": "Crowd at the exit",
+    "witness.valentina.interviewTitle": "Interview with Galina",
+    "witness.elena.name": "Elena",
+    "witness.elena.surname": "Krylova",
+    "explanation.witness:elena": "Elena remembered the cat badge because a visitor adjusted the bag by the counter. There is no evidence that the bag belonged to her.",
+    "witness.elena.occupation": "Cloakroom attendant. She takes visitors’ coats and returns them in exchange for numbered tokens.",
+    "witness.elena.role": "Cloakroom attendant",
+    "witness.elena.introduction": "I was returning coats to guests. A person carrying a tube stopped by the counter to adjust a bag. Something on its strap caught the light.",
+    "question.gallery:elena:saw": "What did you notice on the bag?",
+    "answer.gallery:elena:saw": "A little enamel badge on the strap: a white cat with its tail raised.",
+    "note.gallery:elena:saw": "White cat badge",
+    "question.gallery:elena:tube": "Did the person have a tube?",
+    "answer.gallery:elena:tube": "Yes, a wide one. It was closed, so I couldn’t see what was inside.",
+    "note.gallery:elena:tube": "Closed wide tube",
+    "question.gallery:elena:face": "Did you see the face?",
+    "answer.gallery:elena:face": "No. The person bent over the bag and immediately turned towards the door.",
+    "question.gallery:elena:badge": "Was the badge definitely on the strap?",
+    "answer.gallery:elena:badge": "Yes, not on the clothes. When the person lifted the bag, the badge moved with it.",
+    "note.gallery:elena:badge": "White cat badge",
+    "question.gallery:elena:coat": "Did the person collect a coat?",
+    "answer.gallery:elena:coat": "No. They didn’t hand in a ticket or ask me for anything.",
+    "note.gallery:elena:coat": "Did not collect a coat",
+    "question.gallery:elena:time": "Was the hall still open?",
+    "answer.gallery:elena:time": "Yes, guests were still coming in. The missing painting was announced after this person left.",
+    "witness.elena.interviewTitle": "Interview with Elena",
+    "person.dmitry.name": "Dmitry",
+    "person.dmitry.surname": "Kuznetsov",
+    "person.dmitry.occupation": "Car mechanic. He can recognise many engine faults by ear and always runs diagnostics before a repair.",
+    "detail.blue-tube.yes": "Uses a wide drawing tube with a blue shoulder strap.",
+    "detail.green-glove.no": "Work gloves are clean, with no green paint.",
+    "detail.cat-badge.yes": "An enamel white cat badge is attached to the bag strap.",
+    "person.dmitry.details.3": "Restores old bicycles. Interested in Chinese history. Supports Mayak HC.",
+    "detail.route": "Was in town that day; the exact route is not yet known.",
+    "person.andrey.name": "Andrew",
+    "person.andrey.surname": "Volkov",
+    "person.andrey.occupation": "Courier. He delivers parcels and calls ahead to agree on a convenient time.",
+    "detail.blue-tube.no": "Has no wide tube with a blue strap.",
+    "detail.green-glove.yes": "The right work glove has an old green paint stain.",
+    "person.andrey.details.3": "Goes hiking at weekends. Supports Mayak HC.",
+    "person.viktor.name": "Victor",
+    "person.viktor.surname": "Orlov",
+    "person.viktor.occupation": "Architect. He designs buildings and checks how people will move between rooms before finalising a layout.",
+    "detail.cat-badge.no": "There is no cat badge on the bag.",
+    "person.viktor.details.3": "Sketches city landscapes. Interested in Chinese history.",
+    "person.sergey.name": "Sergey",
+    "person.sergey.surname": "Morozov",
+    "person.sergey.occupation": "Restorer. He examines materials and records damage before restoration to preserve as much of the original work as possible.",
+    "person.sergey.details.3": "Plays board games. Interested in Chinese history. Supports Mayak HC.",
+    "person.mikhail.name": "Michael",
+    "person.mikhail.surname": "Smirnov",
+    "person.mikhail.occupation": "Engineer. He checks calculations and drawings and revises designs after testing.",
+    "person.mikhail.details.3": "Looks after houseplants.",
+    "person.alex.name": "Alex",
+    "person.alex.surname": "Miller",
+    "person.alex.occupation": "Programmer. He writes software and investigates bug reports, first trying to reproduce each issue himself.",
+    "person.alex.details.3": "Studies astronomy. Supports Mayak HC.",
+    "person.pavel.name": "Paul",
+    "person.pavel.surname": "Frolov",
+    "person.pavel.occupation": "Teacher. He prepares lessons and sets his pupils problems that can be solved in several ways.",
+    "person.pavel.details.3": "Runs a school chess club. Interested in Chinese history.",
+    "person.denis.name": "Dennis",
+    "person.denis.surname": "Danilov",
+    "person.denis.occupation": "Chef. He cooks to order and times each dish so everyone at a table gets their main course together.",
+    "person.denis.details.3": "Bakes bread for friends.",
+    "person.marina.name": "Marina",
+    "person.marina.surname": "Vlasova",
+    "person.marina.occupation": "Florist. She arranges bouquets and selects plants for venues. She knows which flowers last longest out of water.",
+    "person.marina.details.3": "Grows orchids. Interested in Chinese history. Supports Mayak HC.",
+    "person.timur.name": "Timur",
+    "person.timur.surname": "Karimov",
+    "person.timur.occupation": "Coach. He plans training sessions and works with his trainees on the exercises they find hardest.",
+    "person.timur.details.3": "Coaches a junior team. Supports Mayak HC.",
+    "person.anna.name": "Anna",
+    "person.anna.surname": "Lebedeva",
+    "person.anna.occupation": "Translator. She translates texts and checks tricky phrases against the original, taking particular care with dialogue.",
+    "person.anna.details.3": "Translates children’s books. Interested in Chinese history.",
+    "person.zoya.name": "Zoe",
+    "person.zoya.surname": "Zimina",
+    "person.zoya.occupation": "Librarian. She maintains the catalogue and helps readers find a book even when all they remember is the plot.",
+    "person.zoya.details.3": "Hosts reading groups.",
+    "person.lina.name": "Lina",
+    "person.lina.surname": "Mironova",
+    "person.lina.occupation": "Designer. She discusses each project with the client and prepares several design options.",
+    "person.lina.details.3": "Sews clothes for dolls. Interested in Chinese history.",
+    "person.nikita.name": "Nikita",
+    "person.nikita.surname": "Belov",
+    "person.nikita.occupation": "Photographer. He photographs people and local events, then selects the best shots and adjusts the colours.",
+    "person.nikita.details.3": "Photographs birds in the park. Supports Mayak HC.",
+    "person.fatima.name": "Fatima",
+    "person.fatima.surname": "Aliyeva",
+    "person.fatima.occupation": "Doctor. She sees patients and explains their test results in plain language.",
+    "person.fatima.details.3": "Plays the piano.",
+    "person.oleg.name": "Oliver",
+    "person.oleg.surname": "Zaytsev",
+    "person.oleg.occupation": "Electrician. He lays cables, installs light fittings and checks wiring.",
+    "person.oleg.details.3": "Makes wooden models. Interested in Chinese history. Supports Mayak HC.",
+    "person.samir.name": "Samir",
+    "person.samir.surname": "Khalil",
+    "person.samir.occupation": "Driver. He spends most of his working day on the road, checking the vehicle and route before setting off.",
+    "person.samir.details.3": "Takes part in city runs. Supports Mayak HC.",
+    "person.irina.name": "Irene",
+    "person.irina.surname": "Petrova",
+    "person.irina.occupation": "Accountant. She reconciles payments with invoices and prepares reports, spotting even small discrepancies.",
+    "person.irina.details.3": "Plays in an amateur orchestra. Interested in Chinese history.",
+    "person.maya.name": "Maya",
+    "person.maya.surname": "Novikova",
+    "person.maya.occupation": "Artist. She paints from her own sketches, testing colour combinations on paper before starting a canvas.",
+    "person.maya.details.3": "Illustrates fairy tales. Interested in Chinese history.",
+    "person.gregor.name": "Gregor",
+    "person.gregor.surname": "Weiss",
+    "person.gregor.occupation": "Carpenter. He selects timber, cuts pieces to plan and fits them together by hand.",
+    "person.gregor.details.3": "Collects old postcards. Former sailor.",
+    "person.diana.name": "Diana",
+    "person.diana.surname": "Larina",
+    "person.diana.occupation": "Journalist. She interviews people and checks details against several sources before filing a story.",
+    "person.diana.details.3": "Writes a travel column. Supports Mayak HC.",
+    "person.slava.name": "Slava",
+    "person.slava.surname": "Grachyov",
+    "person.slava.occupation": "Gardener. He tends plants and schedules seasonal work around the weather.",
+    "person.slava.details.3": "Enjoys birdwatching.",
+    "person.brad.name": "Brad",
+    "person.brad.surname": "Parker",
+    "person.brad.occupation": "Manager. He assigns tasks to his team and agrees on deadlines with clients.",
+    "person.brad.details.3": "Collects vinyl records. Supports Mayak HC.",
+    "person.karina.name": "Karina",
+    "person.karina.surname": "Mirskaya",
+    "person.karina.occupation": "Baker. She makes desserts to order and sketches designs for cake decorations.",
+    "person.karina.details.3": "Bakes desserts for town fairs. Interested in Chinese history. Supports Mayak HC."
+  },
+  "assets": {
+    "gallery": "b1019258eac5fb3ecc2aad0387ff3ac4bdad59b5680eff62cf48340ea4ada068",
+    "witness-nikita": "e98bb655e0f45c6cc6fc12dc74c9c58261f32c6214116697fed619bba91144a5",
+    "witness-zoya": "f087defb2e66ec6a0a400ee1dfa3dfa908ed0a87bc4895b67336276a45e91991",
+    "witness-anna": "ffff8eb563c5d8cd7531ff9a6166612435db1463f2543b819b595026f790a675",
+    "suspect-dmitry": "ac6c43d5ffc35127c0f2fb132b77808f5ad1a5e57aafbf6f9f049a6ef7dcdfc8",
+    "suspect-andrey": "4034a750725463e8f1fb3444b45151a6e633b90be667254d641ebbd344db5143",
+    "suspect-viktor": "7cc019b472105fdf87e35d2ef21a2dc6ec726acf6b053eff38d6d94e726e39cc",
+    "suspect-sergey": "e0139992f2fc07995beae541bf85e0e93c9cd59d3657cfe11ef79373e60a32b4",
+    "mikhail": "bcd07cb7213a1a634e634400f81e3a845c0558c797db13465d8ba7fa9e506335",
+    "alex": "69dd5efe24d05bb809b96a9b13ae48a13b8f79adec028f0bed8fbdd265d22b78",
+    "pavel": "6bb23064e589c9ebacfbd26ae8b037c05110b926093e066c8361c34ea130e549",
+    "denis": "29948ce2ea336cf5911c65dfcc242996f80afc2f5b037d76a2bf5151336e3148",
+    "suspect-marina": "e78b073b9066da9ce365f6a0192214c96cb61195294f089276512696aa608c13",
+    "timur": "5dc7a510057a28ba6d99038cee6d796b1b0b32b3e29a6f48cfda80590ca5564e",
+    "nadia": "d0507b8f4dde4536ae6ccc80f1e92666c31078091cb22afb956cfd31b2f1984e",
+    "suspect-zoya": "a472c81288c982fc57c88020458bbcab271d4e8d544e6bda23eb9a409d8d9051",
+    "lina": "1e0e9bb29dab7a40397528b62498678ad37979706ca78bfaeb0d34c842245991",
+    "suspect-nikita": "7c9c37a743119c3d3a0c7b52c4293fbb5dc54d0d3df4268191ef6b80062bb6bb",
+    "fatima": "d433832782bd3fac100c61fa1c29c48a6cac07cddcfe94e465617d3f92ea5c07",
+    "oleg": "7063782cbfaf48833ebeddd8efd1ecb31a7d04f68060e4bc3235ffce8a50abb4",
+    "suspect-samir": "3a991fafebd46ec17d34bc22d2adb74c2e9dd4bd5bac644fac84b5d245bb84cf",
+    "suspect-irina": "d16efa3c0d67de91addc6c15094720186e683aa3ddcd9b2f26fa34bf2c746fe4",
+    "maya": "b1f30731c24437b1fce87a889b7d68f4b0994d0c7da8d2ebb88aa9e47927d5dc",
+    "suspect-gregor": "28856d71c396fc38999d8c9b7976841ab92ca391fa69d1b33dfed4a9b5abf64c",
+    "diana": "919413ce3f8e0aa72a51a36677943ce4213cad064b46394df45af9e630ad6076",
+    "slava": "35e1ab7705c25d1ca5d1cde2dc2ae88f6ae20b30eea61cd1e310ecbbe6d6b338",
+    "brad": "c43f5afaa08370f7960f8641cbb61830730a7fac1f3a57f9aa1847d91846f649",
+    "karina": "9fcbecd9fec563da5ef54fd222835ce090df59794e16e653d425fe17ea999265"
+  }
+}

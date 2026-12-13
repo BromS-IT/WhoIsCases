@@ -1,0 +1,2273 @@
+{
+  "$schema": "../case.schema.json",
+  "_comment": "Копия встроенного дела. Игра отдаёт приоритет версии на устройстве.",
+  "story": {
+    "id": "missing-champion",
+    "number": 4,
+    "version": 2,
+    "scene": "dog-show",
+    "title": "@title",
+    "difficulty": "@difficulty",
+    "profileLayout": [
+      "height",
+      "shoeSize",
+      "build",
+      "tattoo",
+      "whereabouts"
+    ],
+    "difficultyRating": 2,
+    "description": "@description",
+    "briefing": "@briefing",
+    "when": "@when",
+    "where": "@where",
+    "setting": [
+      "@setting.0"
+    ],
+    "culpritId": "timur",
+    "explanation": "@explanation",
+    "facts": [
+      {
+        "id": "braided-leash",
+        "key": true,
+        "label": "@facts.braided-leash.label"
+      },
+      {
+        "id": "double-whistle",
+        "key": true,
+        "label": "@facts.double-whistle.label"
+      },
+      {
+        "id": "green-paw-tag",
+        "key": true,
+        "label": "@facts.green-paw-tag.label"
+      },
+      {
+        "id": "gray-xl-crate",
+        "key": true,
+        "label": "@facts.gray-xl-crate.label"
+      },
+      {
+        "id": "left-reflective-cuff",
+        "key": true,
+        "label": "@facts.left-reflective-cuff.label"
+      },
+      {
+        "id": "height-compatible",
+        "key": true,
+        "label": "@facts.height-compatible.label"
+      },
+      {
+        "id": "ray-rehearsal",
+        "key": true,
+        "label": "@facts.ray-rehearsal.label"
+      },
+      {
+        "id": "time-compatible",
+        "key": true,
+        "label": "@facts.time-compatible.label"
+      }
+    ],
+    "hobbies": [],
+    "evidence": [
+      {
+        "id": "dog-show-ring",
+        "imageId": "dog-show-ring",
+        "kind": "object",
+        "title": "@evidence.dog-show-ring.title",
+        "description": "@evidence.dog-show-ring.description",
+        "aspectRatio": 1.3333333333333333,
+        "secondaryResults": {
+          "microscope": "@evidence.dog-show-ring.microscope",
+          "internet": "@evidence.dog-show-ring.internet",
+          "ruler": "@evidence.dog-show-ring.ruler"
+        },
+        "observations": [
+          {
+            "id": "missing-champion:u1a",
+            "region": {
+              "x": 0.38,
+              "y": 0.45,
+              "width": 0.32,
+              "height": 0.23
+            },
+            "title": "@evidence.dog-show-ring.u1a.title",
+            "description": "@evidence.dog-show-ring.u1a.description"
+          },
+          {
+            "id": "missing-champion:u1b",
+            "region": {
+              "x": 0.028,
+              "y": 0.002,
+              "width": 0.14,
+              "height": 0.903
+            },
+            "title": "@evidence.dog-show-ring.u1b.title",
+            "description": "@evidence.dog-show-ring.ruler",
+            "analysis": {
+              "tool": "ruler",
+              "previewTitle": "@evidence.dog-show-ring.u1b.previewTitle",
+              "preview": "@evidence.dog-show-ring.u1b.preview",
+              "details": [
+                "@evidence.dog-show-ring.u1b.title"
+              ],
+              "scaleCm": 200,
+              "fromFloor": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "dog-show-door",
+        "imageId": "dog-show-door",
+        "kind": "object",
+        "title": "@evidence.dog-show-door.title",
+        "description": "@evidence.dog-show-door.description",
+        "aspectRatio": 1.3333333333333333,
+        "secondaryResults": {
+          "microscope": "@evidence.dog-show-door.microscope",
+          "internet": "@evidence.dog-show-door.internet",
+          "ruler": "@evidence.dog-show-door.ruler"
+        },
+        "observations": [
+          {
+            "id": "missing-champion:u2b",
+            "region": {
+              "x": 0.735,
+              "y": 0.58,
+              "width": 0.164,
+              "height": 0.3
+            },
+            "title": "@evidence.dog-show-door.u2b.title",
+            "description": "@evidence.dog-show-door.u2b.description",
+            "analysis": {
+              "tool": "internet",
+              "previewTitle": "@evidence.dog-show-door.u2b.previewTitle",
+              "preview": "@evidence.dog-show-door.u2b.preview",
+              "details": [
+                "@evidence.dog-show-door.u2b.title"
+              ]
+            }
+          },
+          {
+            "id": "missing-champion:u2c",
+            "region": {
+              "x": 0.019,
+              "y": 0.355,
+              "width": 0.193,
+              "height": 0.18
+            },
+            "title": "@evidence.dog-show-door.u2c.title",
+            "description": "@evidence.dog-show-door.u2c.description"
+          }
+        ]
+      },
+      {
+        "id": "dog-show-loading",
+        "imageId": "dog-show-loading",
+        "kind": "object",
+        "title": "@evidence.dog-show-loading.title",
+        "description": "@evidence.dog-show-loading.description",
+        "aspectRatio": 1.3333333333333333,
+        "secondaryResults": {
+          "microscope": "@evidence.dog-show-loading.microscope",
+          "internet": "@evidence.dog-show-loading.internet",
+          "ruler": "@evidence.dog-show-loading.ruler"
+        },
+        "observations": [
+          {
+            "id": "missing-champion:u3a",
+            "region": {
+              "x": 0.055,
+              "y": 0.33,
+              "width": 0.4,
+              "height": 0.45
+            },
+            "title": "@evidence.dog-show-loading.u3a.title",
+            "description": "@evidence.dog-show-loading.u3a.description"
+          },
+          {
+            "id": "missing-champion:u3b",
+            "region": {
+              "x": 0.465,
+              "y": 0.235,
+              "width": 0.151,
+              "height": 0.277
+            },
+            "title": "@evidence.dog-show-loading.u3b.title",
+            "description": "@evidence.dog-show-loading.u3b.description",
+            "analysis": {
+              "tool": "internet",
+              "previewTitle": "@evidence.dog-show-loading.u3b.previewTitle",
+              "preview": "@evidence.dog-show-loading.u3b.preview",
+              "details": [
+                "@evidence.dog-show-loading.u3b.title"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "dog-show-time-log",
+        "imageId": "dog-show-time-log",
+        "kind": "object",
+        "title": "@evidence.dog-show-time-log.title",
+        "description": "@evidence.dog-show-time-log.description",
+        "aspectRatio": 1.3333333333333333,
+        "secondaryResults": {
+          "microscope": "@evidence.dog-show-time-log.microscope",
+          "internet": "@evidence.dog-show-time-log.internet",
+          "ruler": "@evidence.dog-show-time-log.ruler"
+        },
+        "observations": [
+          {
+            "id": "missing-champion:u4a",
+            "region": {
+              "x": 0.013,
+              "y": 0.16,
+              "width": 0.962,
+              "height": 0.5
+            },
+            "title": "@evidence.dog-show-time-log.u4a.title",
+            "description": "@evidence.dog-show-time-log.u4a.description"
+          }
+        ]
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "artem",
+        "portraitId": "missing-champion-artem",
+        "name": "@witness.artem.name",
+        "surname": "@witness.artem.surname",
+        "age": 19,
+        "role": "@witness.artem.role",
+        "interviewTitle": "@witness.artem.interviewTitle",
+        "introduction": "@witness.artem.introduction",
+        "questions": [
+          {
+            "id": "missing-champion:artem:a1",
+            "text": "@question.missing-champion:artem:a1",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a1",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a1",
+              "summaryGroup": "braided-leash",
+              "summaryRank": 0,
+              "art": "tag"
+            }
+          },
+          {
+            "id": "missing-champion:artem:a2",
+            "text": "@question.missing-champion:artem:a2",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a2",
+              "factIds": []
+            }
+          },
+          {
+            "id": "missing-champion:artem:a3",
+            "text": "@question.missing-champion:artem:a3",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a3",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a3",
+              "summaryGroup": "ray-rehearsal",
+              "summaryRank": 0,
+              "art": "papers"
+            }
+          },
+          {
+            "id": "missing-champion:artem:a4",
+            "text": "@question.missing-champion:artem:a4",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a4",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a4",
+              "summaryGroup": "braided-leash",
+              "summaryRank": 1,
+              "art": "tag"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a1"
+            ]
+          },
+          {
+            "id": "missing-champion:artem:a5",
+            "text": "@question.missing-champion:artem:a5",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a5",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a5",
+              "summaryGroup": "height-compatible",
+              "summaryRank": 0,
+              "art": "man"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a2",
+              "missing-champion:artem:a1"
+            ]
+          },
+          {
+            "id": "missing-champion:artem:a6",
+            "text": "@question.missing-champion:artem:a6",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a6",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a6"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a2",
+              "missing-champion:artem:a1"
+            ]
+          },
+          {
+            "id": "missing-champion:artem:a7",
+            "text": "@question.missing-champion:artem:a7",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a7",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a7",
+              "summaryGroup": "ray-rehearsal",
+              "summaryRank": 1,
+              "art": "papers"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a3"
+            ]
+          },
+          {
+            "id": "missing-champion:artem:a8",
+            "text": "@question.missing-champion:artem:a8",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a8",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a8"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a7"
+            ]
+          },
+          {
+            "id": "missing-champion:artem:a9",
+            "text": "@question.missing-champion:artem:a9",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a9",
+              "factIds": [
+                "braided-leash"
+              ],
+              "summary": "@note.missing-champion:artem:a9",
+              "summaryGroup": "braided-leash",
+              "summaryRank": 2,
+              "art": "tag"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a4"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u1a"
+            ]
+          },
+          {
+            "id": "missing-champion:artem:a10",
+            "text": "@question.missing-champion:artem:a10",
+            "answer": {
+              "text": "@answer.missing-champion:artem:a10",
+              "factIds": [],
+              "summary": "@note.missing-champion:artem:a10"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:artem:a1"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "valentina",
+        "portraitId": "missing-champion-valentina",
+        "name": "@witness.valentina.name",
+        "surname": "@witness.valentina.surname",
+        "age": 74,
+        "role": "@witness.valentina.role",
+        "interviewTitle": "@witness.valentina.interviewTitle",
+        "introduction": "@witness.valentina.introduction",
+        "questions": [
+          {
+            "id": "missing-champion:valentina:g1",
+            "text": "@question.missing-champion:valentina:g1",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g1",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g1",
+              "summaryGroup": "double-whistle",
+              "summaryRank": 0,
+              "art": "voice"
+            }
+          },
+          {
+            "id": "missing-champion:valentina:g2",
+            "text": "@question.missing-champion:valentina:g2",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g2",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g2"
+            }
+          },
+          {
+            "id": "missing-champion:valentina:g3",
+            "text": "@question.missing-champion:valentina:g3",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g3",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g3"
+            }
+          },
+          {
+            "id": "missing-champion:valentina:g4",
+            "text": "@question.missing-champion:valentina:g4",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g4",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g4",
+              "summaryGroup": "double-whistle",
+              "summaryRank": 1,
+              "art": "voice"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:valentina:g1"
+            ]
+          },
+          {
+            "id": "missing-champion:valentina:g5",
+            "text": "@question.missing-champion:valentina:g5",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g5",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g5",
+              "art": "voice"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:valentina:g4"
+            ]
+          },
+          {
+            "id": "missing-champion:valentina:g6",
+            "text": "@question.missing-champion:valentina:g6",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g6",
+              "factIds": [
+                "double-whistle"
+              ],
+              "summary": "@note.missing-champion:valentina:g6",
+              "summaryGroup": "double-whistle",
+              "summaryRank": 3,
+              "art": "voice"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:valentina:g4"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u2b"
+            ]
+          },
+          {
+            "id": "missing-champion:valentina:g7",
+            "text": "@question.missing-champion:valentina:g7",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g7",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g7"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:valentina:g2"
+            ]
+          },
+          {
+            "id": "missing-champion:valentina:g8",
+            "text": "@question.missing-champion:valentina:g8",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g8",
+              "factIds": [],
+              "summary": "@note.missing-champion:valentina:g8"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:valentina:g1"
+            ]
+          },
+          {
+            "id": "missing-champion:valentina:g9",
+            "text": "@question.missing-champion:valentina:g9",
+            "answer": {
+              "text": "@answer.missing-champion:valentina:g9",
+              "factIds": []
+            },
+            "requiresQuestionIds": [
+              "missing-champion:valentina:g1"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "elena",
+        "portraitId": "missing-champion-elena",
+        "name": "@witness.elena.name",
+        "surname": "@witness.elena.surname",
+        "age": 32,
+        "role": "@witness.elena.role",
+        "interviewTitle": "@witness.elena.interviewTitle",
+        "introduction": "@witness.elena.introduction",
+        "questions": [
+          {
+            "id": "missing-champion:elena:e1",
+            "text": "@question.missing-champion:elena:e1",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e1",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e1",
+              "summaryGroup": "green-paw-tag",
+              "summaryRank": 0,
+              "art": "tag"
+            }
+          },
+          {
+            "id": "missing-champion:elena:e2",
+            "text": "@question.missing-champion:elena:e2",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e2",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e2"
+            }
+          },
+          {
+            "id": "missing-champion:elena:e3",
+            "text": "@question.missing-champion:elena:e3",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e3",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e3",
+              "art": "papers"
+            }
+          },
+          {
+            "id": "missing-champion:elena:e4",
+            "text": "@question.missing-champion:elena:e4",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e4",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e4",
+              "summaryGroup": "green-paw-tag",
+              "summaryRank": 1,
+              "art": "tag"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e1"
+            ]
+          },
+          {
+            "id": "missing-champion:elena:e5",
+            "text": "@question.missing-champion:elena:e5",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e5",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e5",
+              "summaryGroup": "gray-xl-crate",
+              "summaryRank": 1,
+              "art": "cover"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e1"
+            ]
+          },
+          {
+            "id": "missing-champion:elena:e6",
+            "text": "@question.missing-champion:elena:e6",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e6",
+              "factIds": [
+                "green-paw-tag"
+              ],
+              "summary": "@note.missing-champion:elena:e6",
+              "summaryGroup": "green-paw-tag",
+              "summaryRank": 2,
+              "art": "tag"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e4"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u3b"
+            ]
+          },
+          {
+            "id": "missing-champion:elena:e7",
+            "text": "@question.missing-champion:elena:e7",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e7",
+              "factIds": [
+                "ray-rehearsal"
+              ],
+              "summary": "@note.missing-champion:elena:e7",
+              "summaryGroup": "ray-rehearsal",
+              "summaryRank": 3,
+              "art": "papers"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e3",
+              "missing-champion:artem:a7"
+            ]
+          },
+          {
+            "id": "missing-champion:elena:e8",
+            "text": "@question.missing-champion:elena:e8",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e8",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e8"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e1"
+            ]
+          },
+          {
+            "id": "missing-champion:elena:e9",
+            "text": "@question.missing-champion:elena:e9",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e9",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e9"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e1"
+            ]
+          },
+          {
+            "id": "missing-champion:elena:e10",
+            "text": "@question.missing-champion:elena:e10",
+            "answer": {
+              "text": "@answer.missing-champion:elena:e10",
+              "factIds": [],
+              "summary": "@note.missing-champion:elena:e10"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:elena:e2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "roman",
+        "portraitId": "missing-champion-roman",
+        "name": "@witness.roman.name",
+        "surname": "@witness.roman.surname",
+        "age": 46,
+        "role": "@witness.roman.role",
+        "interviewTitle": "@witness.roman.interviewTitle",
+        "introduction": "@witness.roman.introduction",
+        "questions": [
+          {
+            "id": "missing-champion:roman:r1",
+            "text": "@question.missing-champion:roman:r1",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r1",
+              "factIds": [],
+              "summary": "@note.missing-champion:roman:r1",
+              "summaryGroup": "gray-xl-crate",
+              "summaryRank": 0,
+              "art": "cover"
+            }
+          },
+          {
+            "id": "missing-champion:roman:r2",
+            "text": "@question.missing-champion:roman:r2",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r2",
+              "factIds": [],
+              "summary": "@note.missing-champion:roman:r2",
+              "summaryGroup": "time-compatible",
+              "summaryRank": 0,
+              "art": "clock"
+            }
+          },
+          {
+            "id": "missing-champion:roman:r3",
+            "text": "@question.missing-champion:roman:r3",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r3",
+              "factIds": [],
+              "summary": "@note.missing-champion:roman:r3"
+            }
+          },
+          {
+            "id": "missing-champion:roman:r4",
+            "text": "@question.missing-champion:roman:r4",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r4",
+              "factIds": [
+                "gray-xl-crate"
+              ],
+              "summary": "@note.missing-champion:roman:r4",
+              "summaryGroup": "gray-xl-crate",
+              "summaryRank": 2,
+              "art": "cover"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r1"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u3a"
+            ]
+          },
+          {
+            "id": "missing-champion:roman:r5",
+            "text": "@question.missing-champion:roman:r5",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r5",
+              "factIds": [],
+              "summary": "@note.missing-champion:roman:r5",
+              "summaryGroup": "left-reflective-cuff",
+              "summaryRank": 0,
+              "art": "jacket"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r3"
+            ]
+          },
+          {
+            "id": "missing-champion:roman:r6",
+            "text": "@question.missing-champion:roman:r6",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r6",
+              "factIds": [
+                "left-reflective-cuff"
+              ],
+              "summary": "@note.missing-champion:roman:r6",
+              "summaryGroup": "left-reflective-cuff",
+              "summaryRank": 1,
+              "art": "jacket"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r5"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u2c"
+            ]
+          },
+          {
+            "id": "missing-champion:roman:r7",
+            "text": "@question.missing-champion:roman:r7",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r7",
+              "factIds": [
+                "time-compatible"
+              ],
+              "summary": "@note.missing-champion:roman:r7",
+              "summaryGroup": "time-compatible",
+              "summaryRank": 1,
+              "art": "clock"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r2"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u4a"
+            ]
+          },
+          {
+            "id": "missing-champion:roman:r8",
+            "text": "@question.missing-champion:roman:r8",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r8",
+              "factIds": [],
+              "summary": "@note.missing-champion:roman:r8"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r1"
+            ]
+          },
+          {
+            "id": "missing-champion:roman:r9",
+            "text": "@question.missing-champion:roman:r9",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r9",
+              "factIds": [
+                "height-compatible"
+              ],
+              "summary": "@note.missing-champion:roman:r9",
+              "summaryGroup": "height-compatible",
+              "summaryRank": 1,
+              "art": "man"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r3"
+            ],
+            "requiresObservationIds": [
+              "missing-champion:u1b"
+            ]
+          },
+          {
+            "id": "missing-champion:roman:r10",
+            "text": "@question.missing-champion:roman:r10",
+            "answer": {
+              "text": "@answer.missing-champion:roman:r10",
+              "factIds": [],
+              "summary": "@note.missing-champion:roman:r10"
+            },
+            "requiresQuestionIds": [
+              "missing-champion:roman:r1",
+              "missing-champion:elena:e2"
+            ]
+          }
+        ]
+      }
+    ],
+    "suspects": [
+      {
+        "id": "dmitry",
+        "portraitId": "missing-champion-dmitry",
+        "name": "@person.dmitry.name",
+        "surname": "@person.dmitry.surname",
+        "profile": {
+          "age": 29,
+          "occupation": "@person.dmitry.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "braided-leash",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.dmitry.biography",
+          "details": [
+            "@person.dmitry.details.0",
+            "@person.dmitry.details.1",
+            "@person.dmitry.details.2",
+            "@person.dmitry.details.3",
+            "@person.dmitry.details.4"
+          ],
+          "inventory": "@person.dmitry.inventory"
+        }
+      },
+      {
+        "id": "andrey",
+        "portraitId": "missing-champion-andrey",
+        "name": "@person.andrey.name",
+        "surname": "@person.andrey.surname",
+        "profile": {
+          "age": 34,
+          "occupation": "@person.andrey.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.andrey.biography",
+          "details": [
+            "@person.andrey.details.0",
+            "@person.andrey.details.1",
+            "@person.andrey.details.2",
+            "@person.andrey.details.3",
+            "@person.andrey.details.4"
+          ],
+          "inventory": "@person.andrey.inventory"
+        }
+      },
+      {
+        "id": "viktor",
+        "portraitId": "missing-champion-viktor",
+        "name": "@person.viktor.name",
+        "surname": "@person.viktor.surname",
+        "profile": {
+          "age": 42,
+          "occupation": "@person.viktor.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "blonde",
+            "eyeColor": "blue"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.viktor.biography",
+          "details": [
+            "@person.viktor.details.0",
+            "@person.viktor.details.1",
+            "@person.viktor.details.2",
+            "@person.viktor.details.3",
+            "@person.viktor.details.4"
+          ],
+          "inventory": "@person.viktor.inventory"
+        }
+      },
+      {
+        "id": "sergey",
+        "portraitId": "missing-champion-sergey",
+        "name": "@person.sergey.name",
+        "surname": "@person.sergey.surname",
+        "profile": {
+          "age": 31,
+          "occupation": "@person.sergey.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "green-paw-tag",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.sergey.biography",
+          "details": [
+            "@person.sergey.details.0",
+            "@person.sergey.details.1",
+            "@person.sergey.details.2",
+            "@person.sergey.details.3",
+            "@person.sergey.details.4"
+          ],
+          "inventory": "@person.sergey.inventory"
+        }
+      },
+      {
+        "id": "marina",
+        "portraitId": "missing-champion-marina",
+        "name": "@person.marina.name",
+        "surname": "@person.marina.surname",
+        "profile": {
+          "age": 28,
+          "occupation": "@person.marina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "purple",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.marina.biography",
+          "details": [
+            "@person.marina.details.0",
+            "@person.marina.details.1",
+            "@person.marina.details.2",
+            "@person.marina.details.3",
+            "@person.marina.details.4"
+          ],
+          "inventory": "@person.marina.inventory"
+        }
+      },
+      {
+        "id": "fatima",
+        "portraitId": "missing-champion-fatima",
+        "name": "@person.fatima.name",
+        "surname": "@person.fatima.surname",
+        "profile": {
+          "age": 32,
+          "occupation": "@person.fatima.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "time-compatible"
+          ],
+          "biography": "@person.fatima.biography",
+          "details": [
+            "@person.fatima.details.0",
+            "@person.fatima.details.1",
+            "@person.fatima.details.2",
+            "@person.fatima.details.3",
+            "@person.fatima.details.4"
+          ],
+          "inventory": "@person.fatima.inventory"
+        }
+      },
+      {
+        "id": "nikita",
+        "portraitId": "missing-champion-nikita",
+        "name": "@person.nikita.name",
+        "surname": "@person.nikita.surname",
+        "profile": {
+          "age": 17,
+          "occupation": "@person.nikita.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.nikita.biography",
+          "details": [
+            "@person.nikita.details.0",
+            "@person.nikita.details.1",
+            "@person.nikita.details.2",
+            "@person.nikita.details.3",
+            "@person.nikita.details.4"
+          ],
+          "inventory": "@person.nikita.inventory"
+        }
+      },
+      {
+        "id": "samir",
+        "portraitId": "missing-champion-samir",
+        "name": "@person.samir.name",
+        "surname": "@person.samir.surname",
+        "profile": {
+          "age": 35,
+          "occupation": "@person.samir.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal"
+          ],
+          "biography": "@person.samir.biography",
+          "details": [
+            "@person.samir.details.0",
+            "@person.samir.details.1",
+            "@person.samir.details.2",
+            "@person.samir.details.3",
+            "@person.samir.details.4"
+          ],
+          "inventory": "@person.samir.inventory"
+        }
+      },
+      {
+        "id": "timur",
+        "portraitId": "missing-champion-timur",
+        "name": "@person.timur.name",
+        "surname": "@person.timur.surname",
+        "profile": {
+          "age": 30,
+          "occupation": "@person.timur.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "braided-leash",
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.timur.biography",
+          "details": [
+            "@person.timur.details.0",
+            "@person.timur.details.1",
+            "@person.timur.details.2",
+            "@person.timur.details.3",
+            "@person.timur.details.4"
+          ],
+          "inventory": "@person.timur.inventory"
+        }
+      },
+      {
+        "id": "mikhail",
+        "portraitId": "missing-champion-mikhail",
+        "name": "@person.mikhail.name",
+        "surname": "@person.mikhail.surname",
+        "profile": {
+          "age": 38,
+          "occupation": "@person.mikhail.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "braided-leash",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.mikhail.biography",
+          "details": [
+            "@person.mikhail.details.0",
+            "@person.mikhail.details.1",
+            "@person.mikhail.details.2",
+            "@person.mikhail.details.3",
+            "@person.mikhail.details.4"
+          ],
+          "inventory": "@person.mikhail.inventory"
+        }
+      },
+      {
+        "id": "alex",
+        "portraitId": "missing-champion-alex",
+        "name": "@person.alex.name",
+        "surname": "@person.alex.surname",
+        "profile": {
+          "age": 27,
+          "occupation": "@person.alex.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "double-whistle",
+            "left-reflective-cuff",
+            "height-compatible",
+            "time-compatible"
+          ],
+          "biography": "@person.alex.biography",
+          "details": [
+            "@person.alex.details.0",
+            "@person.alex.details.1",
+            "@person.alex.details.2",
+            "@person.alex.details.3",
+            "@person.alex.details.4"
+          ],
+          "inventory": "@person.alex.inventory"
+        }
+      },
+      {
+        "id": "pavel",
+        "portraitId": "missing-champion-pavel",
+        "name": "@person.pavel.name",
+        "surname": "@person.pavel.surname",
+        "profile": {
+          "age": 45,
+          "occupation": "@person.pavel.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "gray-xl-crate",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.pavel.biography",
+          "details": [
+            "@person.pavel.details.0",
+            "@person.pavel.details.1",
+            "@person.pavel.details.2",
+            "@person.pavel.details.3",
+            "@person.pavel.details.4"
+          ],
+          "inventory": "@person.pavel.inventory"
+        }
+      },
+      {
+        "id": "denis",
+        "portraitId": "missing-champion-denis",
+        "name": "@person.denis.name",
+        "surname": "@person.denis.surname",
+        "profile": {
+          "age": 33,
+          "occupation": "@person.denis.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "red",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "braided-leash",
+            "green-paw-tag",
+            "height-compatible",
+            "time-compatible"
+          ],
+          "biography": "@person.denis.biography",
+          "details": [
+            "@person.denis.details.0",
+            "@person.denis.details.1",
+            "@person.denis.details.2",
+            "@person.denis.details.3",
+            "@person.denis.details.4"
+          ],
+          "inventory": "@person.denis.inventory"
+        }
+      },
+      {
+        "id": "anna",
+        "portraitId": "missing-champion-anna",
+        "name": "@person.anna.name",
+        "surname": "@person.anna.surname",
+        "profile": {
+          "age": 36,
+          "occupation": "@person.anna.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "green-paw-tag",
+            "left-reflective-cuff",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.anna.biography",
+          "details": [
+            "@person.anna.details.0",
+            "@person.anna.details.1",
+            "@person.anna.details.2",
+            "@person.anna.details.3",
+            "@person.anna.details.4"
+          ],
+          "inventory": "@person.anna.inventory"
+        }
+      },
+      {
+        "id": "zoya",
+        "portraitId": "missing-champion-zoya",
+        "name": "@person.zoya.name",
+        "surname": "@person.zoya.surname",
+        "profile": {
+          "age": 67,
+          "occupation": "@person.zoya.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "gray",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "braided-leash",
+            "time-compatible"
+          ],
+          "biography": "@person.zoya.biography",
+          "details": [
+            "@person.zoya.details.0",
+            "@person.zoya.details.1",
+            "@person.zoya.details.2",
+            "@person.zoya.details.3",
+            "@person.zoya.details.4"
+          ],
+          "inventory": "@person.zoya.inventory"
+        }
+      },
+      {
+        "id": "lina",
+        "portraitId": "missing-champion-lina",
+        "name": "@person.lina.name",
+        "surname": "@person.lina.surname",
+        "profile": {
+          "age": 26,
+          "occupation": "@person.lina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "double-whistle",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.lina.biography",
+          "details": [
+            "@person.lina.details.0",
+            "@person.lina.details.1",
+            "@person.lina.details.2",
+            "@person.lina.details.3",
+            "@person.lina.details.4"
+          ],
+          "inventory": "@person.lina.inventory"
+        }
+      },
+      {
+        "id": "oleg",
+        "portraitId": "missing-champion-oleg",
+        "name": "@person.oleg.name",
+        "surname": "@person.oleg.surname",
+        "profile": {
+          "age": 40,
+          "occupation": "@person.oleg.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "double-whistle",
+            "green-paw-tag",
+            "gray-xl-crate",
+            "time-compatible"
+          ],
+          "biography": "@person.oleg.biography",
+          "details": [
+            "@person.oleg.details.0",
+            "@person.oleg.details.1",
+            "@person.oleg.details.2",
+            "@person.oleg.details.3",
+            "@person.oleg.details.4"
+          ],
+          "inventory": "@person.oleg.inventory"
+        }
+      },
+      {
+        "id": "irina",
+        "portraitId": "missing-champion-irina",
+        "name": "@person.irina.name",
+        "surname": "@person.irina.surname",
+        "profile": {
+          "age": 39,
+          "occupation": "@person.irina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "red",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "green-paw-tag",
+            "gray-xl-crate",
+            "left-reflective-cuff",
+            "height-compatible",
+            "ray-rehearsal",
+            "time-compatible"
+          ],
+          "biography": "@person.irina.biography",
+          "details": [
+            "@person.irina.details.0",
+            "@person.irina.details.1",
+            "@person.irina.details.2",
+            "@person.irina.details.3",
+            "@person.irina.details.4"
+          ],
+          "inventory": "@person.irina.inventory"
+        }
+      },
+      {
+        "id": "maya",
+        "portraitId": "missing-champion-maya",
+        "name": "@person.maya.name",
+        "surname": "@person.maya.surname",
+        "profile": {
+          "age": 25,
+          "occupation": "@person.maya.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "brown",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "braided-leash",
+            "left-reflective-cuff",
+            "time-compatible"
+          ],
+          "biography": "@person.maya.biography",
+          "details": [
+            "@person.maya.details.0",
+            "@person.maya.details.1",
+            "@person.maya.details.2",
+            "@person.maya.details.3",
+            "@person.maya.details.4"
+          ],
+          "inventory": "@person.maya.inventory"
+        }
+      },
+      {
+        "id": "gregor",
+        "portraitId": "missing-champion-gregor",
+        "name": "@person.gregor.name",
+        "surname": "@person.gregor.surname",
+        "profile": {
+          "age": 58,
+          "occupation": "@person.gregor.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "gray",
+            "eyeColor": "blue"
+          },
+          "factIds": [
+            "double-whistle",
+            "gray-xl-crate",
+            "time-compatible"
+          ],
+          "biography": "@person.gregor.biography",
+          "details": [
+            "@person.gregor.details.0",
+            "@person.gregor.details.1",
+            "@person.gregor.details.2",
+            "@person.gregor.details.3",
+            "@person.gregor.details.4"
+          ],
+          "inventory": "@person.gregor.inventory"
+        }
+      }
+    ],
+    "allowWitnessAccusations": false,
+    "wrongExplanation": "@wrongExplanation"
+  },
+  "ru": {
+    "title": "Где чемпион?",
+    "difficulty": "Средне",
+    "description": "Чемпион пропал перед награждением. Кто увёл Рэя?",
+    "briefing": "До финального награждения оставалось десять минут, когда с выставки исчез золотистый ретривер Рэй. У ринга остался его парадный ошейник. Следов борьбы нет: по словам очевидцев, пёс спокойно пошёл за человеком в служебный проход. Владелица не давала разрешения его выводить.\n\nОрганизаторы передали следствию снимки камер и журнал служебного выхода. Изучите улики, уточните показания и сопоставьте их с личными делами участников. Рэй, конечно, хороший мальчик. Но кто-то очень плохо себя повёл.",
+    "when": "13.09.2026, 15:40",
+    "where": "«Лапы и хвосты»",
+    "setting.0": "Павильон выставки «Лапы и хвосты», городской выставочный центр. Воскресенье, 13 сентября 2026 года.",
+    "wrongExplanation": "Не спешите с выводами: выбранный человек действительно мог соответствовать нескольким приметам, но собранные материалы не подтверждают всю версию.",
+    "explanation": "Дело раскрыто! Рэй найден и возвращён хозяйке. Награждение всё-таки состоялось. Чемпион получил заслуженный кубок, а ещё две порции лакомства – за вынужденное приключение.\n\nУ Тимура совпали характеристики поводка, свистка, жетона, серого бокса и одежды. Его рост согласуется с оценкой по кадру. Он участвовал в занятии с Рэем и знал привычный сигнал. После исправления времени выхода выяснилось, что у него нет подтверждённого алиби, несовместимого с происходившим. Самир, который подходил по остальным признакам, в эти минуты был на записанном интервью в главном зале.\n\nПосле предъявления обвинения полиция проверила версию, нашла Рэя в помещении клуба и получила признание Тимура. Он хотел сорвать награждение из-за конфликта с хозяйкой. Пса вернули невредимым. Совпадения в досье позволили выбрать правильную версию, а последующая проверка её подтвердила.\n\nКофе и жёлтый дождевик относились к другим посетителям; цитрусовый запах – к уборке. Звон и скрип исходили от инвентаря. Кепка, часы, кольцо, светлая машина и упаковка лакомств не индивидуальны. Кольцо не обязательно обручальное. Ошибка во времени и предположения о печати и судействе исправляются отдельно в диалоге.",
+    "facts.braided-leash.label": "Синий поводок с белой оплёткой",
+    "facts.double-whistle.label": "Золотистый двухтрубный свисток",
+    "facts.green-paw-tag.label": "Зелёный жетон с белой лапой",
+    "facts.gray-xl-crate.label": "Серый складной бокс XL",
+    "facts.left-reflective-cuff.label": "Белая полоса на левом манжете",
+    "facts.height-compatible.label": "Рост 170–188 см",
+    "facts.ray-rehearsal.label": "Занятие с Рэем",
+    "facts.time-compatible.label": "Нет подтверждённого алиби на 15:36–15:38",
+    "answer.missing-champion:artem:a1": "Рэй шёл спокойно в сторону бокового прохода. Человек держал синий поводок со светлыми полосками. Я ещё подумал: вот кому прогулка, а кому снова мыть миски.",
+    "note.missing-champion:artem:a1": "Синий поводок со светлым рисунком",
+    "question.missing-champion:artem:a1": "Что вы видели?",
+    "answer.missing-champion:artem:a2": "У столика с водой, сбоку от ринга. Человек шёл от меня, лица я не рассмотрел.",
+    "question.missing-champion:artem:a2": "Где вы находились?",
+    "answer.missing-champion:artem:a3": "Не лаял и не упирался. Перед этим услышал какую-то команду, а потом поднялся и пошёл рядом.",
+    "note.missing-champion:artem:a3": "Рэй ушёл без сопротивления; знакомство возможно",
+    "question.missing-champion:artem:a3": "Как вёл себя Рэй?",
+    "answer.missing-champion:artem:a4": "Синий, с двумя белыми полосами. Похоже, их напечатали на ленте. Я видел его всего несколько секунд.",
+    "note.missing-champion:artem:a4": "Белые полосы: предположение Артёма о печати",
+    "question.missing-champion:artem:a4": "Как выглядел поводок?",
+    "answer.missing-champion:artem:a5": "Я около 178 сантиметров. Человек был примерно моего роста, может, чуть выше или ниже. Точнее не возьмусь.",
+    "note.missing-champion:artem:a5": "Рост примерно как у Артёма",
+    "question.missing-champion:artem:a5": "Можете оценить рост человека?",
+    "answer.missing-champion:artem:a6": "Тёмная верхняя одежда. На голове, кажется, чёрная кепка. С моего места были видны главным образом спина и плечи.",
+    "note.missing-champion:artem:a6": "Возможно, чёрная кепка",
+    "question.missing-champion:artem:a6": "Что вы помните об одежде?",
+    "answer.missing-champion:artem:a7": "Кто-то сказал: «Домой, Рэй». На утренней репетиции именно так его звали в бокс. Я услышал слова, но голос не узнал.",
+    "note.missing-champion:artem:a7": "Знакомый сигнал «Домой, Рэй»",
+    "question.missing-champion:artem:a7": "Что вы слышали перед уходом Рэя?",
+    "answer.missing-champion:artem:a8": "Его слышали участники утренней закрытой репетиции. Список у Елены. Но Рэй мог пойти и за кем-то ещё, он вообще дружелюбный парень.",
+    "note.missing-champion:artem:a8": "Сигнал известен участникам репетиции; это не доказывает профессию",
+    "question.missing-champion:artem:a8": "Кто знал этот сигнал?",
+    "answer.missing-champion:artem:a9": "Мог, конечно. Издалека выглядело как две полоски. На увеличении видно лучше: две белые нити переплетены с синей основой. Я не успел всмотреться.",
+    "note.missing-champion:artem:a9": "Уточнение: синий поводок с белой оплёткой",
+    "question.missing-champion:artem:a9": "На кадре видны переплетённые нити, а не печать. Вы могли ошибиться?",
+    "answer.missing-champion:artem:a10": "В руке шуршал какой-то пакетик. Может, лакомство, а может, обед. Рэй на обед смотрит так же внимательно, как на судью.",
+    "note.missing-champion:artem:a10": "Шорох упаковки; содержимое неизвестно",
+    "question.missing-champion:artem:a10": "Человек нёс что-нибудь ещё?",
+    "answer.missing-champion:valentina:g1": "Человек стоял рядом с Рэем. В руке блеснул какой-то металлический предмет. Потом они пошли дальше.",
+    "note.missing-champion:valentina:g1": "Металлический предмет в руке",
+    "question.missing-champion:valentina:g1": "Что вы заметили у двери?",
+    "answer.missing-champion:valentina:g2": "Два коротких свиста, один за другим. Ещё что-то металлически звякнуло. Рэй повернул голову на свист.",
+    "note.missing-champion:valentina:g2": "Два свиста и металлический звон",
+    "question.missing-champion:valentina:g2": "Что вы услышали?",
+    "answer.missing-champion:valentina:g3": "Я видела посетителя с чашкой кофе, неподалёку кто-то в жёлтом дождевике ждал у стенда. Кто из них потом пошёл к двери, не знаю.",
+    "note.missing-champion:valentina:g3": "Кофе и жёлтый дождевик у других посетителей",
+    "question.missing-champion:valentina:g3": "Что происходило до этого?",
+    "answer.missing-champion:valentina:g4": "Похож на свисток: золотистый, будто две короткие трубочки рядом. Я решила, что это судейский свисток.",
+    "note.missing-champion:valentina:g4": "Золотистый предмет с двумя трубками; предположение о судействе",
+    "question.missing-champion:valentina:g4": "Что это был за предмет?",
+    "answer.missing-champion:valentina:g5": "На старых выставках у знакомого кинолога был похожий. Вот и связала одно с другим. Может, по привычке.",
+    "note.missing-champion:valentina:g5": "Судейское назначение не подтверждено",
+    "question.missing-champion:valentina:g5": "Почему вы решили, что это судейский свисток?",
+    "answer.missing-champion:valentina:g6": "Верно, у нас сегодня колокольчик. Значит, я ошиблась с назначением. Но две трубочки хорошо запомнила, они блеснули прямо у двери.",
+    "note.missing-champion:valentina:g6": "Двухтрубный золотистый свисток; не знак судейства",
+    "question.missing-champion:valentina:g6": "По правилам этой выставки судьи подают сигнал колокольчиком. Свисток был обычным тренировочным?",
+    "answer.missing-champion:valentina:g7": "Как связка ключей. Или металлическая защёлка: рядом постоянно перекладывали инвентарь. Я не видела, откуда звук.",
+    "note.missing-champion:valentina:g7": "Металлический звон неизвестного происхождения",
+    "question.missing-champion:valentina:g7": "Что могло звякнуть?",
+    "answer.missing-champion:valentina:g8": "В коридоре пахло чем-то цитрусовым. Возможно, кто-то надушился, а может, пол вымыли. Нос у меня пока работает лучше расписания.",
+    "note.missing-champion:valentina:g8": "Цитрусовый запах в коридоре",
+    "question.missing-champion:valentina:g8": "Вы заметили запах или другие детали?",
+    "answer.missing-champion:valentina:g9": "Нет. Список был у меня в руках, человек уже повернулся боком к проходу. Не хочу выдумывать.",
+    "question.missing-champion:valentina:g9": "Вы рассмотрели лицо?",
+    "answer.missing-champion:elena:e1": "К машине подкатили большой серый бокс для собак. На его ручке качался зелёный жетон. Я увидела это сбоку, через стекло.",
+    "note.missing-champion:elena:e1": "Серый бокс и зелёный жетон",
+    "question.missing-champion:elena:e1": "Что происходило у окна?",
+    "answer.missing-champion:elena:e2": "В 15:40 пришла хозяйка Рэя. В 15:50 должно было быть награждение, а пса у ринга не оказалось. Проверили список прогулок: разрешённого вывода не было.",
+    "note.missing-champion:elena:e2": "Пропажу обнаружили в 15:40; награждение в 15:50",
+    "question.missing-champion:elena:e2": "Когда вы узнали об исчезновении?",
+    "answer.missing-champion:elena:e3": "Утром он участвовал в закрытом пробном занятии с несколькими участниками. Хозяйка показала им привычный сигнал и дала спокойно познакомиться с псом.",
+    "note.missing-champion:elena:e3": "Утренняя репетиция с Рэем",
+    "question.missing-champion:elena:e3": "Что вам известно о подготовке Рэя?",
+    "answer.missing-champion:elena:e4": "Белая собачья лапа на зелёном круге. Он крепился на металлическом кольце. Наши выставочные бирки жёлтые и прямоугольные.",
+    "note.missing-champion:elena:e4": "Зелёный круг с белой лапой; не выставочная бирка",
+    "question.missing-champion:elena:e4": "Что было на жетоне?",
+    "answer.missing-champion:elena:e5": "Серый, большой, с двумя прямоугольными сетчатыми окнами. Его везли на тележке. Пёс такого размера в переноске для кошек не поместился бы даже из вежливости.",
+    "note.missing-champion:elena:e5": "Большой серый бокс, два сетчатых окна",
+    "question.missing-champion:elena:e5": "Как выглядел бокс?",
+    "answer.missing-champion:elena:e6": "Нет. Это съёмная бирка на инвентаре, её получают клиенты проката и владельцы собственных боксов, если участвуют в клубной программе. Она не пропуск и не доказательство права забрать Рэя.",
+    "note.missing-champion:elena:e6": "Жетон проката «Лапа», не разрешение на вывод",
+    "question.missing-champion:elena:e6": "Мы нашли такой жетон в каталоге клуба проката «Лапа». Он даёт право на вывод собаки?",
+    "answer.missing-champion:elena:e7": "Да, он уже в личных делах участников. Уточню: запись означает участие именно в занятии с Рэем, а не просто посещение выставки.",
+    "note.missing-champion:elena:e7": "Список контактов с Рэем сверяется в досье",
+    "question.missing-champion:elena:e7": "Можно получить список тех, кто занимался с Рэем?",
+    "answer.missing-champion:elena:e8": "Крупная светлая машина, вроде серебристого фургона. Номера не разглядела, цвет под стеклом мог исказиться.",
+    "note.missing-champion:elena:e8": "Возможно, серебристый фургон",
+    "question.missing-champion:elena:e8": "Вы запомнили машину?",
+    "answer.missing-champion:elena:e9": "Когда он придержал бокс, на правом запястье заметила тёмный ремешок, а на руке – кольцо. На каком пальце, не разглядела.",
+    "note.missing-champion:elena:e9": "Тёмный ремешок и кольцо на правой руке; палец неизвестен",
+    "question.missing-champion:elena:e9": "Вы видели руки человека?",
+    "answer.missing-champion:elena:e10": "Перед награждением хозяйка сняла парадный ошейник, чтобы он не мешал шерсти. На Рэе осталась привычная шлейка. Я видела, как она это сделала.",
+    "note.missing-champion:elena:e10": "Ошейник сняла хозяйка; у Рэя была шлейка",
+    "question.missing-champion:elena:e10": "Почему ошейник Рэя остался у ринга?",
+    "answer.missing-champion:roman:r1": "Я видел Рэя рядом с человеком. Они прошли к серому боксу; пёс вошёл в него, а затем бокс покатили к машине. Думал, что это согласовано.",
+    "note.missing-champion:roman:r1": "Рэй действительно вошёл в серый бокс",
+    "question.missing-champion:roman:r1": "Что произошло в служебном проходе?",
+    "answer.missing-champion:roman:r2": "Посмотрел на настенные часы: 15:43. Я ориентируюсь по ним, когда принимаю инвентарь.",
+    "note.missing-champion:roman:r2": "15:43 по настенным часам, не проверено",
+    "question.missing-champion:roman:r2": "Когда это было?",
+    "answer.missing-champion:roman:r3": "Лицо я не увидел, человек был в тёмной верхней одежде. Рядом я стоял недолго, затем отвлёкся на ведомость.",
+    "note.missing-champion:roman:r3": "Лицо не установлено",
+    "question.missing-champion:roman:r3": "Вы рассмотрели человека?",
+    "answer.missing-champion:roman:r4": "Да, серый, два сетчатых окна сбоку. Зелёный жетон я увидел у ручки. Машину после этого потерял из виду.",
+    "note.missing-champion:roman:r4": "Подтверждение связи Рэя и бокса на снимке",
+    "question.missing-champion:roman:r4": "Бокс был тот же, что на фотографии?",
+    "answer.missing-champion:roman:r5": "На левом манжете была белая полоса. Когда повернулся к двери, она ярко отразила свет. Такие куртки носят многие волонтёры, но не все.",
+    "note.missing-champion:roman:r5": "Белая отражающая полоса на левом манжете",
+    "question.missing-champion:roman:r5": "Что было необычного в одежде?",
+    "answer.missing-champion:roman:r6": "Да, именно слева, у запястья. На снимке её видно гораздо лучше.",
+    "note.missing-champion:roman:r6": "Белая светоотражающая полоса на левом манжете",
+    "question.missing-champion:roman:r6": "На кадре у двери видна та же полоса?",
+    "answer.missing-champion:roman:r7": "Вот почему я сегодня дважды пришёл раньше на перерыв. Да, я смотрел только на настенные часы. Значит, Рэя увели примерно в 15:38.",
+    "note.missing-champion:roman:r7": "Время уточнено: 15:38; критический интервал 15:36–15:38",
+    "question.missing-champion:roman:r7": "Журнал показывает 15:38, а часы у двери спешат на пять минут. Вы могли ошибиться?",
+    "answer.missing-champion:roman:r8": "При повороте послышался скрип. То ли обувь, то ли колесо тележки. Рядом скрипело ещё полвыставки.",
+    "note.missing-champion:roman:r8": "Скрип при движении; источник не установлен",
+    "question.missing-champion:roman:r8": "Вы слышали что-нибудь ещё?",
+    "answer.missing-champion:roman:r9": "Да, примерно так. Не очень низкий и не великан. Точнее я бы на глаз не определил.",
+    "note.missing-champion:roman:r9": "Оценочный интервал роста 170–188 см",
+    "question.missing-champion:roman:r9": "Рост на кадре примерно 170–188 см. Это согласуется с тем, что вы видели?",
+    "answer.missing-champion:roman:r10": "Я не видел разрешения и ошибочно принял происходящее за обычную перевозку. После сообщения о пропаже сверили список: хозяйка вывода не разрешала.",
+    "note.missing-champion:roman:r10": "Разрешённого вывода Рэя не было",
+    "question.missing-champion:roman:r10": "У человека было разрешение забрать Рэя?",
+    "witness.artem.name": "Артём",
+    "witness.artem.surname": "Соколов",
+    "witness.artem.role": "Помощник у ринга",
+    "witness.artem.interviewTitle": "Опрос Артёма",
+    "witness.artem.introduction": "Я помогал у ринга и принёс Рэю воду. Вернулся с миской, а его уже вели в боковой проход. Думал, что это обычная прогулка.",
+    "witness.valentina.name": "Галина",
+    "witness.valentina.surname": "Белова",
+    "witness.valentina.role": "Судья выставки",
+    "witness.valentina.interviewTitle": "Опрос Галины",
+    "witness.valentina.introduction": "Вышла к боковой двери проверить списки финалистов. Услышала два коротких свиста. Рэй повернул голову, будто его позвали.",
+    "witness.elena.name": "Елена",
+    "witness.elena.surname": "Крылова",
+    "witness.elena.role": "Организатор",
+    "witness.elena.interviewTitle": "Опрос Елены",
+    "witness.elena.introduction": "Я складывала номерки у окна регистрации. За стеклянной дверью увидела, как к машине подкатили большую переноску. Тогда ещё не знала, что Рэй пропал.",
+    "witness.roman.name": "Роман",
+    "witness.roman.surname": "Седов",
+    "witness.roman.role": "Дежурный служебного прохода",
+    "witness.roman.interviewTitle": "Опрос Романа",
+    "witness.roman.introduction": "Я принимал выставочный инвентарь у служебного выхода. Видел Рэя с человеком и видел, как его разместили в боксе. Сначала думал, что это согласовано с организаторами.",
+    "person.dmitry.name": "Дмитрий Кузнецов",
+    "person.dmitry.surname": "Кузнецов",
+    "person.dmitry.occupation": "Автомеханик. На слух различает многие неполадки двигателя, но перед ремонтом всегда проводит диагностику.",
+    "person.dmitry.biography": "Живёт с невестой и метисом Бубликом. Восстанавливает старые велосипеды, увлекается китайской историей, смотрит ХК «Маяк». Терпелив с техникой, менее терпелив с её владельцами.",
+    "person.dmitry.details.0": "Рост 178 см",
+    "person.dmitry.details.1": "Размер обуви 42–43",
+    "person.dmitry.details.2": "Крепкое телосложение",
+    "person.dmitry.details.3": "Нет видимых татуировок, короткая борода и усы",
+    "person.dmitry.details.4": "Участник показательного занятия; привёз собаку и инвентарь.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nПосле репетиции помогал у стенда; 15:36–15:38 маршрут не подтверждён.",
+    "person.dmitry.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – одиночный чёрный пластиковый.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nКофе без сахара; ключи от мастерской; часы с тёмным ремешком.",
+    "person.andrey.name": "Андрей Волков",
+    "person.andrey.surname": "Волков",
+    "person.andrey.occupation": "Курьер. Развозит посылки и заранее уточняет у получателей, когда им удобно принять заказ.",
+    "person.andrey.biography": "Холост. В выходные ходит в походы, болеет за «Маяк», дома держит бордер-колли. Вечно обещает себе купить новый рюкзак, но старый пережил уже три новых обещания.",
+    "person.andrey.details.0": "Рост 181 см",
+    "person.andrey.details.1": "Размер обуви 43–44",
+    "person.andrey.details.2": "Подтянутое телосложение",
+    "person.andrey.details.3": "Без бороды и усов, без видимых татуировок",
+    "person.andrey.details.4": "Помощник доставки и участник открытого занятия с собакой.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nДоставка закончилась в 15:32; дальнейший маршрут не установлен.",
+    "person.andrey.inventory": "Поводок – гладкий синий поводок без оплётки.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nЧёрная кепка; ключи от велосипеда; упаковка лакомств.",
+    "person.viktor.name": "Виктор Орлов",
+    "person.viktor.surname": "Орлов",
+    "person.viktor.occupation": "Архитектор. Проектирует здания. Прежде чем закончить планировку, проверяет, как людям будет удобно перемещаться между помещениями.",
+    "person.viktor.biography": "Разведён. Рисует городские пейзажи, читает о китайской истории. Участвует в проектировании собачьих площадок, держит корги.",
+    "person.viktor.details.0": "Рост 182 см",
+    "person.viktor.details.1": "Размер обуви 43–44",
+    "person.viktor.details.2": "Среднее телосложение",
+    "person.viktor.details.3": "Короткая светлая борода и усы, без видимых татуировок",
+    "person.viktor.details.4": "Приглашён на выставку как консультант по планировке; участвовал в демонстрации.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nПосле репетиции осматривал стенды; нет непрерывной записи за критический интервал.",
+    "person.viktor.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – жёлтая прямоугольная бирка.\nБокс – серый складной XL, два сетчатых окна.\n\nЦитрусовый одеколон; тёмный ремешок часов; серебряное кольцо.",
+    "person.sergey.name": "Сергей Морозов",
+    "person.sergey.surname": "Морозов",
+    "person.sergey.occupation": "Реставратор. Перед началом реставрации изучает материал и отмечает повреждения, чтобы сохранить как можно больше подлинных деталей.",
+    "person.sergey.biography": "Женат. Реставрирует мебель, играет в настольные игры, интересуется китайской историей и хоккеем. Усыновил собаку из приюта.",
+    "person.sergey.details.0": "Рост 176 см",
+    "person.sergey.details.1": "Размер обуви 41–42",
+    "person.sergey.details.2": "Среднее телосложение",
+    "person.sergey.details.3": "Короткая каштановая борода и усы, без видимых татуировок",
+    "person.sergey.details.4": "Демонстрировал восстановленные деревянные стойки; помогал на репетиции.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nСтенд был открыт; коллега не наблюдал за ним весь интервал.",
+    "person.sergey.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – жёсткий пластиковый бокс с одной решётчатой дверцей.\n\nКофе с молоком; металлические ключи; кольцо справа.",
+    "person.marina.name": "Марина Власова",
+    "person.marina.surname": "Власова",
+    "person.marina.occupation": "Флорист. Составляет букеты и подбирает растения для оформления залов. Знает, какие цветы дольше простоят без воды.",
+    "person.marina.biography": "Живёт с партнёром. Выращивает орхидеи, читает о китайской истории, болеет за «Маяк». Гордится тем, что её пудель умеет не опрокидывать вазы.",
+    "person.marina.details.0": "Рост 173 см",
+    "person.marina.details.1": "Размер обуви 38–39",
+    "person.marina.details.2": "Стройное телосложение",
+    "person.marina.details.3": "Длинные фиолетовые волосы, без видимых татуировок",
+    "person.marina.details.4": "Оформила подиум и участвовала в знакомстве собак с реквизитом.\n\nФото дня: тёмная куртка с однотонными манжетами.\n\nВ списке участников занятия именно с Рэем; сигнал слышала.\n\n15:36–15:38 не зафиксирована на своём стенде; фотография одежды при входе показывает другой манжет.",
+    "person.marina.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nЦитрусовый крем для рук; пачка лакомств; кольцо.",
+    "person.fatima.name": "Фатима Алиева",
+    "person.fatima.surname": "Алиева",
+    "person.fatima.occupation": "Врач. Принимает пациентов и объясняет им результаты обследований простыми словами.",
+    "person.fatima.biography": "Замужем. Играет на фортепиано, по выходным помогает приюту с организационными делами. Спокойная, говорит коротко и по существу.",
+    "person.fatima.details.0": "Рост 174 см",
+    "person.fatima.details.1": "Размер обуви 38–39",
+    "person.fatima.details.2": "Среднее телосложение",
+    "person.fatima.details.3": "Без видимых татуировок, носит очки для чтения",
+    "person.fatima.details.4": "Дежурила в медицинском пункте для посетителей; привезла инвентарь для приюта.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nНе участвовала в занятии с Рэем; знакомство не подтверждено.\n\nМедпункт находился рядом; в критический интервал никого не принимала. На репетиции с Рэем отсутствовала, знакомство не подтверждено.",
+    "person.fatima.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nЧасы с тёмным ремешком; перстень; цитрусовый крем.",
+    "person.nikita.name": "Никита Белов",
+    "person.nikita.surname": "Белов",
+    "person.nikita.occupation": "Начинающий фотограф. Снимает людей и городские события. После съёмки отбирает кадры и выравнивает цвет.",
+    "person.nikita.biography": "Школьник. Фотографирует птиц, любит хоккей и старые фотоаппараты. На выставке помогает отцу и фотографирует собак. Умеет терпеливо ждать кадр – кроме кадра с бутербродом.",
+    "person.nikita.details.0": "Рост 160 см",
+    "person.nikita.details.1": "Размер обуви 39–40",
+    "person.nikita.details.2": "Худощавое телосложение",
+    "person.nikita.details.3": "Без бороды и усов, без видимых татуировок",
+    "person.nikita.details.4": "Волонтёр с семейной собакой; с разрешения взрослого помогал на репетиции.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\n15:36–15:38 точная позиция не установлена. Существенно ниже оценки роста.",
+    "person.nikita.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nЧёрная кепка; шуршащая пачка печенья; маленький брелок.",
+    "person.samir.name": "Самир Халиль",
+    "person.samir.surname": "Халиль",
+    "person.samir.occupation": "Водитель. Проводит большую часть рабочего дня в дороге. Перед выездом проверяет машину и уточняет маршрут.",
+    "person.samir.biography": "Женат. Участвует в городских забегах, болеет за «Маяк», возит собаку на занятия. Аккуратен с вещами, записывает даже расход омывателя.",
+    "person.samir.details.0": "Рост 184 см",
+    "person.samir.details.1": "Размер обуви 44–45",
+    "person.samir.details.2": "Спортивное телосложение",
+    "person.samir.details.3": "Небольшой старый шрам над правой бровью, короткая борода, без видимых татуировок",
+    "person.samir.details.4": "Привёз участников выставки, утром помогал на репетиции.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nАлиби подтверждает непрерывная официальная видеозапись интервью в главном зале 15:34–15:41; лицо видно, интервьюер подтверждает.",
+    "person.samir.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nКлючи автомобиля; тёмные часы; серебряная печатка; серый фургон.",
+    "person.timur.name": "Тимур Каримов",
+    "person.timur.surname": "Каримов",
+    "person.timur.occupation": "Тренер детской команды. Планирует тренировки и разбирает с подопечными, какие упражнения даются им труднее всего.",
+    "person.timur.biography": "Живёт с партнёршей. Тренирует детей, болеет за ХК «Маяк». Занимается со своей собакой и любит спортивные викторины. Пунктуален на тренировках, дома оставляет чай остывать.",
+    "person.timur.details.0": "Рост 179 см",
+    "person.timur.details.1": "Размер обуви 42–43",
+    "person.timur.details.2": "Подтянутое телосложение",
+    "person.timur.details.3": "Без видимых татуировок, небольшая родинка под левым глазом",
+    "person.timur.details.4": "Привёл собаку на показательную тренировку; официально помогал на утренней репетиции Рэя.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nПосле репетиции отмечен в павильоне до 15:34; критический интервал документально не закрыт.",
+    "person.timur.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nЧёрная кепка; часы с тёмным ремешком; кофе; упаковка лакомств; декоративное кольцо на правой руке; доступ к светлому фургону клуба.",
+    "person.mikhail.name": "Михаил Смирнов",
+    "person.mikhail.surname": "Смирнов",
+    "person.mikhail.occupation": "Инженер. Проверяет расчёты и чертежи, а после испытаний вносит поправки в проект.",
+    "person.mikhail.biography": "Женат. Ухаживает за домашними растениями, любит решать головоломки. Собака у семьи одна, горшков с растениями – по его словам, слишком мало.",
+    "person.mikhail.details.0": "Рост 177 см",
+    "person.mikhail.details.1": "Размер обуви 42–43",
+    "person.mikhail.details.2": "Среднее телосложение",
+    "person.mikhail.details.3": "Без татуировок, прямоугольные очки",
+    "person.mikhail.details.4": "Посетитель стенда оборудования, знакомил Рэя с препятствием на репетиции.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nПосле посещения стенда точное местоположение не зафиксировано.",
+    "person.mikhail.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – одинарный серебристый.\nЖетон – синий прямоугольный жетон с номером.\nБокс – серый складной XL, два сетчатых окна.\n\nКофе; часы с тёмным ремешком; ключи.",
+    "person.alex.name": "Алекс Миллер",
+    "person.alex.surname": "Миллер",
+    "person.alex.occupation": "Программист. Пишет программы и разбирает сообщения об ошибках. Сначала старается воспроизвести сбой сам.",
+    "person.alex.biography": "Холост. Изучает астрономию и смотрит хоккей. Сестра занимается собакой, сам иногда помогает с прогулками. Любит сухой юмор и чёрный кофе.",
+    "person.alex.details.0": "Рост 175 см",
+    "person.alex.details.1": "Размер обуви 41–42",
+    "person.alex.details.2": "Худощавое телосложение",
+    "person.alex.details.3": "Без видимых татуировок, тонкие круглые очки",
+    "person.alex.details.4": "Помогал с экраном расписания; не участвовал в репетиции Рэя.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nНе участвовал в занятии с Рэем; знакомство не подтверждено.\n\nДежурство закончилось в 15:30; подтверждённого алиби на 15:36–15:38 нет.",
+    "person.alex.inventory": "Поводок – чёрный однотонный поводок.\nСвисток – золотистый двухтрубный.\nЖетон – оранжевый адресник.\nБокс – синяя тканевая переноска S.\n\nЧёрная кепка; кофе; шуршащий пакет чипсов.",
+    "person.pavel.name": "Павел Фролов",
+    "person.pavel.surname": "Фролов",
+    "person.pavel.occupation": "Учитель. Готовит уроки и придумывает для учеников задачи с несколькими способами решения.",
+    "person.pavel.biography": "Женат. Ведёт школьный шахматный кружок, увлекается китайской историей. Семейная собака умеет садиться по команде, но признаёт только награду.",
+    "person.pavel.details.0": "Рост 180 см",
+    "person.pavel.details.1": "Размер обуви 43–44",
+    "person.pavel.details.2": "Среднее телосложение",
+    "person.pavel.details.3": "Седина на висках, тонкие усы, без видимых татуировок",
+    "person.pavel.details.4": "Пришёл с учениками; утром участвовал в пробном занятии Рэя.\n\nФото дня: тёмная куртка с обычными трикотажными манжетами.\n\nВ списке участников занятия именно с Рэем; сигнал слышал.\n\nГруппа разошлась по залу; непрерывной проверки маршрута нет.",
+    "person.pavel.inventory": "Поводок – красная тканевая стропа.\nСвисток – пластиковый синий.\nЖетон – белая бумажная карточка.\nБокс – серый складной XL, два сетчатых окна.\n\nСеребряное обручальное кольцо; ключи; тёмная кепка.",
+    "person.denis.name": "Денис Данилов",
+    "person.denis.surname": "Данилов",
+    "person.denis.occupation": "Повар. Готовит блюда на заказ и следит, чтобы все за одним столиком получили горячее одновременно.",
+    "person.denis.biography": "Женат. Печёт хлеб для друзей, коллекционирует рецепты. Любит гулять с собакой рано утром, когда город ещё не шумит.",
+    "person.denis.details.0": "Рост 172 см",
+    "person.denis.details.1": "Размер обуви 41–42",
+    "person.denis.details.2": "Коренастое телосложение",
+    "person.denis.details.3": "Без видимых татуировок, короткая щетина",
+    "person.denis.details.4": "Работал на выездной кухне; привёз собаку в зону участников.\n\nФото дня: куртка без отражающей полосы.\n\nНе участвовал в занятии с Рэем; знакомство не подтверждено.\n\nКухня работала посменно; в нужные минуты мог отойти.",
+    "person.denis.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – одинарный пластиковый.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – чёрный складной бокс с одним сетчатым окном.\n\nКофе, запах цитрусовой выпечки, шуршащий пакет; кольцо.",
+    "person.anna.name": "Анна Лебедева",
+    "person.anna.surname": "Лебедева",
+    "person.anna.occupation": "Переводчик. Переводит тексты и сверяет спорные выражения с оригиналом. Особенно тщательно подбирает слова для диалогов.",
+    "person.anna.biography": "Замужем. Переводит детские книги, интересуется китайской историей. Любит долгие прогулки и тихие книжные магазины.",
+    "person.anna.details.0": "Рост 162 см",
+    "person.anna.details.1": "Размер обуви 37–38",
+    "person.anna.details.2": "Стройное телосложение",
+    "person.anna.details.3": "Без видимых татуировок, небольшие серьги",
+    "person.anna.details.4": "Сопровождала иностранного гостя, утром переводила инструкции участникам занятия с Рэем.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышала.\n\nВ 15:36–15:38 находилась в павильоне, точный маршрут не подтверждён.",
+    "person.anna.inventory": "Поводок – бежевый поводок с кожаной ручкой.\nСвисток – не представлен на фото инвентаря.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – бежевый жёсткий бокс.\n\nСеребряное кольцо; цитрусовые духи; жёлтый дождевик.",
+    "person.zoya.name": "Зоя Зимина",
+    "person.zoya.surname": "Зимина",
+    "person.zoya.occupation": "Библиотекарь. Ведёт каталог и помогает читателям найти книгу, даже если они помнят только сюжет.",
+    "person.zoya.biography": "Вдова. Проводит литературные встречи, гуляет с пожилым терьером, любит кофе с корицей. Считает, что собаки лучше многих читателей соблюдают тишину.",
+    "person.zoya.details.0": "Рост 157 см",
+    "person.zoya.details.1": "Размер обуви 36–37",
+    "person.zoya.details.2": "Среднее телосложение",
+    "person.zoya.details.3": "Седые короткие волосы, без видимых татуировок",
+    "person.zoya.details.4": "Посетительница; участвовала в благотворительном сборе для приюта.\n\nФото дня: бежевое пальто с гладкими манжетами.\n\nНе участвовала в занятии с Рэем; знакомство не подтверждено.\n\nПосле посещения стенда пошла к выходу; точные минуты не зафиксированы.",
+    "person.zoya.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – одинарный деревянный.\nЖетон – красная бирка с номером.\nБокс – маленькая плетёная переноска для терьера.\n\nЖёлтый дождевик; кофе; небольшая связка ключей.",
+    "person.lina.name": "Лина Миронова",
+    "person.lina.surname": "Миронова",
+    "person.lina.occupation": "Дизайнер. Обсуждает с заказчиками будущий проект и готовит несколько вариантов оформления.",
+    "person.lina.biography": "Не замужем. Шьёт одежду для кукол, интересуется китайской историей. Придумывает костюмы для городских мероприятий.",
+    "person.lina.details.0": "Рост 171 см",
+    "person.lina.details.1": "Размер обуви 38–39",
+    "person.lina.details.2": "Худощавое телосложение",
+    "person.lina.details.3": "Без видимых татуировок, небольшое кольцо в ухе",
+    "person.lina.details.4": "Продавала выставочные аксессуары, участвовала в репетиции с Рэем.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышала.\n\nСтенд передан напарнице в 15:33; дальше точная позиция не установлена.",
+    "person.lina.inventory": "Поводок – однотонный фиолетовый поводок.\nСвисток – золотистый двухтрубный.\nЖетон – жёлтая бирка выставки.\nБокс – фиолетовый мягкий бокс M.\n\nЦитрусовый аромат; упаковка собачьего печенья; часы.",
+    "person.oleg.name": "Олег Зайцев",
+    "person.oleg.surname": "Зайцев",
+    "person.oleg.occupation": "Электрик. Прокладывает кабель, устанавливает светильники и проверяет состояние проводки.",
+    "person.oleg.biography": "Женат. Мастерит деревянные модели, увлекается китайской историей, смотрит «Маяк». Охотно чинит вещи знакомых, но свои оставляет на потом.",
+    "person.oleg.details.0": "Рост 195 см",
+    "person.oleg.details.1": "Размер обуви 44–45",
+    "person.oleg.details.2": "Крепкое телосложение",
+    "person.oleg.details.3": "Без видимых татуировок, короткие усы",
+    "person.oleg.details.4": "Отвечал за электричество выставочного оборудования; не был на репетиции с Рэем.\n\nФото дня: рабочая куртка с полосой на груди, не на манжете.\n\nНе участвовал в занятии с Рэем; знакомство не подтверждено.\n\nРаботы на стендах завершил до 15:30; в интервале маршрут не подтверждён.",
+    "person.oleg.inventory": "Поводок – чёрная стропа с красной строчкой.\nСвисток – золотистый двухтрубный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nСвязка ключей; чёрная кепка; часы; кольцо.",
+    "person.irina.name": "Ирина Петрова",
+    "person.irina.surname": "Петрова",
+    "person.irina.occupation": "Бухгалтер. Сверяет платежи с документами и готовит отчётность. Замечает даже небольшие расхождения в суммах.",
+    "person.irina.biography": "Разведена. Играет в любительском оркестре, увлекается китайской историей. Любит расписания и не любит, когда их называют примерными.",
+    "person.irina.details.0": "Рост 176 см",
+    "person.irina.details.1": "Размер обуви 39–40",
+    "person.irina.details.2": "Среднее телосложение",
+    "person.irina.details.3": "На правом предплечье маленькая татуировка музыкальной ноты",
+    "person.irina.details.4": "Помогала с отчётностью выставки; привезла собаку и участвовала в репетиции.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nВ списке участников занятия именно с Рэем; сигнал слышала.\n\nВременно покидала стол регистрации; точный маршрут неизвестен.",
+    "person.irina.inventory": "Поводок – однотонный зелёный поводок.\nСвисток – пластиковый спортивный.\nЖетон – круглый зелёный с белой лапой, «Лапа».\nБокс – серый складной XL, два сетчатых окна.\n\nКольцо на правой руке как украшение; кофе; часы.",
+    "person.maya.name": "Майя Новикова",
+    "person.maya.surname": "Новикова",
+    "person.maya.occupation": "Художник. Работает над картинами по собственным эскизам. Перед началом работы пробует сочетания красок на бумаге.",
+    "person.maya.biography": "Не замужем. Иллюстрирует сказки и читает о китайской истории. Рисует собак по фотографиям, но жалуется, что живые модели постоянно требуют оплату печеньем.",
+    "person.maya.details.0": "Рост 164 см",
+    "person.maya.details.1": "Размер обуви 37–38",
+    "person.maya.details.2": "Стройное телосложение",
+    "person.maya.details.3": "Без видимых татуировок, носит круглые серьги",
+    "person.maya.details.4": "Рисовала портреты питомцев; не участвовала в закрытой репетиции.\n\nНа фото дня – белая отражающая полоса на левом манжете.\n\nНе участвовала в занятии с Рэем; знакомство не подтверждено.\n\nРисовала на стенде до 15:33; далее перерыв.",
+    "person.maya.inventory": "Поводок – синий с двумя белыми вплетёнными нитями.\nСвисток – не представлен на фото инвентаря.\nЖетон – бирка в форме жёлтой звезды.\nБокс – корзина с текстильной крышкой.\n\nЖёлтый дождевик; цитрусовый аромат; упаковка печенья.",
+    "person.gregor.name": "Грегор Вайс",
+    "person.gregor.surname": "Вайс",
+    "person.gregor.occupation": "Столяр. Подбирает древесину, делает заготовки по чертежам и вручную подгоняет детали.",
+    "person.gregor.biography": "Разведён. Бывший моряк. Собирает старые открытки, любит столярное дело и прогулки с собакой. Хорошо знает морские узлы, но не спортивные правила.",
+    "person.gregor.details.0": "Рост 196 см",
+    "person.gregor.details.1": "Размер обуви 45–46",
+    "person.gregor.details.2": "Мощное телосложение",
+    "person.gregor.details.3": "Длинные седые волосы, борода и усы, без видимых татуировок",
+    "person.gregor.details.4": "Собирал декорации ринга; наблюдал за репетицией со стороны, Рэем не занимался.\n\nФото дня: тёмное шерстяное пальто без полосы.\n\nНе участвовал в занятии с Рэем; знакомство не подтверждено.\n\nПосле демонтажа стенда точное местоположение в критический интервал не зафиксировано.",
+    "person.gregor.inventory": "Поводок – коричневый кожаный поводок.\nСвисток – золотистый двухтрубный.\nЖетон – кожаная прямоугольная бирка.\nБокс – серый складной XL, два сетчатых окна.\n\nТяжёлые ключи; перстень; серый фургон; скрипящая обувь.",
+    "evidence.dog-show-ring.title": "Кадр у ринга",
+    "evidence.dog-show-ring.description": "Кадр с камеры у ринга. Рэй в привычной шлейке; человек снят со спины. Поводок пересекает светлый участок изображения; рядом нанесена калиброванная шкала высоты.",
+    "evidence.dog-show-ring.microscope": "На снимке нет образца волокон. Дополнительное увеличение показывает пиксели, определить состав материала нельзя.",
+    "evidence.dog-show-ring.internet": "Синие поводки с белым плетением встречаются у многих продавцов. По цвету и рисунку нельзя определить владельца.",
+    "evidence.dog-show-ring.ruler": "По калибровке стойки рост оценивается примерно в 170–188 см. Учитываем перспективу, позу, обувь и погрешность.",
+    "evidence.dog-show-ring.u1a.title": "Белая оплётка",
+    "evidence.dog-show-ring.u1a.description": "На синей основе видны две вплетённые белые нити. Это не печатные полоски.",
+    "evidence.dog-show-ring.u1b.title": "Рост 170–188 см",
+    "evidence.dog-show-ring.u1b.previewTitle": "Шкала на стойке",
+    "evidence.dog-show-ring.u1b.preview": "В плоскости человека видна шкала высоты.",
+    "evidence.dog-show-door.title": "Кадр у боковой двери",
+    "evidence.dog-show-door.description": "Камера служебной двери. В руке человека заметен золотистый предмет, а на левом манжете – светлая полоса.",
+    "evidence.dog-show-door.microscope": "По цифровому изображению невозможно установить сплав металла или состав отражающей ткани.",
+    "evidence.dog-show-door.internet": "По общему виду предмет определить нельзя. Сначала рассмотрите его форму.",
+    "evidence.dog-show-door.ruler": "В кадре нет масштабной метки в плоскости свистка и рукава. Размер предмета точно не измерить.",
+    "evidence.dog-show-door.u2b.title": "Тренировочный свисток",
+    "evidence.dog-show-door.u2b.description": "В локальном каталоге есть двухтрубные тренировочные свистки такой формы. По правилам «Лапы и хвосты» судьи используют настольный колокольчик, а не свисток. Материал по фото не установлен.",
+    "evidence.dog-show-door.u2b.previewTitle": "Две золотистые трубки",
+    "evidence.dog-show-door.u2b.preview": "Две короткие параллельные трубки золотистого цвета.",
+    "evidence.dog-show-door.u2c.title": "Левый манжет",
+    "evidence.dog-show-door.u2c.description": "На левом манжете белая полоса ярко отражает свет.",
+    "evidence.dog-show-loading.title": "Бокс у автомобиля",
+    "evidence.dog-show-loading.description": "Кадр внешней камеры. Рядом с автомобилем – серый большой бокс на тележке; у ручки качается зелёный жетон.",
+    "evidence.dog-show-loading.microscope": "Внутри видна сетка, однако образцов шерсти или ткани нет. Определить породу или индивидуальную принадлежность невозможно.",
+    "evidence.dog-show-loading.internet": "В каталоге много похожих боксов. Для поиска нужен отличительный знак.",
+    "evidence.dog-show-loading.ruler": "Масштаба нет. По конструкции бокс выглядит большим, но точную длину и ширину по перспективному кадру не получить.",
+    "evidence.dog-show-loading.u3a.title": "Складной бокс",
+    "evidence.dog-show-loading.u3a.description": "Видны две сетчатые вставки и складные элементы рамы.",
+    "evidence.dog-show-loading.u3b.title": "Жетон клуба «Лапа»",
+    "evidence.dog-show-loading.u3b.description": "В каталоге клуба проката «Лапа» найден такой же жетон. Он съёмный, встречается на арендованных и личных боксах. Выставочным пропуском он не является.",
+    "evidence.dog-show-loading.u3b.previewTitle": "Зелёный жетон",
+    "evidence.dog-show-loading.u3b.preview": "На ручке отдельный зелёный круг с белой лапой, крепится кольцом.",
+    "evidence.dog-show-time-log.title": "Журнал служебного выхода",
+    "evidence.dog-show-time-log.description": "Распечатка отчёта контроллера и приложенный кадр настенной панели. В одной строке отчёта сопоставлены два времени.",
+    "evidence.dog-show-time-log.microscope": "Распечатка цифрового журнала. По бумаге нельзя определить, кто находился в проходе. Данные уже читаемы при обычном увеличении.",
+    "evidence.dog-show-time-log.internet": "Расписание сообщает о награждении в 15:50, но не подтверждает время конкретного выхода. Для этого используется журнал.",
+    "evidence.dog-show-time-log.ruler": "Размер шрифта и листа не влияет на время события. Измерять здесь нечего.",
+    "evidence.dog-show-time-log.u4a.title": "Панель спешит на 5 минут",
+    "evidence.dog-show-time-log.u4a.description": "Одна и та же отметка D-118 имеет серверное время 15:38 и показание панели 15:43. Панель спешит на пять минут. Камеры ринга и двери сверены с сервером. Критический интервал – 15:36–15:38."
+  },
+  "en": {
+    "title": "Where Is the Champion?",
+    "difficulty": "Medium",
+    "description": "The champion vanished just before the awards. Who took Ray?",
+    "briefing": "Ten minutes before the final awards, Ray the golden retriever disappeared from the show. His show collar was left by the ring. There were no signs of a struggle. Witnesses say he calmly followed someone into the service passage. His owner had given no one permission to take him out.\n\nThe organisers handed over camera images and the service exit log. Examine the evidence, follow up with witnesses and compare their accounts with the participants’ files. Ray is a very good boy. Someone else, however, behaved very badly.",
+    "when": "13 Sep 2026, 15:40",
+    "where": "Paws and Tails",
+    "setting.0": "Paws and Tails pavilion at the city exhibition centre. Sunday, 13 September 2026.",
+    "wrongExplanation": "Take another look. The person you chose may match several clues, but the evidence doesn't support the whole theory.",
+    "explanation": "Case solved! Ray was found and reunited with his owner. The awards went ahead after all. The champion got his well-earned trophy and two extra portions of treats for his unexpected adventure.\n\nTimur's leash, whistle, tag, grey crate and clothing matched the evidence. His height fits the camera estimate. He attended Ray’s rehearsal and knew the familiar cue. Once the exit time was corrected, no verified alibi ruled him out. Samir matched the other clues but was on camera giving an interview in the main hall at the time.\n\nAfter the accusation, police checked the theory, found Ray at the club and obtained Timur’s confession. He wanted to disrupt the awards after a dispute with Ray’s owner. The dog came home unharmed. The files pointed to the right suspect and the investigation confirmed it.\n\nThe coffee and yellow raincoat belonged to other visitors. The citrus smell came from cleaning, the jingle and squeak from equipment. A cap, watch, ring, light vehicle or packet of treats cannot identify a person. The ring needn't be a wedding band. The interviews clear up the time, printed stripes and judge's whistle.",
+    "facts.braided-leash.label": "Blue leash with white braiding",
+    "facts.double-whistle.label": "Gold-coloured double whistle",
+    "facts.green-paw-tag.label": "Green tag with a white paw",
+    "facts.gray-xl-crate.label": "Grey folding XL crate",
+    "facts.left-reflective-cuff.label": "White stripe on left cuff",
+    "facts.height-compatible.label": "Height 170–188 cm",
+    "facts.ray-rehearsal.label": "Practice session with Ray",
+    "facts.time-compatible.label": "No verified alibi for 15:36–15:38",
+    "answer.missing-champion:artem:a1": "Ray was walking calmly toward the side passage. Someone was holding a blue leash with light stripes. I remember thinking, some get a walk and some get to wash the bowls again.",
+    "note.missing-champion:artem:a1": "Blue leash with a light pattern",
+    "question.missing-champion:artem:a1": "What did you see?",
+    "answer.missing-champion:artem:a2": "By the water table, off to the side of the ring. The person was walking away from me. I didn't see their face.",
+    "question.missing-champion:artem:a2": "Where were you?",
+    "answer.missing-champion:artem:a3": "He didn't bark or resist. I heard a command just before he got up and walked beside them.",
+    "note.missing-champion:artem:a3": "Ray went willingly. He may have known the person",
+    "question.missing-champion:artem:a3": "How did Ray behave?",
+    "answer.missing-champion:artem:a4": "Blue, with two white stripes. They looked printed on the strap. I only saw it for a few seconds.",
+    "note.missing-champion:artem:a4": "Artyom thinks the white stripes were printed",
+    "question.missing-champion:artem:a4": "What did the leash look like?",
+    "answer.missing-champion:artem:a5": "I'm about 178 cm. They were about my height, maybe a little taller or shorter. I couldn't be more precise.",
+    "note.missing-champion:artem:a5": "About Artyom's height",
+    "question.missing-champion:artem:a5": "Can you estimate the person's height?",
+    "answer.missing-champion:artem:a6": "Dark outerwear. A black cap, I think. Mostly I could see their back and shoulders.",
+    "note.missing-champion:artem:a6": "Possibly a black cap",
+    "question.missing-champion:artem:a6": "What do you remember about their clothes?",
+    "answer.missing-champion:artem:a7": "Someone said, “Home, Ray.” That's how they called him into the crate at the morning rehearsal. I heard the words but didn't recognise the voice.",
+    "note.missing-champion:artem:a7": "Familiar cue “Home, Ray”",
+    "question.missing-champion:artem:a7": "What did you hear before Ray left?",
+    "answer.missing-champion:artem:a8": "People at the closed rehearsal this morning heard it. Elena has the list. But Ray might have followed someone else too. He's a friendly guy.",
+    "note.missing-champion:artem:a8": "Rehearsal participants knew the cue. It doesn't establish anyone's occupation",
+    "question.missing-champion:artem:a8": "Who knew that cue?",
+    "answer.missing-champion:artem:a9": "Of course. From a distance it looked like two stripes. You can see it better enlarged. Two white strands are woven into the blue base. I didn't get a good look at the time.",
+    "note.missing-champion:artem:a9": "Correction – a blue leash with white braiding",
+    "question.missing-champion:artem:a9": "The image shows woven strands instead of print. Could you have been mistaken?",
+    "answer.missing-champion:artem:a10": "A little packet rustled in their hand. Could have been treats or lunch. Ray watches lunch just as closely as he watches the judge.",
+    "note.missing-champion:artem:a10": "Rustling packet of unknown contents",
+    "question.missing-champion:artem:a10": "Were they carrying anything else?",
+    "answer.missing-champion:valentina:g1": "The person was standing next to Ray. Something metallic flashed in their hand. Then they walked on.",
+    "note.missing-champion:valentina:g1": "Metallic object in hand",
+    "question.missing-champion:valentina:g1": "What did you notice at the door?",
+    "answer.missing-champion:valentina:g2": "Two short whistles, one after the other. Something metal jingled too. Ray turned his head at the whistle.",
+    "note.missing-champion:valentina:g2": "Two whistles and a metallic jingle",
+    "question.missing-champion:valentina:g2": "What did you hear?",
+    "answer.missing-champion:valentina:g3": "I saw a visitor with a cup of coffee. Someone in a yellow raincoat was waiting by a stand nearby. I don't know which of them went to the door afterwards.",
+    "note.missing-champion:valentina:g3": "Other visitors had coffee and a yellow raincoat",
+    "question.missing-champion:valentina:g3": "What was happening before that?",
+    "answer.missing-champion:valentina:g4": "It looked like a whistle. Gold in colour, like two short tubes side by side. I assumed it was a judge's whistle.",
+    "note.missing-champion:valentina:g4": "Gold-coloured object with two tubes, possibly a judge's whistle",
+    "question.missing-champion:valentina:g4": "What was the object?",
+    "answer.missing-champion:valentina:g5": "A dog trainer I knew had a similar one at shows years ago. I put the two together. Force of habit, perhaps.",
+    "note.missing-champion:valentina:g5": "Use by a judge is unconfirmed",
+    "question.missing-champion:valentina:g5": "Why did you think it was a judge's whistle?",
+    "answer.missing-champion:valentina:g6": "Right, we're using a bell today. I was wrong about the purpose. But I remember those two tubes very well. They caught the light right by the door.",
+    "note.missing-champion:valentina:g6": "Gold-coloured double whistle. It doesn't identify a judge",
+    "question.missing-champion:valentina:g6": "The rules say judges here use a bell. Was it an ordinary training whistle?",
+    "answer.missing-champion:valentina:g7": "It sounded like a bunch of keys. Or a metal latch. They kept moving equipment around nearby. I didn't see where the sound came from.",
+    "note.missing-champion:valentina:g7": "Metallic jingle of unknown origin",
+    "question.missing-champion:valentina:g7": "What could have jingled?",
+    "answer.missing-champion:valentina:g8": "There was a citrus smell in the corridor. Maybe someone's perfume, or they'd washed the floor. My nose still works better than the timetable.",
+    "note.missing-champion:valentina:g8": "Citrus smell in the corridor",
+    "question.missing-champion:valentina:g8": "Did you notice any smells or other details?",
+    "answer.missing-champion:valentina:g9": "No. I had the list in my hands, and they'd already turned sideways to the passage. I won't make things up.",
+    "question.missing-champion:valentina:g9": "Did you see the person's face?",
+    "answer.missing-champion:elena:e1": "Someone wheeled a large grey dog crate up to a vehicle. A green tag swung from its handle. I saw it from the side through the glass.",
+    "note.missing-champion:elena:e1": "Grey crate and green tag",
+    "question.missing-champion:elena:e1": "What was happening by the window?",
+    "answer.missing-champion:elena:e2": "Ray's owner arrived at 15:40. The awards were due at 15:50, but he wasn't by the ring. We checked the walking list. No one had permission to take him out.",
+    "note.missing-champion:elena:e2": "Reported missing at 15:40. Awards at 15:50",
+    "question.missing-champion:elena:e2": "When did you learn Ray was missing?",
+    "answer.missing-champion:elena:e3": "He took part in a private practice session with several participants this morning. His owner showed them his usual cue and gave them time to get to know him.",
+    "note.missing-champion:elena:e3": "Morning rehearsal with Ray",
+    "question.missing-champion:elena:e3": "What do you know about Ray's preparations?",
+    "answer.missing-champion:elena:e4": "A white dog paw on a green disc. It was attached with a metal ring. Our show tags are yellow rectangles.",
+    "note.missing-champion:elena:e4": "Green disc with a white paw, different from show tags",
+    "question.missing-champion:elena:e4": "What was on the tag?",
+    "answer.missing-champion:elena:e5": "Large and grey, with two rectangular mesh windows. They wheeled it on a trolley. A dog that size couldn't squeeze into a cat carrier even out of politeness.",
+    "note.missing-champion:elena:e5": "Large grey crate with two mesh windows",
+    "question.missing-champion:elena:e5": "What did the crate look like?",
+    "answer.missing-champion:elena:e6": "No. It's a detachable equipment tag. Renters get one, and so do owners of personal crates in the club programme. It's neither a pass nor proof of permission to take Ray.",
+    "note.missing-champion:elena:e6": "Lapa rental tag confers no permission to take a dog out",
+    "question.missing-champion:elena:e6": "We found that tag in the Lapa rental club catalogue. Does it authorise someone to take a dog out?",
+    "answer.missing-champion:elena:e7": "Yes, it's already in the participants' files. To be clear, an entry means the person actually took part in the session with Ray. Simply attending the show doesn't count.",
+    "note.missing-champion:elena:e7": "Check the files for confirmed contact with Ray",
+    "question.missing-champion:elena:e7": "Can we get the list of people who worked with Ray?",
+    "answer.missing-champion:elena:e8": "A large light-coloured vehicle, maybe a silver van. I couldn't read the plate. The glass may have distorted the colour.",
+    "note.missing-champion:elena:e8": "Possibly a silver van",
+    "question.missing-champion:elena:e8": "Do you remember the vehicle?",
+    "answer.missing-champion:elena:e9": "When they steadied the crate, I noticed a dark strap on their right wrist and a ring on that hand. I couldn't see which finger.",
+    "note.missing-champion:elena:e9": "Dark strap and ring on the right hand, finger unknown",
+    "question.missing-champion:elena:e9": "Did you see the person's hands?",
+    "answer.missing-champion:elena:e10": "His owner removed his show collar before the awards to protect his coat. He kept his usual harness on. I saw her do it.",
+    "note.missing-champion:elena:e10": "Owner removed the collar. Ray wore his harness",
+    "question.missing-champion:elena:e10": "Why was Ray's collar left by the ring?",
+    "answer.missing-champion:roman:r1": "I saw Ray beside someone. They walked up to a grey crate, he went in and then they wheeled it to a vehicle. I thought it had been arranged.",
+    "note.missing-champion:roman:r1": "Ray did enter a grey crate",
+    "question.missing-champion:roman:r1": "What happened in the service passage?",
+    "answer.missing-champion:roman:r2": "I looked at the wall clock. It was 15:43. I use it when I check equipment in.",
+    "note.missing-champion:roman:r2": "15:43 by the wall clock, unverified",
+    "question.missing-champion:roman:r2": "What time was that?",
+    "answer.missing-champion:roman:r3": "I didn't see their face. They wore dark outerwear. I was only near them briefly before the inventory sheet distracted me.",
+    "note.missing-champion:roman:r3": "Face unidentified",
+    "question.missing-champion:roman:r3": "Did you get a good look at the person?",
+    "answer.missing-champion:roman:r4": "Yes, grey with two mesh windows on the side. I saw the green tag by the handle. I lost sight of the vehicle after that.",
+    "note.missing-champion:roman:r4": "Ray linked to the crate in the image",
+    "question.missing-champion:roman:r4": "Was it the crate in this photo?",
+    "answer.missing-champion:roman:r5": "There was a white stripe on the left cuff. It reflected light brightly as the person turned toward the door. Many volunteers wear those jackets, but not all of them.",
+    "note.missing-champion:roman:r5": "White reflective stripe on the left cuff",
+    "question.missing-champion:roman:r5": "Was there anything unusual about the clothing?",
+    "answer.missing-champion:roman:r6": "Yes, on the left, right by the wrist. It's much clearer in the picture.",
+    "note.missing-champion:roman:r6": "White reflective stripe confirmed on the left cuff",
+    "question.missing-champion:roman:r6": "Is that the same stripe in the image by the door?",
+    "answer.missing-champion:roman:r7": "That explains why I went on break early twice today. Yes, I only checked the wall clock. So Ray was taken out at about 15:38.",
+    "note.missing-champion:roman:r7": "Corrected time 15:38. Critical interval 15:36–15:38",
+    "question.missing-champion:roman:r7": "The log says 15:38 and the clock by the door is five minutes fast. Could you be mistaken?",
+    "answer.missing-champion:roman:r8": "There was a squeak while turning. A shoe or a trolley wheel, perhaps. Half the show was squeaking too.",
+    "note.missing-champion:roman:r8": "Squeak in motion, source unknown",
+    "question.missing-champion:roman:r8": "Did you hear anything else?",
+    "answer.missing-champion:roman:r9": "Yes, roughly. Neither very short nor a giant. I couldn't judge any more accurately by eye.",
+    "note.missing-champion:roman:r9": "Estimated height range 170–188 cm",
+    "question.missing-champion:roman:r9": "The image suggests a height of about 170–188 cm. Does that fit what you saw?",
+    "answer.missing-champion:roman:r10": "I saw no permission and mistook it for a routine transfer. After he was reported missing, we checked the list. His owner hadn't authorised anyone to take him out.",
+    "note.missing-champion:roman:r10": "No permission to take Ray out",
+    "question.missing-champion:roman:r10": "Did they have permission to take Ray?",
+    "witness.artem.name": "Artyom",
+    "witness.artem.surname": "Sokolov",
+    "witness.artem.role": "Ring assistant",
+    "witness.artem.interviewTitle": "Interview with Artyom",
+    "witness.artem.introduction": "I was helping by the ring and brought Ray some water. When I came back with the bowl, someone was already leading him into the side passage. I thought it was a normal walk.",
+    "witness.valentina.name": "Galina",
+    "witness.valentina.surname": "Belova",
+    "witness.valentina.role": "Show judge",
+    "witness.valentina.interviewTitle": "Interview with Galina",
+    "witness.valentina.introduction": "I went to the side door to check the list of finalists. I heard two short whistles. Ray turned his head as if someone had called him.",
+    "witness.elena.name": "Elena",
+    "witness.elena.surname": "Krylova",
+    "witness.elena.role": "Organiser",
+    "witness.elena.interviewTitle": "Interview with Elena",
+    "witness.elena.introduction": "I was sorting number cards at the registration window. Through the glass door I saw a large carrier being wheeled up to a vehicle. I didn't know Ray was missing yet.",
+    "witness.roman.name": "Roman",
+    "witness.roman.surname": "Sedov",
+    "witness.roman.role": "Service passage attendant",
+    "witness.roman.interviewTitle": "Interview with Roman",
+    "witness.roman.introduction": "I was checking equipment in by the service exit. I saw Ray with someone and saw him go into a crate. At first I thought the organisers had approved it.",
+    "person.dmitry.name": "Dmitry Kuznetsov",
+    "person.dmitry.surname": "Kuznetsov",
+    "person.dmitry.occupation": "Mechanic. He can recognise many engine faults by ear and always runs diagnostics before a repair.",
+    "person.dmitry.biography": "Lives with his fiancée and their mixed-breed dog Bublik. Restores old bicycles, enjoys Chinese history and follows Mayak HC. Patient with machines, less so with their owners.",
+    "person.dmitry.details.0": "Height 178 cm",
+    "person.dmitry.details.1": "Shoe size 42–43",
+    "person.dmitry.details.2": "Solid build",
+    "person.dmitry.details.3": "No visible tattoos, short beard and moustache",
+    "person.dmitry.details.4": "Took part in a demonstration session and brought a dog and equipment.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nHelped at a stand after rehearsal. His route from 15:36 to 15:38 is unverified.",
+    "person.dmitry.inventory": "Leash – blue with two woven white strands.\nSingle black plastic whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nUnsweetened coffee, workshop keys and a watch with a dark strap.",
+    "person.andrey.name": "Andrey Volkov",
+    "person.andrey.surname": "Volkov",
+    "person.andrey.occupation": "Courier. He delivers parcels and calls ahead to agree on a convenient time.",
+    "person.andrey.biography": "Single. Hikes at weekends, supports Mayak and has a border collie. Keeps promising himself a new backpack, but his old one has outlasted three new promises.",
+    "person.andrey.details.0": "Height 181 cm",
+    "person.andrey.details.1": "Shoe size 43–44",
+    "person.andrey.details.2": "Fit build",
+    "person.andrey.details.3": "No beard, moustache or visible tattoos",
+    "person.andrey.details.4": "Helped with deliveries and joined an open session with a dog.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nFinished a delivery at 15:32. Subsequent route unknown.",
+    "person.andrey.inventory": "Leash – smooth blue leash without braiding.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nBlack cap, bicycle keys and a packet of treats.",
+    "person.viktor.name": "Viktor Orlov",
+    "person.viktor.surname": "Orlov",
+    "person.viktor.occupation": "Architect. He designs buildings and checks how people will move between rooms before finalising a layout.",
+    "person.viktor.biography": "Divorced. Draws cityscapes and reads about Chinese history. Helps design dog parks and has a corgi.",
+    "person.viktor.details.0": "Height 182 cm",
+    "person.viktor.details.1": "Shoe size 43–44",
+    "person.viktor.details.2": "Medium build",
+    "person.viktor.details.3": "Short blond beard and moustache, no visible tattoos",
+    "person.viktor.details.4": "Invited as a layout consultant and took part in the demonstration.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nVisited stands after rehearsal. No continuous record of the critical interval.",
+    "person.viktor.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nYellow rectangular tag.\nGrey folding XL crate with two mesh windows.\n\nCitrus cologne, dark watch strap and a silver ring.",
+    "person.sergey.name": "Sergey Morozov",
+    "person.sergey.surname": "Morozov",
+    "person.sergey.occupation": "Restorer. He examines materials and records damage before restoration to preserve as much of the original work as possible.",
+    "person.sergey.biography": "Married. Restores furniture, plays board games and likes Chinese history and hockey. Adopted a shelter dog.",
+    "person.sergey.details.0": "Height 176 cm",
+    "person.sergey.details.1": "Shoe size 41–42",
+    "person.sergey.details.2": "Medium build",
+    "person.sergey.details.3": "Short brown beard and moustache, no visible tattoos",
+    "person.sergey.details.4": "Demonstrated restored wooden stands and helped at rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nHis stand was open. A colleague did not watch him throughout the interval.",
+    "person.sergey.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nRigid plastic crate with one barred door.\n\nCoffee with milk, metal keys and a ring on his right hand.",
+    "person.marina.name": "Marina Vlasova",
+    "person.marina.surname": "Vlasova",
+    "person.marina.occupation": "Florist. She arranges bouquets and selects plants for venues. She knows which flowers last longest out of water.",
+    "person.marina.biography": "Lives with her partner. Grows orchids, reads about Chinese history and supports Mayak. Proud that her poodle knows how to avoid knocking over vases.",
+    "person.marina.details.0": "Height 173 cm",
+    "person.marina.details.1": "Shoe size 38–39",
+    "person.marina.details.2": "Slim build",
+    "person.marina.details.3": "Long purple hair, no visible tattoos",
+    "person.marina.details.4": "Decorated the podium and helped introduce dogs to the props.\n\nPhoto shows a dark jacket with plain cuffs.\n\nListed for the session with Ray and heard the cue.\n\nNot recorded at her stand from 15:36 to 15:38. The photo taken on entry shows a different cuff.",
+    "person.marina.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nCitrus hand cream, a packet of treats and a ring.",
+    "person.fatima.name": "Fatima Alieva",
+    "person.fatima.surname": "Alieva",
+    "person.fatima.occupation": "Doctor. She sees patients and explains their test results in plain language.",
+    "person.fatima.biography": "Married. Plays the piano and helps with administration at a shelter on weekends. Calm and straight to the point.",
+    "person.fatima.details.0": "Height 174 cm",
+    "person.fatima.details.1": "Shoe size 38–39",
+    "person.fatima.details.2": "Medium build",
+    "person.fatima.details.3": "No visible tattoos, uses reading glasses",
+    "person.fatima.details.4": "On duty at the visitors’ medical station. Brought equipment for the shelter.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nDid not attend the session with Ray. No confirmed contact.\n\nThe station was close by. She saw no patients during the critical interval. Absent from Ray’s rehearsal, no confirmed acquaintance.",
+    "person.fatima.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nWatch with a dark strap, a dress ring and citrus cream.",
+    "person.nikita.name": "Nikita Belov",
+    "person.nikita.surname": "Belov",
+    "person.nikita.occupation": "Aspiring photographer. He photographs people and local events, then selects the best shots and adjusts the colours.",
+    "person.nikita.biography": "School student. Photographs birds and loves hockey and vintage cameras. Helps his father at the show and takes pictures of dogs. Can wait patiently for a shot, unless it involves a sandwich.",
+    "person.nikita.details.0": "Height 160 cm",
+    "person.nikita.details.1": "Shoe size 39–40",
+    "person.nikita.details.2": "Slender build",
+    "person.nikita.details.3": "No beard, moustache or visible tattoos",
+    "person.nikita.details.4": "Volunteered with the family dog and helped at rehearsal with adult permission.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nExact position from 15:36 to 15:38 unknown. Considerably shorter than the estimate.",
+    "person.nikita.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nBlack cap, crinkly packet of biscuits and a small key fob.",
+    "person.samir.name": "Samir Khalil",
+    "person.samir.surname": "Khalil",
+    "person.samir.occupation": "Driver. He spends most of his working day on the road, checking the vehicle and route before setting off.",
+    "person.samir.biography": "Married. Runs in city races, supports Mayak and takes his dog to classes. Looks after his belongings and even logs windscreen washer fluid use.",
+    "person.samir.details.0": "Height 184 cm",
+    "person.samir.details.1": "Shoe size 44–45",
+    "person.samir.details.2": "Athletic build",
+    "person.samir.details.3": "Small old scar above the right eyebrow, short beard, no visible tattoos",
+    "person.samir.details.4": "Drove participants to the show and helped at the morning rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nVerified alibi. Continuous official video of an interview in the main hall from 15:34 to 15:41 shows his face. The interviewer confirms it.",
+    "person.samir.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nCar keys, dark watch, silver signet ring and grey van.",
+    "person.timur.name": "Timur Karimov",
+    "person.timur.surname": "Karimov",
+    "person.timur.occupation": "Youth team coach. He plans training sessions and works with his trainees on the exercises they find hardest.",
+    "person.timur.biography": "Lives with his partner. Coaches children and supports Mayak HC. Trains with his dog and enjoys sports quizzes. Punctual at practice, but lets his tea go cold at home.",
+    "person.timur.details.0": "Height 179 cm",
+    "person.timur.details.1": "Shoe size 42–43",
+    "person.timur.details.2": "Fit build",
+    "person.timur.details.3": "No visible tattoos, small mole under the left eye",
+    "person.timur.details.4": "Brought a dog for a training demonstration and officially assisted at Ray’s morning rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nRecorded in the pavilion until 15:34 after rehearsal. The critical interval is undocumented.",
+    "person.timur.inventory": "Leash – blue with two woven white strands.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nBlack cap, dark watch strap, coffee, packet of treats, decorative ring on his right hand and access to a light-coloured club van.",
+    "person.mikhail.name": "Mikhail Smirnov",
+    "person.mikhail.surname": "Smirnov",
+    "person.mikhail.occupation": "Engineer. He checks calculations and drawings and revises designs after testing.",
+    "person.mikhail.biography": "Married. Tends houseplants and loves puzzles. The family has one dog and, in his view, too few plant pots.",
+    "person.mikhail.details.0": "Height 177 cm",
+    "person.mikhail.details.1": "Shoe size 42–43",
+    "person.mikhail.details.2": "Medium build",
+    "person.mikhail.details.3": "No tattoos, rectangular glasses",
+    "person.mikhail.details.4": "Visited the equipment stand and introduced Ray to an obstacle at rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nNo exact location recorded after his visit to the stand.",
+    "person.mikhail.inventory": "Leash – blue with two woven white strands.\nSingle silver-coloured whistle.\nNumbered blue rectangular tag.\nGrey folding XL crate with two mesh windows.\n\nCoffee, watch with a dark strap and keys.",
+    "person.alex.name": "Alex Miller",
+    "person.alex.surname": "Miller",
+    "person.alex.occupation": "Programmer. He writes software and investigates bug reports, first trying to reproduce each issue himself.",
+    "person.alex.biography": "Single. Studies astronomy and watches hockey. His sister looks after the dog and he sometimes helps with walks. Likes dry humour and black coffee.",
+    "person.alex.details.0": "Height 175 cm",
+    "person.alex.details.1": "Shoe size 41–42",
+    "person.alex.details.2": "Slender build",
+    "person.alex.details.3": "No visible tattoos, thin round glasses",
+    "person.alex.details.4": "Helped with the schedule display. Did not attend Ray’s rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nDid not attend the session with Ray. No confirmed contact.\n\nShift ended at 15:30. No verified alibi for 15:36–15:38.",
+    "person.alex.inventory": "Leash – plain black leash.\nGold-coloured double whistle.\nOrange ID tag.\nSmall blue fabric carrier (S).\n\nBlack cap, coffee and a rustling bag of crisps.",
+    "person.pavel.name": "Pavel Frolov",
+    "person.pavel.surname": "Frolov",
+    "person.pavel.occupation": "Teacher. He prepares lessons and sets his pupils problems that can be solved in several ways.",
+    "person.pavel.biography": "Married. Runs a school chess club and likes Chinese history. The family dog sits on command, but only for a reward.",
+    "person.pavel.details.0": "Height 180 cm",
+    "person.pavel.details.1": "Shoe size 43–44",
+    "person.pavel.details.2": "Medium build",
+    "person.pavel.details.3": "Grey temples, thin moustache, no visible tattoos",
+    "person.pavel.details.4": "Came with pupils and took part in Ray’s morning practice.\n\nPhoto shows a dark jacket with ordinary knit cuffs.\n\nListed for the session with Ray and heard the cue.\n\nThe group split up across the hall. No continuous record of his route.",
+    "person.pavel.inventory": "Leash – red fabric strap.\nBlue plastic whistle.\nWhite paper card.\nGrey folding XL crate with two mesh windows.\n\nSilver wedding band, keys and a dark cap.",
+    "person.denis.name": "Denis Danilov",
+    "person.denis.surname": "Danilov",
+    "person.denis.occupation": "Cook. He cooks to order and times each dish so everyone at a table gets their main course together.",
+    "person.denis.biography": "Married. Bakes bread for friends and collects recipes. Loves walking his dog early in the morning before the city gets noisy.",
+    "person.denis.details.0": "Height 172 cm",
+    "person.denis.details.1": "Shoe size 41–42",
+    "person.denis.details.2": "Stocky build",
+    "person.denis.details.3": "No visible tattoos, light stubble",
+    "person.denis.details.4": "Worked at the catering kitchen and brought a dog to the participants’ area.\n\nPhoto shows a jacket without a reflective stripe.\n\nDid not attend the session with Ray. No confirmed contact.\n\nKitchen staff worked in shifts. He could have stepped away during the critical minutes.",
+    "person.denis.inventory": "Leash – blue with two woven white strands.\nSingle plastic whistle.\nRound green Lapa tag with a white paw.\nBlack folding crate with one mesh window.\n\nCoffee, citrus pastry scent, rustling bag and a ring.",
+    "person.anna.name": "Anna Lebedeva",
+    "person.anna.surname": "Lebedeva",
+    "person.anna.occupation": "Translator. She translates texts and checks tricky phrases against the original, taking particular care with dialogue.",
+    "person.anna.biography": "Married. Translates children's books and likes Chinese history. Enjoys long walks and quiet bookshops.",
+    "person.anna.details.0": "Height 162 cm",
+    "person.anna.details.1": "Shoe size 37–38",
+    "person.anna.details.2": "Slim build",
+    "person.anna.details.3": "No visible tattoos, small earrings",
+    "person.anna.details.4": "Accompanied a foreign guest and translated instructions for participants in Ray’s morning session.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nIn the pavilion from 15:36 to 15:38. Exact route unverified.",
+    "person.anna.inventory": "Leash – beige leash with a leather handle.\nNo whistle in the equipment photo.\nRound green Lapa tag with a white paw.\nRigid beige crate.\n\nSilver ring, citrus perfume and a yellow raincoat.",
+    "person.zoya.name": "Zoya Zimina",
+    "person.zoya.surname": "Zimina",
+    "person.zoya.occupation": "Librarian. She maintains the catalogue and helps readers find a book even when all they remember is the plot.",
+    "person.zoya.biography": "Widowed. Hosts literary gatherings, walks an elderly terrier and enjoys cinnamon coffee. Thinks dogs keep quiet better than many readers.",
+    "person.zoya.details.0": "Height 157 cm",
+    "person.zoya.details.1": "Shoe size 36–37",
+    "person.zoya.details.2": "Short, medium build",
+    "person.zoya.details.3": "Short grey hair, no visible tattoos",
+    "person.zoya.details.4": "Visitor who joined a charity collection for a shelter.\n\nPhoto shows a beige coat with smooth cuffs.\n\nDid not attend the session with Ray. No confirmed contact.\n\nHeaded for the exit after visiting a stand. Exact times unrecorded.",
+    "person.zoya.inventory": "Leash – blue with two woven white strands.\nSingle wooden whistle.\nNumbered red tag.\nSmall wicker carrier for a terrier.\n\nYellow raincoat, coffee and a small bunch of keys.",
+    "person.lina.name": "Lina Mironova",
+    "person.lina.surname": "Mironova",
+    "person.lina.occupation": "Designer. She discusses each project with the client and prepares several design options.",
+    "person.lina.biography": "Single. Sews doll clothes and enjoys Chinese history. Designs costumes for city events.",
+    "person.lina.details.0": "Height 171 cm",
+    "person.lina.details.1": "Shoe size 38–39",
+    "person.lina.details.2": "Slender build",
+    "person.lina.details.3": "No visible tattoos, small hoop earring",
+    "person.lina.details.4": "Sold show accessories and took part in Ray’s rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nHanded the stand over to a colleague at 15:33. Exact location after that unknown.",
+    "person.lina.inventory": "Leash – plain purple leash.\nGold-coloured double whistle.\nYellow show tag.\nSoft purple crate (M).\n\nCitrus scent, a packet of dog biscuits and a watch.",
+    "person.oleg.name": "Oleg Zaytsev",
+    "person.oleg.surname": "Zaytsev",
+    "person.oleg.occupation": "Electrician. He lays cables, installs light fittings and checks wiring.",
+    "person.oleg.biography": "Married. Makes wooden models, likes Chinese history and watches Mayak. Gladly fixes things for his friends but puts off his own repairs.",
+    "person.oleg.details.0": "Height 195 cm",
+    "person.oleg.details.1": "Shoe size 44–45",
+    "person.oleg.details.2": "Solid build",
+    "person.oleg.details.3": "No visible tattoos, short moustache",
+    "person.oleg.details.4": "Responsible for power to the exhibition equipment. Did not attend Ray’s rehearsal.\n\nPhoto shows a work jacket with a stripe on the chest instead of the cuff.\n\nDid not attend the session with Ray. No confirmed contact.\n\nFinished work at the stands before 15:30. Route during the interval unverified.",
+    "person.oleg.inventory": "Leash – black strap with red stitching.\nGold-coloured double whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nBunch of keys, black cap, watch and ring.",
+    "person.irina.name": "Irina Petrova",
+    "person.irina.surname": "Petrova",
+    "person.irina.occupation": "Accountant. She reconciles payments with invoices and prepares reports, spotting even small discrepancies.",
+    "person.irina.biography": "Divorced. Plays in an amateur orchestra and likes Chinese history. Loves timetables and hates it when people call them approximate.",
+    "person.irina.details.0": "Height 176 cm",
+    "person.irina.details.1": "Shoe size 39–40",
+    "person.irina.details.2": "Medium build",
+    "person.irina.details.3": "Small musical note tattoo on the right forearm",
+    "person.irina.details.4": "Helped with the show accounts, brought a dog and joined the rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nListed for the session with Ray and heard the cue.\n\nTemporarily left the registration desk. Exact route unknown.",
+    "person.irina.inventory": "Leash – plain green leash.\nPlastic sports whistle.\nRound green Lapa tag with a white paw.\nGrey folding XL crate with two mesh windows.\n\nDecorative ring on her right hand, coffee and a watch.",
+    "person.maya.name": "Maya Novikova",
+    "person.maya.surname": "Novikova",
+    "person.maya.occupation": "Artist. She paints from her own sketches, testing colour combinations on paper before starting a canvas.",
+    "person.maya.biography": "Single. Illustrates fairy tales and reads about Chinese history. Draws dogs from photographs and complains that live models always demand payment in biscuits.",
+    "person.maya.details.0": "Height 164 cm",
+    "person.maya.details.1": "Shoe size 37–38",
+    "person.maya.details.2": "Slim build",
+    "person.maya.details.3": "No visible tattoos, round earrings",
+    "person.maya.details.4": "Drew pet portraits and did not attend the private rehearsal.\n\nA photo from the day shows a white reflective stripe on the left cuff.\n\nDid not attend the session with Ray. No confirmed contact.\n\nDrew at her stand until 15:33 and then took a break.",
+    "person.maya.inventory": "Leash – blue with two woven white strands.\nNo whistle in the equipment photo.\nYellow star-shaped tag.\nBasket with a fabric lid.\n\nYellow raincoat, citrus scent and a packet of biscuits.",
+    "person.gregor.name": "Gregor Weiss",
+    "person.gregor.surname": "Weiss",
+    "person.gregor.occupation": "Carpenter. He selects timber, cuts pieces to plan and fits them together by hand.",
+    "person.gregor.biography": "Divorced. Former sailor. Collects old postcards, enjoys woodworking and walking his dog. Knows nautical knots well but sports rules less so.",
+    "person.gregor.details.0": "Height 196 cm",
+    "person.gregor.details.1": "Shoe size 45–46",
+    "person.gregor.details.2": "Powerful build",
+    "person.gregor.details.3": "Long grey hair, beard and moustache, no visible tattoos",
+    "person.gregor.details.4": "Assembled the ring scenery. Observed the rehearsal from a distance and did not work with Ray.\n\nPhoto shows a dark wool coat without a stripe.\n\nDid not attend the session with Ray. No confirmed contact.\n\nAfter dismantling the stand, his exact location during the critical interval was not recorded.",
+    "person.gregor.inventory": "Leash – brown leather leash.\nGold-coloured double whistle.\nRectangular leather tag.\nGrey folding XL crate with two mesh windows.\n\nHeavy keys, a dress ring, grey van and squeaky shoes.",
+    "evidence.dog-show-ring.title": "Ring camera",
+    "evidence.dog-show-ring.description": "Ring camera image. Ray is in his usual harness. The person is seen from behind. The leash crosses a light area near a calibrated height scale.",
+    "evidence.dog-show-ring.microscope": "This digital image contains no fibre sample. Extra magnification shows pixels and cannot identify the material.",
+    "evidence.dog-show-ring.internet": "Many shops sell blue leashes with white braiding. Colour and pattern alone cannot identify the owner.",
+    "evidence.dog-show-ring.ruler": "The calibrated post suggests a height of about 170–188 cm, allowing for perspective, posture, footwear and measurement error.",
+    "evidence.dog-show-ring.u1a.title": "White braiding",
+    "evidence.dog-show-ring.u1a.description": "Two white strands are woven into the blue base. The stripes are not printed.",
+    "evidence.dog-show-ring.u1b.title": "Height 170–188 cm",
+    "evidence.dog-show-ring.u1b.previewTitle": "Calibrated post",
+    "evidence.dog-show-ring.u1b.preview": "A height scale is visible in the same plane as the person.",
+    "evidence.dog-show-door.title": "Side door camera",
+    "evidence.dog-show-door.description": "Service door camera. A gold-coloured object is visible in one hand and a light stripe on the left cuff.",
+    "evidence.dog-show-door.microscope": "A digital image cannot identify the alloy or the composition of the reflective fabric.",
+    "evidence.dog-show-door.internet": "The object cannot be identified from its general appearance. Examine its shape first.",
+    "evidence.dog-show-door.ruler": "There is no scale in the plane of the whistle and sleeve. An accurate measurement is impossible.",
+    "evidence.dog-show-door.u2b.title": "Training whistle",
+    "evidence.dog-show-door.u2b.description": "The local catalogue lists double-barrel training whistles of this shape. At Paws and Tails judges use a desk bell rather than a whistle. The image does not establish the material.",
+    "evidence.dog-show-door.u2b.previewTitle": "Two gold-coloured tubes",
+    "evidence.dog-show-door.u2b.preview": "Two short parallel gold-coloured tubes.",
+    "evidence.dog-show-door.u2c.title": "Left cuff",
+    "evidence.dog-show-door.u2c.description": "A white stripe on the left cuff reflects light brightly.",
+    "evidence.dog-show-loading.title": "Crate by the vehicle",
+    "evidence.dog-show-loading.description": "Outside camera. A large grey crate is on a trolley by a vehicle. A green tag swings by its handle.",
+    "evidence.dog-show-loading.microscope": "The mesh is visible, but there are no fur or fabric samples to identify a breed or an individual animal.",
+    "evidence.dog-show-loading.internet": "The catalogue lists many similar crates. Look for a distinctive mark.",
+    "evidence.dog-show-loading.ruler": "There is no scale. The design suggests a large crate, but perspective prevents exact length and width measurements.",
+    "evidence.dog-show-loading.u3a.title": "Folding crate",
+    "evidence.dog-show-loading.u3a.description": "Two mesh panels and folding frame sections are visible.",
+    "evidence.dog-show-loading.u3b.title": "Lapa club tag",
+    "evidence.dog-show-loading.u3b.description": "The Lapa rental club catalogue shows an identical detachable tag. It can be found on both rented and personal crates. It is not a show pass.",
+    "evidence.dog-show-loading.u3b.previewTitle": "Green tag",
+    "evidence.dog-show-loading.u3b.preview": "A separate green disc with a white paw hangs from a ring on the handle.",
+    "evidence.dog-show-time-log.title": "Service exit log",
+    "evidence.dog-show-time-log.description": "Controller report with a picture of the wall panel. One row compares two times.",
+    "evidence.dog-show-time-log.microscope": "A printout of a digital log. The paper cannot identify who used the passage. Ordinary magnification is enough to read the data.",
+    "evidence.dog-show-time-log.internet": "The schedule confirms the awards at 15:50. Only the log can establish the time of a specific exit.",
+    "evidence.dog-show-time-log.ruler": "The font and paper size have no bearing on the event time. There is nothing to measure.",
+    "evidence.dog-show-time-log.u4a.title": "Panel five minutes fast",
+    "evidence.dog-show-time-log.u4a.description": "Event D-118 is logged at 15:38 on the server and 15:43 on the panel. The panel is five minutes fast. The ring and door cameras match the server. The critical interval is 15:36–15:38."
+  },
+  "assets": {
+    "dog-show": "987779ff93bb8b9d61703662742d9a8f27aa2c2dc35e926a4561ce43f1e497cb",
+    "missing-champion-artem": "91db5d685153db04f4cf3c1176274a9ed438fa4a75b2528c7a8971937ade6fa9",
+    "missing-champion-valentina": "46c3c683fda160622bd5cabede66b11d26c73bbe9b6f772e32f5a18c83f32929",
+    "missing-champion-elena": "aa3d4a71eb014e2d105b003b5fec6b7c67b50cb87ce60b5239919759c76bd1a7",
+    "missing-champion-roman": "a017ae8e430edc3d8b41dffae26674f506df1ac12187b27fcf97e87e498a24f1",
+    "missing-champion-dmitry": "75ff12caa8bf13d87c8095602b759cac52ec0024c8fe78b157c8f78bc396cb5d",
+    "missing-champion-andrey": "44b6329d9ac872d588ed9d785d1945413058e63693c0384ec63409c3b3dc260e",
+    "missing-champion-viktor": "1c97d952e91024c96152f39c6cf0b11cac0b1cb2a42239fe492d7277c10e1a39",
+    "missing-champion-sergey": "10c7d97f8d2cbb6c00bb628ec2f3ae45d9351bfcf4c6b9164d7496ce0b122962",
+    "missing-champion-marina": "eb7586f7b490a583474c5215cea405ca9dca507366dda9fc1ef9f160d5d64135",
+    "missing-champion-fatima": "307273e7a622c67e974d4a03f6fe369372e2517b936257c885f8b653c5702273",
+    "missing-champion-nikita": "b7fc42fba615f30ef751bc404170538769d07083e15ed180338ec1c6526d29c4",
+    "missing-champion-samir": "d9654bffca20ac59f81d5a13a74dfb6487fbcc455a2f815392446af9501a21aa",
+    "missing-champion-timur": "2aafe20366c1b0d742777cf049f31181c7f228ee373cd80d9cc2ec128776066d",
+    "missing-champion-mikhail": "c3e57a1e288a9113beb97e1857c43b5bd5891c9c65e9b84e883106fbdca12955",
+    "missing-champion-alex": "ca73e4557a64e336cd96f1a0a17bedeb02438c77093d042f02ac88962e61840f",
+    "missing-champion-pavel": "077edfd966fbce83e849bbc837e8a8a3b3e6febc3955d644f3f3ebeaa40d387e",
+    "missing-champion-denis": "286a7932c2fe72aa79dc5c8cfd469588cd6302afe29fdf93f65b670bed639362",
+    "missing-champion-anna": "4d5e042f559452a9fc89b75c9ca44b4423ec4ccb5c1252f3c836e3ca18a66510",
+    "missing-champion-zoya": "663e90f2485b161c26fa558ac0045b61c7a7981bc3c6e8221d7bc5535c7a21ac",
+    "missing-champion-lina": "185b59520b8e293249e0cf57816420799ac4d6df77e7e82069cafd74b7667c54",
+    "missing-champion-oleg": "46c596e5536e8f6ec997ed2cdf22976387a7ffb83c71ed6aec5d8cb96589fff7",
+    "missing-champion-irina": "fe5566b9f52a24aae0b19ee5faf4ee52e36193bd22f1fb895c609570fef0780c",
+    "missing-champion-maya": "450f292770c8c4110e4ee342db526fa208cf141d3acdcff2158bea4228e26352",
+    "missing-champion-gregor": "0bdbc4f04d9f151eb9c9e57bfd8e7ddbb284c6ae99b11552ef434dc3171cadb4",
+    "dog-show-ring": "30173898fd5f632b2c3fabd85c08ca2294cbad36aca12e48ada940ce37b36f61",
+    "dog-show-door": "47913de7e0324749312f4bcfa3168002c0c4fdb97d27eed356688aa2d657734a",
+    "dog-show-loading": "73db0e79858ea3b322383db41fed720e4e5b38611399f026902d20d5d5e284b2",
+    "dog-show-time-log": "5ef0a6b528f556dce5117dd030c8075368f5e9f2b73c9adff5e03e47e262d3bb"
+  }
+}

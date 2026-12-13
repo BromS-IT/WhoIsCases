@@ -1,0 +1,2403 @@
+{
+  "$schema": "../case.schema.json",
+  "_comment": "Копия встроенного дела. Игра отдаёт приоритет версии на устройстве.",
+  "story": {
+    "id": "erased-debut",
+    "number": 5,
+    "version": 2,
+    "scene": "silent-studio",
+    "title": "@title",
+    "difficulty": "@difficulty",
+    "profileLayout": [
+      "height",
+      "shoeSize",
+      "build",
+      "tattoo",
+      "whereabouts"
+    ],
+    "difficultyRating": 3,
+    "description": "@description",
+    "briefing": "@briefing",
+    "when": "@when",
+    "where": "@where",
+    "setting": [
+      "@setting.0"
+    ],
+    "culpritId": "marina",
+    "explanation": "@explanation",
+    "facts": [
+      {
+        "id": "blue-usb-cap",
+        "key": true,
+        "label": "@facts.blue-usb-cap.label"
+      },
+      {
+        "id": "red-note-band",
+        "key": true,
+        "label": "@facts.red-note-band.label"
+      },
+      {
+        "id": "triangle-keyring",
+        "key": true,
+        "label": "@facts.triangle-keyring.label"
+      },
+      {
+        "id": "double-sleeve-stripe",
+        "key": true,
+        "label": "@facts.double-sleeve-stripe.label"
+      },
+      {
+        "id": "green-tote",
+        "key": true,
+        "label": "@facts.green-tote.label"
+      },
+      {
+        "id": "height-compatible",
+        "key": true,
+        "label": "@facts.height-compatible.label"
+      },
+      {
+        "id": "studio-shoe",
+        "key": true,
+        "label": "@facts.studio-shoe.label"
+      },
+      {
+        "id": "time-compatible",
+        "key": true,
+        "label": "@facts.time-compatible.label"
+      }
+    ],
+    "hobbies": [],
+    "evidence": [
+      {
+        "id": "studio-incident-report",
+        "imageId": "studio-incident-report",
+        "kind": "object",
+        "title": "@evidence.studio-incident-report.title",
+        "description": "@evidence.studio-incident-report.description",
+        "aspectRatio": 1.3333333333333333,
+        "miss": "@evidence.studio-incident-report.miss",
+        "secondaryResults": {
+          "ruler": "@evidence.studio-incident-report.ruler",
+          "microscope": "@evidence.studio-incident-report.microscope",
+          "internet": "@evidence.studio-incident-report.internet"
+        },
+        "observations": [
+          {
+            "id": "erased-debut:u1a",
+            "region": {
+              "x": 0.51,
+              "y": 0.13,
+              "width": 0.43,
+              "height": 0.45
+            },
+            "title": "@evidence.studio-incident-report.u1a.title",
+            "description": "@evidence.studio-incident-report.u1a.description"
+          },
+          {
+            "id": "erased-debut:u1b",
+            "region": {
+              "x": 0.51,
+              "y": 0.59,
+              "width": 0.43,
+              "height": 0.3
+            },
+            "title": "@evidence.studio-incident-report.u1b.title",
+            "description": "@evidence.studio-incident-report.u1b.description"
+          }
+        ]
+      },
+      {
+        "id": "studio-camera-sheet",
+        "imageId": "studio-camera-sheet",
+        "kind": "object",
+        "title": "@evidence.studio-camera-sheet.title",
+        "description": "@evidence.studio-camera-sheet.description",
+        "aspectRatio": 1.2,
+        "miss": "@evidence.studio-camera-sheet.miss",
+        "secondaryResults": {
+          "ruler": "@evidence.studio-camera-sheet.ruler",
+          "microscope": "@evidence.studio-camera-sheet.microscope",
+          "internet": "@evidence.studio-camera-sheet.internet"
+        },
+        "observations": [
+          {
+            "id": "erased-debut:u2a",
+            "region": {
+              "x": 0.55,
+              "y": 0.105,
+              "width": 0.39,
+              "height": 0.24
+            },
+            "title": "@evidence.studio-camera-sheet.u2a.title",
+            "description": "@evidence.studio-camera-sheet.u2a.description"
+          },
+          {
+            "id": "erased-debut:u2b",
+            "region": {
+              "x": 0.055,
+              "y": 0.377,
+              "width": 0.13,
+              "height": 0.119
+            },
+            "title": "@evidence.studio-camera-sheet.u2b.title",
+            "description": "@evidence.studio-camera-sheet.u2b.description",
+            "analysis": {
+              "tool": "internet",
+              "requiresFocus": true,
+              "previewTitle": "@evidence.studio-camera-sheet.u2b.previewTitle",
+              "preview": "@evidence.studio-camera-sheet.u2b.preview",
+              "details": [
+                "@evidence.studio-camera-sheet.u2b.title"
+              ]
+            }
+          },
+          {
+            "id": "erased-debut:u2c",
+            "region": {
+              "x": 0.068,
+              "y": 0.26,
+              "width": 0.131,
+              "height": 0.115
+            },
+            "title": "@evidence.studio-camera-sheet.u2c.title",
+            "description": "@evidence.studio-camera-sheet.u2c.description"
+          },
+          {
+            "id": "erased-debut:u2d",
+            "region": {
+              "x": 0.623,
+              "y": 0.521,
+              "width": 0.23,
+              "height": 0.278
+            },
+            "title": "@evidence.studio-camera-sheet.u2d.title",
+            "description": "@evidence.studio-camera-sheet.u2d.description"
+          },
+          {
+            "id": "erased-debut:u2e",
+            "region": {
+              "x": 0.385,
+              "y": 0.004,
+              "width": 0.115,
+              "height": 0.86
+            },
+            "title": "@evidence.studio-camera-sheet.u2e.title",
+            "description": "@evidence.studio-camera-sheet.u2e.description",
+            "analysis": {
+              "tool": "ruler",
+              "requiresFocus": true,
+              "previewTitle": "@evidence.studio-camera-sheet.u2e.previewTitle",
+              "preview": "@evidence.studio-camera-sheet.u2e.preview",
+              "details": [
+                "@evidence.studio-camera-sheet.u2e.title"
+              ]
+            }
+          },
+          {
+            "id": "erased-debut:u2f",
+            "region": {
+              "x": 0.02,
+              "y": 0.873,
+              "width": 0.96,
+              "height": 0.126
+            },
+            "title": "@evidence.studio-camera-sheet.u2f.title",
+            "description": "@evidence.studio-camera-sheet.u2f.description"
+          }
+        ]
+      },
+      {
+        "id": "studio-keyring",
+        "imageId": "studio-keyring",
+        "kind": "object",
+        "title": "@evidence.studio-keyring.title",
+        "description": "@evidence.studio-keyring.description",
+        "aspectRatio": 1.3333333333333333,
+        "miss": "@evidence.studio-keyring.miss",
+        "secondaryResults": {
+          "ruler": "@evidence.studio-keyring.ruler",
+          "microscope": "@evidence.studio-keyring.microscope",
+          "internet": "@evidence.studio-keyring.internet"
+        },
+        "observations": [
+          {
+            "id": "erased-debut:u3a",
+            "region": {
+              "x": 0.217,
+              "y": 0.035,
+              "width": 0.385,
+              "height": 0.75
+            },
+            "title": "@evidence.studio-keyring.u3a.title",
+            "description": "@evidence.studio-keyring.u3a.description"
+          },
+          {
+            "id": "erased-debut:u3b",
+            "region": {
+              "x": 0.622,
+              "y": 0.605,
+              "width": 0.183,
+              "height": 0.217
+            },
+            "title": "@evidence.studio-keyring.u3b.title",
+            "description": "@evidence.studio-keyring.u3b.description",
+            "analysis": {
+              "tool": "microscope",
+              "requiresFocus": true,
+              "resultImageId": "studio-macro",
+              "previewTitle": "@evidence.studio-keyring.u3b.previewTitle",
+              "preview": "@evidence.studio-keyring.u3b.preview",
+              "details": [
+                "@evidence.studio-keyring.u3b.title"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "studio-footprint",
+        "imageId": "studio-footprint",
+        "kind": "trace",
+        "title": "@evidence.studio-footprint.title",
+        "description": "@evidence.studio-footprint.description",
+        "aspectRatio": 1.3333333333333333,
+        "miss": "@evidence.studio-footprint.miss",
+        "secondaryResults": {
+          "ruler": "@evidence.studio-footprint.ruler",
+          "microscope": "@evidence.studio-footprint.microscope",
+          "internet": "@evidence.studio-footprint.internet"
+        },
+        "observations": [
+          {
+            "id": "erased-debut:u4a",
+            "region": {
+              "x": 0.18,
+              "y": 0.042,
+              "width": 0.38,
+              "height": 0.812
+            },
+            "title": "@evidence.studio-footprint.u4a.title",
+            "description": "@evidence.studio-footprint.u4a.description"
+          },
+          {
+            "id": "erased-debut:u4b",
+            "region": {
+              "x": 0.59,
+              "y": 0.01,
+              "width": 0.238,
+              "height": 0.968
+            },
+            "title": "@evidence.studio-footprint.u4b.title",
+            "description": "@evidence.studio-footprint.u4b.description",
+            "analysis": {
+              "tool": "ruler",
+              "requiresFocus": true,
+              "previewTitle": "@evidence.studio-footprint.u4b.previewTitle",
+              "preview": "@evidence.studio-footprint.u4b.preview",
+              "details": [
+                "@evidence.studio-footprint.u4b.title"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "witnesses": [
+      {
+        "id": "artem",
+        "portraitId": "erased-debut-artem",
+        "name": "@witness.artem.name",
+        "surname": "@witness.artem.surname",
+        "age": 19,
+        "role": "@witness.artem.role",
+        "interviewTitle": "@witness.artem.interviewTitle",
+        "introduction": "@witness.artem.introduction",
+        "questions": [
+          {
+            "id": "erased-debut:artem:a1",
+            "text": "@question.erased-debut:artem:a1",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a1",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a1",
+              "summaryGroup": "blue-usb-cap",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "erased-debut:artem:a2",
+            "text": "@question.erased-debut:artem:a2",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a2",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a2"
+            }
+          },
+          {
+            "id": "erased-debut:artem:a3",
+            "text": "@question.erased-debut:artem:a3",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a3",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a3",
+              "summaryGroup": "project-state",
+              "summaryRank": 0,
+              "art": "papers"
+            }
+          },
+          {
+            "id": "erased-debut:artem:a4",
+            "text": "@question.erased-debut:artem:a4",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a4",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a4",
+              "summaryGroup": "blue-usb-cap",
+              "summaryRank": 1
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a1"
+            ]
+          },
+          {
+            "id": "erased-debut:artem:a5",
+            "text": "@question.erased-debut:artem:a5",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a5",
+              "factIds": [
+                "blue-usb-cap"
+              ],
+              "summary": "@note.erased-debut:artem:a5",
+              "summaryGroup": "blue-usb-cap",
+              "summaryRank": 2,
+              "art": "tag"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a4"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2a"
+            ]
+          },
+          {
+            "id": "erased-debut:artem:a6",
+            "text": "@question.erased-debut:artem:a6",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a6",
+              "factIds": [
+                "height-compatible"
+              ],
+              "summary": "@note.erased-debut:artem:a6",
+              "art": "man"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a2"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2e"
+            ]
+          },
+          {
+            "id": "erased-debut:artem:a7",
+            "text": "@question.erased-debut:artem:a7",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a7",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a7",
+              "summaryGroup": "double-sleeve-stripe",
+              "summaryRank": 0,
+              "art": "jacket"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a1"
+            ]
+          },
+          {
+            "id": "erased-debut:artem:a8",
+            "text": "@question.erased-debut:artem:a8",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a8",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a8"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a7"
+            ]
+          },
+          {
+            "id": "erased-debut:artem:a9",
+            "text": "@question.erased-debut:artem:a9",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a9",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a9"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a4"
+            ]
+          },
+          {
+            "id": "erased-debut:artem:a10",
+            "text": "@question.erased-debut:artem:a10",
+            "answer": {
+              "text": "@answer.erased-debut:artem:a10",
+              "factIds": [],
+              "summary": "@note.erased-debut:artem:a10",
+              "summaryGroup": "project-state",
+              "summaryRank": 1,
+              "art": "papers"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:artem:a3",
+              "erased-debut:stanislav:s3"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u1a"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "valentina",
+        "portraitId": "erased-debut-valentina",
+        "name": "@witness.valentina.name",
+        "surname": "@witness.valentina.surname",
+        "age": 74,
+        "role": "@witness.valentina.role",
+        "interviewTitle": "@witness.valentina.interviewTitle",
+        "introduction": "@witness.valentina.introduction",
+        "questions": [
+          {
+            "id": "erased-debut:valentina:g1",
+            "text": "@question.erased-debut:valentina:g1",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g1",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g1",
+              "summaryGroup": "red-note-band",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "erased-debut:valentina:g2",
+            "text": "@question.erased-debut:valentina:g2",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g2",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g2",
+              "art": "voice"
+            }
+          },
+          {
+            "id": "erased-debut:valentina:g3",
+            "text": "@question.erased-debut:valentina:g3",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g3",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g3",
+              "art": "coffee"
+            }
+          },
+          {
+            "id": "erased-debut:valentina:g4",
+            "text": "@question.erased-debut:valentina:g4",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g4",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g4",
+              "summaryGroup": "red-note-band",
+              "summaryRank": 1,
+              "art": "badge"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g1"
+            ]
+          },
+          {
+            "id": "erased-debut:valentina:g5",
+            "text": "@question.erased-debut:valentina:g5",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g5",
+              "factIds": [
+                "double-sleeve-stripe"
+              ],
+              "summary": "@note.erased-debut:valentina:g5",
+              "summaryGroup": "double-sleeve-stripe",
+              "summaryRank": 1,
+              "art": "jacket"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g1"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2c"
+            ]
+          },
+          {
+            "id": "erased-debut:valentina:g6",
+            "text": "@question.erased-debut:valentina:g6",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g6",
+              "factIds": [
+                "red-note-band"
+              ],
+              "summary": "@note.erased-debut:valentina:g6",
+              "summaryGroup": "red-note-band",
+              "summaryRank": 2,
+              "art": "badge"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g4"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2b"
+            ]
+          },
+          {
+            "id": "erased-debut:valentina:g7",
+            "text": "@question.erased-debut:valentina:g7",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g7",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g7",
+              "art": "door"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g1"
+            ]
+          },
+          {
+            "id": "erased-debut:valentina:g8",
+            "text": "@question.erased-debut:valentina:g8",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g8",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g8"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g1"
+            ]
+          },
+          {
+            "id": "erased-debut:valentina:g9",
+            "text": "@question.erased-debut:valentina:g9",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g9",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g9"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g2"
+            ]
+          },
+          {
+            "id": "erased-debut:valentina:g10",
+            "text": "@question.erased-debut:valentina:g10",
+            "answer": {
+              "text": "@answer.erased-debut:valentina:g10",
+              "factIds": [],
+              "summary": "@note.erased-debut:valentina:g10"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:valentina:g7"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2f"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "elena",
+        "portraitId": "erased-debut-elena",
+        "name": "@witness.elena.name",
+        "surname": "@witness.elena.surname",
+        "age": 32,
+        "role": "@witness.elena.role",
+        "interviewTitle": "@witness.elena.interviewTitle",
+        "introduction": "@witness.elena.introduction",
+        "questions": [
+          {
+            "id": "erased-debut:elena:e1",
+            "text": "@question.erased-debut:elena:e1",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e1",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e1",
+              "summaryGroup": "triangle-keyring",
+              "summaryRank": 0
+            }
+          },
+          {
+            "id": "erased-debut:elena:e2",
+            "text": "@question.erased-debut:elena:e2",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e2",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e2"
+            }
+          },
+          {
+            "id": "erased-debut:elena:e3",
+            "text": "@question.erased-debut:elena:e3",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e3",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e3"
+            }
+          },
+          {
+            "id": "erased-debut:elena:e4",
+            "text": "@question.erased-debut:elena:e4",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e4",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e4",
+              "summaryGroup": "triangle-keyring",
+              "summaryRank": 1,
+              "art": "key"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e1"
+            ]
+          },
+          {
+            "id": "erased-debut:elena:e5",
+            "text": "@question.erased-debut:elena:e5",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e5",
+              "factIds": [
+                "green-tote"
+              ],
+              "summary": "@note.erased-debut:elena:e5",
+              "art": "bag"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e1"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2d"
+            ]
+          },
+          {
+            "id": "erased-debut:elena:e6",
+            "text": "@question.erased-debut:elena:e6",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e6",
+              "factIds": [
+                "triangle-keyring"
+              ],
+              "summary": "@note.erased-debut:elena:e6",
+              "summaryGroup": "triangle-keyring",
+              "summaryRank": 2,
+              "art": "key"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e4"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u3a",
+              "erased-debut:u3b",
+              "erased-debut:u2f"
+            ]
+          },
+          {
+            "id": "erased-debut:elena:e7",
+            "text": "@question.erased-debut:elena:e7",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e7",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e7"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e3"
+            ]
+          },
+          {
+            "id": "erased-debut:elena:e8",
+            "text": "@question.erased-debut:elena:e8",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e8",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e8"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e1"
+            ]
+          },
+          {
+            "id": "erased-debut:elena:e9",
+            "text": "@question.erased-debut:elena:e9",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e9",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e9",
+              "art": "bag"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e5"
+            ]
+          },
+          {
+            "id": "erased-debut:elena:e10",
+            "text": "@question.erased-debut:elena:e10",
+            "answer": {
+              "text": "@answer.erased-debut:elena:e10",
+              "factIds": [],
+              "summary": "@note.erased-debut:elena:e10"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:elena:e2",
+              "erased-debut:stanislav:s2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stanislav",
+        "portraitId": "erased-debut-stanislav",
+        "name": "@witness.stanislav.name",
+        "surname": "@witness.stanislav.surname",
+        "age": 46,
+        "role": "@witness.stanislav.role",
+        "interviewTitle": "@witness.stanislav.interviewTitle",
+        "introduction": "@witness.stanislav.introduction",
+        "questions": [
+          {
+            "id": "erased-debut:stanislav:s1",
+            "text": "@question.erased-debut:stanislav:s1",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s1",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s1"
+            }
+          },
+          {
+            "id": "erased-debut:stanislav:s2",
+            "text": "@question.erased-debut:stanislav:s2",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s2",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s2"
+            }
+          },
+          {
+            "id": "erased-debut:stanislav:s3",
+            "text": "@question.erased-debut:stanislav:s3",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s3",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s3"
+            }
+          },
+          {
+            "id": "erased-debut:stanislav:s4",
+            "text": "@question.erased-debut:stanislav:s4",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s4",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s4",
+              "summaryGroup": "project-state",
+              "summaryRank": 2,
+              "art": "clock"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s3"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u1a",
+              "erased-debut:u1b"
+            ]
+          },
+          {
+            "id": "erased-debut:stanislav:s5",
+            "text": "@question.erased-debut:stanislav:s5",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s5",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s5"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s4",
+              "erased-debut:artem:a5"
+            ]
+          },
+          {
+            "id": "erased-debut:stanislav:s6",
+            "text": "@question.erased-debut:stanislav:s6",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s6",
+              "factIds": [
+                "studio-shoe"
+              ],
+              "summary": "@note.erased-debut:stanislav:s6",
+              "art": "boots"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s1"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u4a",
+              "erased-debut:u4b",
+              "erased-debut:u2f"
+            ]
+          },
+          {
+            "id": "erased-debut:stanislav:s7",
+            "text": "@question.erased-debut:stanislav:s7",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s7",
+              "factIds": [
+                "time-compatible"
+              ],
+              "summary": "@note.erased-debut:stanislav:s7",
+              "art": "clock"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s4"
+            ],
+            "requiresObservationIds": [
+              "erased-debut:u2f"
+            ]
+          },
+          {
+            "id": "erased-debut:stanislav:s8",
+            "text": "@question.erased-debut:stanislav:s8",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s8",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s8"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s7"
+            ]
+          },
+          {
+            "id": "erased-debut:stanislav:s9",
+            "text": "@question.erased-debut:stanislav:s9",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s9",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s9"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s4"
+            ]
+          },
+          {
+            "id": "erased-debut:stanislav:s10",
+            "text": "@question.erased-debut:stanislav:s10",
+            "answer": {
+              "text": "@answer.erased-debut:stanislav:s10",
+              "factIds": [],
+              "summary": "@note.erased-debut:stanislav:s10"
+            },
+            "requiresQuestionIds": [
+              "erased-debut:stanislav:s7",
+              "erased-debut:elena:e6"
+            ]
+          }
+        ]
+      }
+    ],
+    "suspects": [
+      {
+        "id": "dmitry",
+        "portraitId": "erased-debut-dmitry",
+        "name": "@person.dmitry.name",
+        "surname": "@person.dmitry.surname",
+        "profile": {
+          "age": 29,
+          "occupation": "@person.dmitry.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.dmitry.biography",
+          "details": [
+            "@person.dmitry.details.0",
+            "@person.dmitry.details.1",
+            "@person.dmitry.details.2",
+            "@person.dmitry.details.3",
+            "@person.dmitry.details.4"
+          ],
+          "inventory": "@person.dmitry.inventory"
+        }
+      },
+      {
+        "id": "andrey",
+        "portraitId": "erased-debut-andrey",
+        "name": "@person.andrey.name",
+        "surname": "@person.andrey.surname",
+        "profile": {
+          "age": 34,
+          "occupation": "@person.andrey.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "red-note-band",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.andrey.biography",
+          "details": [
+            "@person.andrey.details.0",
+            "@person.andrey.details.1",
+            "@person.andrey.details.2",
+            "@person.andrey.details.3",
+            "@person.andrey.details.4"
+          ],
+          "inventory": "@person.andrey.inventory"
+        }
+      },
+      {
+        "id": "viktor",
+        "portraitId": "erased-debut-viktor",
+        "name": "@person.viktor.name",
+        "surname": "@person.viktor.surname",
+        "profile": {
+          "age": 42,
+          "occupation": "@person.viktor.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "blonde",
+            "eyeColor": "blue"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.viktor.biography",
+          "details": [
+            "@person.viktor.details.0",
+            "@person.viktor.details.1",
+            "@person.viktor.details.2",
+            "@person.viktor.details.3",
+            "@person.viktor.details.4"
+          ],
+          "inventory": "@person.viktor.inventory"
+        }
+      },
+      {
+        "id": "sergey",
+        "portraitId": "erased-debut-sergey",
+        "name": "@person.sergey.name",
+        "surname": "@person.sergey.surname",
+        "profile": {
+          "age": 31,
+          "occupation": "@person.sergey.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "triangle-keyring",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.sergey.biography",
+          "details": [
+            "@person.sergey.details.0",
+            "@person.sergey.details.1",
+            "@person.sergey.details.2",
+            "@person.sergey.details.3",
+            "@person.sergey.details.4"
+          ],
+          "inventory": "@person.sergey.inventory"
+        }
+      },
+      {
+        "id": "fatima",
+        "portraitId": "erased-debut-fatima",
+        "name": "@person.fatima.name",
+        "surname": "@person.fatima.surname",
+        "profile": {
+          "age": 32,
+          "occupation": "@person.fatima.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.fatima.biography",
+          "details": [
+            "@person.fatima.details.0",
+            "@person.fatima.details.1",
+            "@person.fatima.details.2",
+            "@person.fatima.details.3",
+            "@person.fatima.details.4"
+          ],
+          "inventory": "@person.fatima.inventory"
+        }
+      },
+      {
+        "id": "anna",
+        "portraitId": "erased-debut-anna",
+        "name": "@person.anna.name",
+        "surname": "@person.anna.surname",
+        "profile": {
+          "age": 36,
+          "occupation": "@person.anna.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "green-tote",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.anna.biography",
+          "details": [
+            "@person.anna.details.0",
+            "@person.anna.details.1",
+            "@person.anna.details.2",
+            "@person.anna.details.3",
+            "@person.anna.details.4"
+          ],
+          "inventory": "@person.anna.inventory"
+        }
+      },
+      {
+        "id": "denis",
+        "portraitId": "erased-debut-denis",
+        "name": "@person.denis.name",
+        "surname": "@person.denis.surname",
+        "profile": {
+          "age": 33,
+          "occupation": "@person.denis.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "red",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "time-compatible"
+          ],
+          "biography": "@person.denis.biography",
+          "details": [
+            "@person.denis.details.0",
+            "@person.denis.details.1",
+            "@person.denis.details.2",
+            "@person.denis.details.3",
+            "@person.denis.details.4"
+          ],
+          "inventory": "@person.denis.inventory"
+        }
+      },
+      {
+        "id": "irina",
+        "portraitId": "erased-debut-irina",
+        "name": "@person.irina.name",
+        "surname": "@person.irina.surname",
+        "profile": {
+          "age": 39,
+          "occupation": "@person.irina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "red",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe"
+          ],
+          "biography": "@person.irina.biography",
+          "details": [
+            "@person.irina.details.0",
+            "@person.irina.details.1",
+            "@person.irina.details.2",
+            "@person.irina.details.3",
+            "@person.irina.details.4"
+          ],
+          "inventory": "@person.irina.inventory"
+        }
+      },
+      {
+        "id": "marina",
+        "portraitId": "erased-debut-marina",
+        "name": "@person.marina.name",
+        "surname": "@person.marina.surname",
+        "profile": {
+          "age": 28,
+          "occupation": "@person.marina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "purple",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.marina.biography",
+          "details": [
+            "@person.marina.details.0",
+            "@person.marina.details.1",
+            "@person.marina.details.2",
+            "@person.marina.details.3",
+            "@person.marina.details.4"
+          ],
+          "inventory": "@person.marina.inventory"
+        }
+      },
+      {
+        "id": "mikhail",
+        "portraitId": "erased-debut-mikhail",
+        "name": "@person.mikhail.name",
+        "surname": "@person.mikhail.surname",
+        "profile": {
+          "age": 38,
+          "occupation": "@person.mikhail.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.mikhail.biography",
+          "details": [
+            "@person.mikhail.details.0",
+            "@person.mikhail.details.1",
+            "@person.mikhail.details.2",
+            "@person.mikhail.details.3",
+            "@person.mikhail.details.4"
+          ],
+          "inventory": "@person.mikhail.inventory"
+        }
+      },
+      {
+        "id": "alex",
+        "portraitId": "erased-debut-alex",
+        "name": "@person.alex.name",
+        "surname": "@person.alex.surname",
+        "profile": {
+          "age": 27,
+          "occupation": "@person.alex.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "red-note-band",
+            "double-sleeve-stripe",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.alex.biography",
+          "details": [
+            "@person.alex.details.0",
+            "@person.alex.details.1",
+            "@person.alex.details.2",
+            "@person.alex.details.3",
+            "@person.alex.details.4"
+          ],
+          "inventory": "@person.alex.inventory"
+        }
+      },
+      {
+        "id": "pavel",
+        "portraitId": "erased-debut-pavel",
+        "name": "@person.pavel.name",
+        "surname": "@person.pavel.surname",
+        "profile": {
+          "age": 45,
+          "occupation": "@person.pavel.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "green-tote",
+            "height-compatible",
+            "studio-shoe"
+          ],
+          "biography": "@person.pavel.biography",
+          "details": [
+            "@person.pavel.details.0",
+            "@person.pavel.details.1",
+            "@person.pavel.details.2",
+            "@person.pavel.details.3",
+            "@person.pavel.details.4"
+          ],
+          "inventory": "@person.pavel.inventory"
+        }
+      },
+      {
+        "id": "zoya",
+        "portraitId": "erased-debut-zoya",
+        "name": "@person.zoya.name",
+        "surname": "@person.zoya.surname",
+        "profile": {
+          "age": 67,
+          "occupation": "@person.zoya.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "gray",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "green-tote",
+            "time-compatible"
+          ],
+          "biography": "@person.zoya.biography",
+          "details": [
+            "@person.zoya.details.0",
+            "@person.zoya.details.1",
+            "@person.zoya.details.2",
+            "@person.zoya.details.3",
+            "@person.zoya.details.4"
+          ],
+          "inventory": "@person.zoya.inventory"
+        }
+      },
+      {
+        "id": "lina",
+        "portraitId": "erased-debut-lina",
+        "name": "@person.lina.name",
+        "surname": "@person.lina.surname",
+        "profile": {
+          "age": 26,
+          "occupation": "@person.lina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "red-note-band",
+            "double-sleeve-stripe",
+            "green-tote",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.lina.biography",
+          "details": [
+            "@person.lina.details.0",
+            "@person.lina.details.1",
+            "@person.lina.details.2",
+            "@person.lina.details.3",
+            "@person.lina.details.4"
+          ],
+          "inventory": "@person.lina.inventory"
+        }
+      },
+      {
+        "id": "nikita",
+        "portraitId": "erased-debut-nikita",
+        "name": "@person.nikita.name",
+        "surname": "@person.nikita.surname",
+        "profile": {
+          "age": 17,
+          "occupation": "@person.nikita.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "double-sleeve-stripe",
+            "time-compatible"
+          ],
+          "biography": "@person.nikita.biography",
+          "details": [
+            "@person.nikita.details.0",
+            "@person.nikita.details.1",
+            "@person.nikita.details.2",
+            "@person.nikita.details.3",
+            "@person.nikita.details.4"
+          ],
+          "inventory": "@person.nikita.inventory"
+        }
+      },
+      {
+        "id": "oleg",
+        "portraitId": "erased-debut-oleg",
+        "name": "@person.oleg.name",
+        "surname": "@person.oleg.surname",
+        "profile": {
+          "age": 40,
+          "occupation": "@person.oleg.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "brown",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "red-note-band",
+            "triangle-keyring",
+            "green-tote",
+            "time-compatible"
+          ],
+          "biography": "@person.oleg.biography",
+          "details": [
+            "@person.oleg.details.0",
+            "@person.oleg.details.1",
+            "@person.oleg.details.2",
+            "@person.oleg.details.3",
+            "@person.oleg.details.4"
+          ],
+          "inventory": "@person.oleg.inventory"
+        }
+      },
+      {
+        "id": "maya",
+        "portraitId": "erased-debut-maya",
+        "name": "@person.maya.name",
+        "surname": "@person.maya.surname",
+        "profile": {
+          "age": 25,
+          "occupation": "@person.maya.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "brown",
+            "eyeColor": "green"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "green-tote"
+          ],
+          "biography": "@person.maya.biography",
+          "details": [
+            "@person.maya.details.0",
+            "@person.maya.details.1",
+            "@person.maya.details.2",
+            "@person.maya.details.3",
+            "@person.maya.details.4"
+          ],
+          "inventory": "@person.maya.inventory"
+        }
+      },
+      {
+        "id": "diana",
+        "portraitId": "erased-debut-diana",
+        "name": "@person.diana.name",
+        "surname": "@person.diana.surname",
+        "profile": {
+          "age": 29,
+          "occupation": "@person.diana.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "black",
+            "eyeColor": "brown"
+          },
+          "factIds": [
+            "triangle-keyring",
+            "double-sleeve-stripe",
+            "height-compatible",
+            "studio-shoe",
+            "time-compatible"
+          ],
+          "biography": "@person.diana.biography",
+          "details": [
+            "@person.diana.details.0",
+            "@person.diana.details.1",
+            "@person.diana.details.2",
+            "@person.diana.details.3",
+            "@person.diana.details.4"
+          ],
+          "inventory": "@person.diana.inventory"
+        }
+      },
+      {
+        "id": "brad",
+        "portraitId": "erased-debut-brad",
+        "name": "@person.brad.name",
+        "surname": "@person.brad.surname",
+        "profile": {
+          "age": 41,
+          "occupation": "@person.brad.occupation",
+          "appearance": {
+            "gender": "male",
+            "hairColor": "red",
+            "eyeColor": "gray"
+          },
+          "factIds": [
+            "red-note-band",
+            "triangle-keyring",
+            "green-tote",
+            "height-compatible",
+            "time-compatible"
+          ],
+          "biography": "@person.brad.biography",
+          "details": [
+            "@person.brad.details.0",
+            "@person.brad.details.1",
+            "@person.brad.details.2",
+            "@person.brad.details.3",
+            "@person.brad.details.4"
+          ],
+          "inventory": "@person.brad.inventory"
+        }
+      },
+      {
+        "id": "karina",
+        "portraitId": "erased-debut-karina",
+        "name": "@person.karina.name",
+        "surname": "@person.karina.surname",
+        "profile": {
+          "age": 30,
+          "occupation": "@person.karina.occupation",
+          "appearance": {
+            "gender": "female",
+            "hairColor": "red",
+            "eyeColor": "blue"
+          },
+          "factIds": [
+            "blue-usb-cap",
+            "red-note-band",
+            "double-sleeve-stripe",
+            "height-compatible",
+            "studio-shoe"
+          ],
+          "biography": "@person.karina.biography",
+          "details": [
+            "@person.karina.details.0",
+            "@person.karina.details.1",
+            "@person.karina.details.2",
+            "@person.karina.details.3",
+            "@person.karina.details.4"
+          ],
+          "inventory": "@person.karina.inventory"
+        }
+      }
+    ],
+    "allowWitnessAccusations": false,
+    "wrongExplanation": "@wrongExplanation"
+  },
+  "ru": {
+    "title": "Тишина в студии",
+    "difficulty": "Сложно",
+    "description": "Исчезла запись дебютного альбома. Кто оставил студию в тишине?",
+    "briefing": "После ночной сессии из проекта исчезли все дорожки дебютного альбома группы «Север». Другой финальной копии ещё не сделали. Пультовая оставалась открытой во время уборки. Один посетитель вошёл в неё и вскоре ушёл. Никто из очевидцев не смог рассмотреть его лицо.\n\nВ распоряжении следствия – цифровой отчёт, кадры наблюдения, найденный брелок и свежий след обуви. Проверьте показания, восстановите события и изучите личные дела участников. Музыканты рассчитывали на громкий дебют. Пока получилось подозрительно тихо.",
+    "when": "24.10.2026, 02:25",
+    "where": "«Третий дубль»",
+    "setting.0": "Пультовая студии «Третий дубль», городской музыкальный центр. Ночь с 23 на 24 октября 2026 года, 02:10–02:25.",
+    "wrongExplanation": "Выбранный человек действительно мог совпадать с частью примет, но совпадения не доказывают причастность. Проверяйте источники и время: не путайте сувенир с пропуском, цвет с материалом, а отсутствие алиби с доказательством вины.",
+    "explanation": "Дело раскрыто! Виновной оказалась Марина Власова. Группа «Север» пока не выпустила дебютный альбом, но музыканты уже договорились о новой сессии. Теперь резервная копия будет почти таким же важным участником группы, как барабанщик.\n\nКадры подтвердили серебристую флешку с синей крышкой, красный браслет с нотой и треугольный брелок. Форма и чёрная вставка совпали с найденным предметом; цвет не доказывал состав материала. Куртка, зелёная сумка, приблизительный рост и рисунок подошвы согласовались с данными Марины. Ирина тоже подходила по предметам и приметам, но её непрерывная запись в другом зале исключила пребывание в пультовой в 02:14–02:19.\n\nМарина считала, что её вклад в альбом не был должным образом отмечен. Вместо разговора она решила сорвать выпуск. Последующая проверка подтвердила причастность: Марина призналась. Спор об авторстве будет решаться отдельно; восстановление утраченной записи не гарантировано.\n\nКофе и зонт относились к общему холлу; лимонный запах объясняется уборкой; блёстки – оформлением вечера. Напев, наушники, кольцо, возможная наклейка кота, скрип и рука, в которой держали флешку, не дают надёжной идентификации. Ни брак, ни профессию, ни ведущую руку из этих наблюдений определять нельзя.",
+    "facts.blue-usb-cap.label": "Серебристая флешка с синей съёмной крышкой",
+    "facts.red-note-band.label": "Красный тканевый браслет с белой нотой",
+    "facts.triangle-keyring.label": "Треугольный брелок медного цвета с чёрной вставкой",
+    "facts.double-sleeve-stripe.label": "Две охристые полоски на левом рукаве серой куртки",
+    "facts.green-tote.label": "Тёмно-зелёная сумка с белой прямоугольной нашивкой",
+    "facts.height-compatible.label": "Рост 166–184 см",
+    "facts.studio-shoe.label": "Крупные диагональные канавки на подошве",
+    "facts.time-compatible.label": "Нет непрерывного алиби на 02:14–02:19",
+    "question.erased-debut:artem:a1": "Что вы видели?",
+    "answer.erased-debut:artem:a1": "За стеклом к компьютеру подошёл человек в серой куртке с капюшоном. На стол положил какую-то небольшую вещь. Я тогда больше переживал за спутанные кабели.",
+    "note.erased-debut:artem:a1": "Посетитель подошёл к компьютеру; предмет на столе.",
+    "question.erased-debut:artem:a2": "Что вы делали в тот момент?",
+    "answer.erased-debut:artem:a2": "Сматывал кабели в соседней комнате. Через стекло видел край стола и монитор. Лицо было отвёрнуто, капюшон закрывал волосы.",
+    "note.erased-debut:artem:a2": "Лицо не установлено.",
+    "question.erased-debut:artem:a3": "Что было на экране?",
+    "answer.erased-debut:artem:a3": "Сначала дорожки были видны, потом я вернулся за кабелем – шкала уже пустая. Думаю, посетитель просто свернул дорожки. У редактора столько кнопок, что я однажды выключил даже собственную уверенность.",
+    "note.erased-debut:artem:a3": "Пустая шкала; Артём предполагает, что дорожки скрыты.",
+    "question.erased-debut:artem:a4": "Что за вещь лежала на столе?",
+    "answer.erased-debut:artem:a4": "Серебристая флешка. Я видел, как человек снял ярко-синюю крышку и положил рядом. Потом забрал и её, и флешку.",
+    "note.erased-debut:artem:a4": "Серебристая флешка с синей съёмной крышкой.",
+    "question.erased-debut:artem:a5": "На фотографии видна та же флешка?",
+    "answer.erased-debut:artem:a5": "Да, вот синяя крышка лежит рядом с серебристым корпусом. У меня похожая, только оранжевая. Видеть флешку и знать, что с ней сделали, – разные вещи.",
+    "note.erased-debut:artem:a5": "Флешка подтверждена кадром; назначение неизвестно.",
+    "question.erased-debut:artem:a6": "Вы можете примерно оценить рост?",
+    "answer.erased-debut:artem:a6": "Средний или чуть выше среднего, но не очень высокий. На кадре рядом с мерной отметкой получается примерно 166–184 сантиметра. На глаз я бы так точно не сказал.",
+    "note.erased-debut:artem:a6": "Рост ориентировочно 166–184 см.",
+    "question.erased-debut:artem:a7": "Что было необычного в одежде?",
+    "answer.erased-debut:artem:a7": "Серая куртка, капюшон поднят. На рукаве мелькнули светлые полоски, но их количество я не запомнил.",
+    "note.erased-debut:artem:a7": "Серая куртка; полоски на рукаве.",
+    "question.erased-debut:artem:a8": "У посетителя были наушники?",
+    "answer.erased-debut:artem:a8": "На шее было что-то чёрное и округлое, возможно, наушники. Здесь у половины людей такие. У второй половины они где-то потерялись.",
+    "note.erased-debut:artem:a8": "Возможно, чёрные наушники на шее.",
+    "question.erased-debut:artem:a9": "Вы заметили, какой рукой он пользовался?",
+    "answer.erased-debut:artem:a9": "Флешку держал левой рукой. Но я не видел, какой рукой он обычно пишет. Я и сам сматываю кабели то одной, то другой.",
+    "note.erased-debut:artem:a9": "Предмет держал левой рукой; ведущая рука неизвестна.",
+    "question.erased-debut:artem:a10": "Отчёт подтверждает удаление, а не скрытие дорожек. Вы могли ошибиться?",
+    "answer.erased-debut:artem:a10": "Да, я видел только экран. Решил, что дорожки скрыли. Раз в отчёте подтверждено их удаление, значит, моё первое объяснение неверное. Что конкретно делал посетитель, я не видел.",
+    "note.erased-debut:artem:a10": "Дорожки удалены; Артём ошибся в объяснении.",
+    "witness.artem.name": "Артём",
+    "witness.artem.surname": "Соколов",
+    "witness.artem.role": "Стажёр звукорежиссёра",
+    "witness.artem.interviewTitle": "Опрос Артёма",
+    "witness.artem.introduction": "Я сматывал кабели в соседней комнате за стеклом. Когда посетитель подошёл к компьютеру, на экране ещё были дорожки. Я подумал, что он пришёл за своими файлами.",
+    "question.erased-debut:valentina:g1": "Что произошло у пультовой?",
+    "answer.erased-debut:valentina:g1": "Я убирала у двери. Подошёл человек, наклонился к лампе, а потом прошёл внутрь. На запястье была красная полоска с белым рисунком.",
+    "note.erased-debut:valentina:g1": "Красный браслет с белым рисунком.",
+    "question.erased-debut:valentina:g2": "Что вы слышали?",
+    "answer.erased-debut:valentina:g2": "Тихо напевал два-три звука. Потом за дверью стук клавиш. Никакого громкого спора я не слышала.",
+    "note.erased-debut:valentina:g2": "Напев; шум клавиатуры не доказывает удаление.",
+    "question.erased-debut:valentina:g3": "Кого-нибудь ещё видели поблизости?",
+    "answer.erased-debut:valentina:g3": "В холле стояли люди с кофе, один сушил зонт. Я просила не оставлять стаканчики на пульте. Пульт дорогой, кофе дешёвый, а сочетание очень дорогое.",
+    "note.erased-debut:valentina:g3": "Кофе и мокрый зонт в холле.",
+    "question.erased-debut:valentina:g4": "Что было изображено на браслете?",
+    "answer.erased-debut:valentina:g4": "Белая музыкальная нота. Ткань красная, завязана узлом. Я решила, что это пропуск исполнителя – нота же музыкальная.",
+    "note.erased-debut:valentina:g4": "Красный браслет с нотой; предположительно пропуск.",
+    "question.erased-debut:valentina:g5": "Вы разглядели рукав?",
+    "answer.erased-debut:valentina:g5": "Две короткие охристые полоски на левом рукаве ближе к запястью. На кадре у двери они такие же. Свет падал прямо на руку.",
+    "note.erased-debut:valentina:g5": "Серая куртка; две охристые полоски слева.",
+    "question.erased-debut:valentina:g6": "В каталоге указано, что браслет – сувенир, а не пропуск. Вы уверены в своём объяснении?",
+    "answer.erased-debut:valentina:g6": "Ох, нет. Ноту я узнала, а назначение додумала. Значит, браслет могли купить и гости. Не каждому с ноткой выдавать ключи от студии!",
+    "note.erased-debut:valentina:g6": "Браслет с нотой – сувенир, не пропуск.",
+    "question.erased-debut:valentina:g7": "Кто мог войти в пультовую?",
+    "answer.erased-debut:valentina:g7": "В холле дверь была открыта во время уборки. Я закончила и ушла в подсобку. Не раздавала разрешения входить к компьютеру.",
+    "note.erased-debut:valentina:g7": "Дверь открыта на время уборки; допуск не подтверждён.",
+    "question.erased-debut:valentina:g8": "Запомнили запах?",
+    "answer.erased-debut:valentina:g8": "Пахло чем-то цитрусовым. Но я только что протёрла ручку средством с запахом лимона. Это точно не повод искать любителя апельсинов.",
+    "note.erased-debut:valentina:g8": "Цитрусовый запах; вероятно, средство уборки.",
+    "question.erased-debut:valentina:g9": "Вы слышали скрип обуви?",
+    "answer.erased-debut:valentina:g9": "Один короткий писк был, когда человек прошёл. Могла скрипнуть подошва, а могла и дверь. У нас даже шкаф умеет подавать голос.",
+    "note.erased-debut:valentina:g9": "Писк в проходе; источник не установлен.",
+    "question.erased-debut:valentina:g10": "Мог ли кто-то пройти после вас?",
+    "answer.erased-debut:valentina:g10": "По записи видно, что в этот интервал прошёл один посетитель. Я сама после уборки не возвращалась. Станислав пришёл позже.",
+    "note.erased-debut:valentina:g10": "Наблюдение не заменяет проверку непрерывной записи.",
+    "witness.valentina.name": "Галина",
+    "witness.valentina.surname": "Белова",
+    "witness.valentina.role": "Ночная дежурная",
+    "witness.valentina.interviewTitle": "Опрос Галины",
+    "witness.valentina.introduction": "Я протирала дверную ручку, когда кто-то попросил включить настольную лампу. Руку разглядела отлично, а вот лицо было под капюшоном. В молодости преподавала музыку, теперь слежу, чтобы здесь хотя бы двери не скрипели в такт.",
+    "question.erased-debut:elena:e1": "Что вы заметили у гардероба?",
+    "answer.erased-debut:elena:e1": "Из пультовой вышел человек с сумкой. Доставал ключи, они звякнули о стойку. На связке качалось что-то треугольное, медное на вид.",
+    "note.erased-debut:elena:e1": "Треугольный медно-цветный предмет на ключах.",
+    "question.erased-debut:elena:e2": "Почему вы находились там?",
+    "answer.erased-debut:elena:e2": "Ждала такси и искала перчатку. Потом услышала, что проект пуст. Не успела даже попрощаться с альбомом.",
+    "note.erased-debut:elena:e2": "Елена находилась у гардероба.",
+    "question.erased-debut:elena:e3": "Вы рассмотрели человека?",
+    "answer.erased-debut:elena:e3": "Нет. Капюшон, поворот головы от меня, ещё и стойка заслоняла часть лица. Руки и сумку я видела гораздо лучше.",
+    "note.erased-debut:elena:e3": "Личность по внешности не установлена.",
+    "question.erased-debut:elena:e4": "Как выглядел брелок?",
+    "answer.erased-debut:elena:e4": "Плоский треугольник, тёплого медного цвета, с чёрным кусочком у края. Наверное, из меди – выглядит как старая монетка.",
+    "note.erased-debut:elena:e4": "Треугольный медно-цветный брелок с чёрной вставкой; материал предположительный.",
+    "question.erased-debut:elena:e5": "Как выглядела сумка?",
+    "answer.erased-debut:elena:e5": "Тёмно-зелёная, тканевая. На боку белая прямоугольная нашивка. На кадре у гардероба её видно лучше, чем мне тогда.",
+    "note.erased-debut:elena:e5": "Зелёная тканевая сумка с белой прямоугольной нашивкой.",
+    "question.erased-debut:elena:e6": "На найденном брелоке виден пластиковый край. Вы могли принять покрытие за медь?",
+    "answer.erased-debut:elena:e6": "Да. Цвет я запомнила, а материал угадала. Это тот треугольник с чёрной вставкой, который качался на ключах. На записи видно, что он упал у стойки.",
+    "note.erased-debut:elena:e6": "Брелок медно-цветный, с чёрной вставкой; сплав не установлен.",
+    "question.erased-debut:elena:e7": "На руке было что-нибудь ещё?",
+    "answer.erased-debut:elena:e7": "На правой руке блеснуло кольцо или перстень. На каком пальце – не успела заметить. Может, украшение, а может, обручальное кольцо.",
+    "note.erased-debut:elena:e7": "Кольцо или перстень; палец и семейное положение неизвестны.",
+    "question.erased-debut:elena:e8": "Вы заметили телефон?",
+    "answer.erased-debut:elena:e8": "В кармане на секунду мелькнул чехол с чем-то похожим на кота. Сейчас я не уверена: мог быть просто белый рисунок.",
+    "note.erased-debut:elena:e8": "Возможно, наклейка кота на чехле.",
+    "question.erased-debut:elena:e9": "На сумке было что-то ещё?",
+    "answer.erased-debut:elena:e9": "На ткани будто блестели крошечные точки. После концерта блёстки были везде. Даже на моём пальто, хотя я их не заказывала.",
+    "note.erased-debut:elena:e9": "Возможные блёстки на сумке; происхождение неизвестно.",
+    "question.erased-debut:elena:e10": "Было ли у кого-нибудь недовольство альбомом?",
+    "answer.erased-debut:elena:e10": "Мы спорили об оформлении, сроках и авторстве. Марина, Ирина и Брэд обсуждали свои вклады, а Виктор ругался из-за задержки расчёта. Разногласия не означают, что кто-то из них стёр запись.",
+    "note.erased-debut:elena:e10": "Несколько участников спорили о работе; мотив сам по себе ничего не доказывает.",
+    "witness.elena.name": "Елена",
+    "witness.elena.surname": "Крылова",
+    "witness.elena.role": "Вокалистка группы «Север»",
+    "witness.elena.interviewTitle": "Опрос Елены",
+    "witness.elena.introduction": "Я ждала такси у гардероба. Из пультовой вышел человек, ключи звякнули о стойку. Через несколько минут Стас сообщил, что проект пуст. Очень хочется, чтобы это был просто неудачный розыгрыш.",
+    "question.erased-debut:stanislav:s1": "Когда обнаружили пропажу?",
+    "answer.erased-debut:stanislav:s1": "В 02:25. Вернулся в пультовую, увидел пустой проект и остановил работу. Сначала думал, что открыли не тот сеанс, но название совпадало.",
+    "note.erased-debut:stanislav:s1": "Пропажу обнаружили в 02:25.",
+    "question.erased-debut:stanislav:s2": "Кто имел отношение к записи?",
+    "answer.erased-debut:stanislav:s2": "Музыканты, помощники, оформители и гости мастер-класса. В финальном списке авторов обсуждали несколько вкладов. После сессии никто не получал разрешения менять проект.",
+    "note.erased-debut:stanislav:s2": "Право присутствовать на вечере не равно разрешению менять запись.",
+    "question.erased-debut:stanislav:s3": "Что известно о компьютере?",
+    "answer.erased-debut:stanislav:s3": "Перед уходом я сохранил текущий проект. Отчёт фиксирует изменение состава проекта; архивной копии альбома ещё не сделали. Пустая шкала сама по себе ничего не объясняет.",
+    "note.erased-debut:stanislav:s3": "Нужен цифровой отчёт, а не догадка по экрану.",
+    "question.erased-debut:stanislav:s4": "Отчёт показывает удаление в 02:17. Это время достоверно?",
+    "answer.erased-debut:stanislav:s4": "Да. В отчёте уже приведено время, проверенное по единому времени здания. В 02:13 проект содержал 18 дорожек, в 02:17 произошла операция удаления, в 02:25 дорожек не осталось. Отчёт не называет человека.",
+    "note.erased-debut:stanislav:s4": "В 02:17 подтверждено удаление дорожек; не ошибка отображения.",
+    "question.erased-debut:stanislav:s5": "Флешка доказывает, что с неё удалили запись?",
+    "answer.erased-debut:stanislav:s5": "Нет. Накопитель мог быть нужен для собственных материалов. По отчёту нельзя установить его роль. Не будем превращать любую флешку в злодея.",
+    "note.erased-debut:stanislav:s5": "Связь флешки с удалением не установлена.",
+    "question.erased-debut:stanislav:s6": "След в коридоре мог оставить кто-нибудь другой?",
+    "answer.erased-debut:stanislav:s6": "Пол протёрли в 02:10. Камера показывает одного посетителя, который прошёл по этому участку в 02:14. Я вернулся с другой стороны, по коврику. След сняли до повторного прохода людей. По масштабу можно оценить ширину сохранившейся части, а по рисунку – сравнивать подошвы. Размер обуви не установить.",
+    "note.erased-debut:stanislav:s6": "Свежий след: крупные диагональные канавки; размер не установлен.",
+    "question.erased-debut:stanislav:s7": "Какой интервал нужно проверять в алиби?",
+    "answer.erased-debut:stanislav:s7": "По синхронизированным кадрам посетитель вошёл в 02:14 и вышел в 02:19. Удаление в 02:17 попадает внутрь. Если человек непрерывно был в другом помещении, он не мог быть этим посетителем.",
+    "note.erased-debut:stanislav:s7": "Критический интервал 02:14–02:19.",
+    "question.erased-debut:stanislav:s8": "Где вы сами находились?",
+    "answer.erased-debut:stanislav:s8": "У администратора. Видеозапись с 02:12 до 02:22 показывает, что я разбирал счета и не выходил. Артём был за стеклом, Галина ушла в подсобку, Елена ждала у гардероба. Их отдельные позиции тоже проверены.",
+    "note.erased-debut:stanislav:s8": "Позиции четырёх свидетелей проверены; не входят в реестр кандидатов.",
+    "question.erased-debut:stanislav:s9": "Можно ли восстановить альбом?",
+    "answer.erased-debut:stanislav:s9": "Готовой копии нет. Специалисты ещё проверят возможность восстановления. У музыкантов сохранились черновики и отдельные репетиционные записи, но это не тот альбом.",
+    "note.erased-debut:stanislav:s9": "Единственная финальная запись утрачена; восстановление не обещано.",
+    "question.erased-debut:stanislav:s10": "Что доказывает найденный треугольник?",
+    "answer.erased-debut:stanislav:s10": "Он связывает выходившего посетителя с брелоком из сувенирной серии. У многих есть такой же. Только сравнение с личными делами и временем даёт осмысленную версию.",
+    "note.erased-debut:stanislav:s10": "Сувенирная серия массовая; отдельная вещь не идентифицирует человека.",
+    "witness.stanislav.name": "Станислав",
+    "witness.stanislav.surname": "Рябов",
+    "witness.stanislav.role": "Звукорежиссёр студии",
+    "witness.stanislav.interviewTitle": "Опрос Станислава",
+    "witness.stanislav.introduction": "Я закончил сессию, потом ушёл разбирать счета у администратора. Вернулся – вместо нашего альбома на экране была тишина. Обычно тишина на записи бесплатная, но сегодня она нам дорого обошлась.",
+    "person.dmitry.details.0": "Рост 178 см",
+    "person.dmitry.details.1": "Размер обуви 42–43",
+    "person.dmitry.details.2": "Крепкое телосложение",
+    "person.dmitry.details.3": "Нет видимых татуировок, короткая борода и усы. Правша",
+    "person.dmitry.details.4": "Настроил тележку для аппаратуры, остался на открытой ночной программе.\n\nВ 02:12 виден у стойки с аппаратурой; в 02:21 там снова. Промежуток не подтверждён.",
+    "person.dmitry.name": "Дмитрий Кузнецов",
+    "person.dmitry.surname": "Кузнецов",
+    "person.dmitry.occupation": "Автомеханик. На слух различает многие неполадки двигателя, но перед ремонтом всегда проводит диагностику.",
+    "person.dmitry.biography": "Живёт с невестой. Восстанавливает велосипеды, увлекается китайской историей, смотрит хоккей. С техникой терпеливее, чем с инструкциями.",
+    "person.dmitry.inventory": "Серебристая флешка с синей съёмной крышкой.\nОднотонный синий шнурок вместо браслета.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nКофе, кольцо, чёрные наушники.",
+    "person.andrey.details.0": "Рост 181 см",
+    "person.andrey.details.1": "Размер обуви 43–44",
+    "person.andrey.details.2": "Подтянутое телосложение",
+    "person.andrey.details.3": "Без бороды и усов, без видимых татуировок. Левша",
+    "person.andrey.details.4": "Привёз материалы для оформления и ждал расписку.\n\nПодпись о доставке в 02:09; вышел на улицу в 02:23. Между отметками местонахождение не установлено.",
+    "person.andrey.name": "Андрей Волков",
+    "person.andrey.surname": "Волков",
+    "person.andrey.occupation": "Курьер. Развозит посылки и заранее уточняет у получателей, когда им удобно принять заказ.",
+    "person.andrey.biography": "Холост. По выходным ходит в походы. Болеет за ХК «Маяк». Рюкзак меняет примерно раз в три обещания.",
+    "person.andrey.inventory": "Чёрная флешка без съёмной крышки.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nПоходные кроссовки с диагональными канавками.\n\nЗонт, скрип обуви.",
+    "person.viktor.details.0": "Рост 182 см",
+    "person.viktor.details.1": "Размер обуви 43–44",
+    "person.viktor.details.2": "Среднее телосложение",
+    "person.viktor.details.3": "Короткая светлая борода и усы, без видимых татуировок. Правша",
+    "person.viktor.details.4": "Приглашён обсудить акустическую планировку; посетил музыкальный вечер.\n\nВ 02:11 забрал папку на регистрации, в 02:22 вызвал такси. Где был в промежутке, неизвестно.",
+    "person.viktor.name": "Виктор Орлов",
+    "person.viktor.surname": "Орлов",
+    "person.viktor.occupation": "Архитектор. Проектирует здания. Прежде чем закончить планировку, проверяет, как людям будет удобно перемещаться между помещениями.",
+    "person.viktor.biography": "Разведён. Рисует городские пейзажи, читает о китайской истории. Любит наброски интерьеров, даже когда его пригласили слушать музыку.",
+    "person.viktor.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nКруглый деревянный брелок.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nЦитрусовый запах, зонт.",
+    "person.sergey.details.0": "Рост 176 см",
+    "person.sergey.details.1": "Размер обуви 41–42",
+    "person.sergey.details.2": "Среднее телосложение",
+    "person.sergey.details.3": "Короткая каштановая борода и усы, без видимых татуировок. Правша",
+    "person.sergey.details.4": "Выставлял восстановленную мебель и участвовал в вечерней мастерской.\n\nКамера общего холла отмечает его в 02:10 и 02:20; в критическом интервале вне кадра.",
+    "person.sergey.name": "Сергей Морозов",
+    "person.sergey.surname": "Морозов",
+    "person.sergey.occupation": "Реставратор. Перед началом реставрации изучает материал и отмечает повреждения, чтобы сохранить как можно больше подлинных деталей.",
+    "person.sergey.biography": "Женат. Реставрирует мебель, играет в настольные игры, интересуется историей. Утверждает, что у старого стула характер сложнее, чем у заказчика.",
+    "person.sergey.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с однотонными рукавами.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nКольцо, блёстки, кофе.",
+    "person.fatima.details.0": "Рост 174 см",
+    "person.fatima.details.1": "Размер обуви 38–39",
+    "person.fatima.details.2": "Среднее телосложение",
+    "person.fatima.details.3": "Без видимых татуировок, носит очки для чтения. Правша",
+    "person.fatima.details.4": "Играла на фортепиано во время любительского концерта.\n\nВ 02:08 покинула комнату отдыха; в 02:23 была на регистрации. Непрерывной записи нет.",
+    "person.fatima.name": "Фатима Алиева",
+    "person.fatima.surname": "Алиева",
+    "person.fatima.occupation": "Врач. Принимает пациентов и объясняет им результаты обследований простыми словами.",
+    "person.fatima.biography": "Замужем. Играет на фортепиано, любит спокойные прогулки и короткие списки дел. На репетиции всегда приходит с запасом времени.",
+    "person.fatima.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nБордовая сумка без нашивки.\nКроссовки с диагональными канавками.\n\nКольцо, цитрусовый запах, напев.",
+    "person.anna.details.0": "Рост 162 см",
+    "person.anna.details.1": "Размер обуви 37–38",
+    "person.anna.details.2": "Стройное телосложение",
+    "person.anna.details.3": "Без видимых татуировок, небольшие серьги. Левша",
+    "person.anna.details.4": "Помогала переводить тексты для буклета; осталась на встречу участников.\n\nОтправила перевод в 02:10, но письмо не подтверждает местонахождение в следующие минуты.",
+    "person.anna.name": "Анна Лебедева",
+    "person.anna.surname": "Лебедева",
+    "person.anna.occupation": "Переводчик. Переводит тексты и сверяет спорные выражения с оригиналом. Особенно тщательно подбирает слова для диалогов.",
+    "person.anna.biography": "Замужем. Переводит детские книги, интересуется китайской историей. Собирает странные опечатки, но не коллекционирует чужие ошибки вслух.",
+    "person.anna.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nЗонт, кольцо, наклейка кота.",
+    "person.denis.details.0": "Рост 172 см",
+    "person.denis.details.1": "Размер обуви 41–42",
+    "person.denis.details.2": "Коренастое телосложение",
+    "person.denis.details.3": "Без видимых татуировок, короткая щетина. Правша",
+    "person.denis.details.4": "Обеспечивал ночной буфет и посетил общий музыкальный мастер-класс.\n\nВ 02:11 закончил выдачу заказов; следующая отметка в 02:24. Никто не подтверждает его положение в 02:14–02:19.",
+    "person.denis.name": "Денис Данилов",
+    "person.denis.surname": "Данилов",
+    "person.denis.occupation": "Повар. Готовит блюда на заказ и следит, чтобы все за одним столиком получили горячее одновременно.",
+    "person.denis.biography": "Женат. Печёт хлеб для друзей, хранит рецепты в отдельной папке. Считает, что лучшее сопровождение песни – свежая булочка.",
+    "person.denis.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nШирокие кеды с плоской подошвой и поперечными полосами.\n\nКофе, кольцо, напев.",
+    "person.irina.details.0": "Рост 176 см",
+    "person.irina.details.1": "Размер обуви 39–40",
+    "person.irina.details.2": "Среднее телосложение",
+    "person.irina.details.3": "На правом предплечье маленькая татуировка музыкальной ноты. Правша",
+    "person.irina.details.4": "Вела отчётность вечера и играла в ансамбле.\n\nПодтверждённое алиби: 02:13–02:21 непрерывно видна на видеозаписи расчёта кассы в отдельном зале с единственным выходом. Не покидала стол.",
+    "person.irina.name": "Ирина Петрова",
+    "person.irina.surname": "Петрова",
+    "person.irina.occupation": "Бухгалтер. Сверяет платежи с документами и готовит отчётность. Замечает даже небольшие расхождения в суммах.",
+    "person.irina.biography": "Разведена. Играет в любительском оркестре, увлекается китайской историей. Любит точные расписания и не любит выражение «плюс-минус».",
+    "person.irina.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nКольцо, кофе, напев.",
+    "person.marina.details.0": "Рост 173 см",
+    "person.marina.details.1": "Размер обуви 38–39",
+    "person.marina.details.2": "Стройное телосложение",
+    "person.marina.details.3": "Длинные фиолетовые волосы, без видимых татуировок. Правша",
+    "person.marina.details.4": "Оформила сцену и помогала с ранней демозаписью группы.\n\nВ 02:11 видна у стола оформления, в 02:22 – в общем холле. Утверждает, что отдыхала, но непрерывного подтверждения нет.",
+    "person.marina.name": "Марина Власова",
+    "person.marina.surname": "Власова",
+    "person.marina.occupation": "Флорист. Составляет букеты и подбирает растения для оформления залов. Знает, какие цветы дольше простоят без воды.",
+    "person.marina.biography": "Живёт с партнёром. Выращивает орхидеи, интересуется китайской историей, болеет за «Маяк». В свободное время сочиняет мелодии и записывает наброски.",
+    "person.marina.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой (виден на снимке регистрации, после события не предъявлен).\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nЦитрусовый запах, кофе, кольцо, наклейка кота.",
+    "person.mikhail.details.0": "Рост 177 см",
+    "person.mikhail.details.1": "Размер обуви 42–43",
+    "person.mikhail.details.2": "Среднее телосложение",
+    "person.mikhail.details.3": "Без татуировок, прямоугольные очки. Правша",
+    "person.mikhail.details.4": "Показывал стенд акустических измерений.\n\nВ 02:12 был у стенда, в 02:20 забрал пальто; промежуток не подтверждён.",
+    "person.mikhail.name": "Михаил Смирнов",
+    "person.mikhail.surname": "Смирнов",
+    "person.mikhail.occupation": "Инженер. Проверяет расчёты и чертежи, а после испытаний вносит поправки в проект.",
+    "person.mikhail.biography": "Женат. Ухаживает за комнатными растениями и любит головоломки. Выражение «ещё один горшок» дома уже считается угрозой свободному месту.",
+    "person.mikhail.inventory": "Серебристая флешка с синей съёмной крышкой.\nСерый тканевый браслет.\nПрямоугольный металлический брелок.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nКофе, зонт, чёрные наушники.",
+    "person.alex.details.0": "Рост 175 см",
+    "person.alex.details.1": "Размер обуви 41–42",
+    "person.alex.details.2": "Худощавое телосложение",
+    "person.alex.details.3": "Без видимых татуировок, тонкие круглые очки. Правша",
+    "person.alex.details.4": "Помогал с расписанием и экраном общего зала.\n\nВ 02:10 был у проектора, в 02:20 снова попал на запись. Между отметками данных нет.",
+    "person.alex.name": "Алекс Миллер",
+    "person.alex.surname": "Миллер",
+    "person.alex.occupation": "Программист. Пишет программы и разбирает сообщения об ошибках. Сначала старается воспроизвести сбой сам.",
+    "person.alex.biography": "Холост. Изучает астрономию и смотрит хоккей. Предпочитает сухой юмор и чёрный кофе, желательно без обновлений посреди работы.",
+    "person.alex.inventory": "Чёрный накопитель с выдвижным разъёмом.\nКрасный тканевый браслет с белой нотой.\nКруглый резиновый брелок.\nСерая куртка с двумя охристыми полосками слева.\nЧёрный рюкзак.\nКроссовки с диагональными канавками.\n\nКофе, чёрные наушники, наклейка кота.",
+    "person.pavel.details.0": "Рост 180 см",
+    "person.pavel.details.1": "Размер обуви 43–44",
+    "person.pavel.details.2": "Среднее телосложение",
+    "person.pavel.details.3": "Седина на висках, тонкие усы, без видимых татуировок. Правша",
+    "person.pavel.details.4": "Привёл школьный ансамбль на дневную репетицию, вечером остался на концерт взрослых.\n\nПодтверждённое алиби: 02:13–02:20 непрерывно участвует в записанной беседе в комнате интервью с единственным входом.",
+    "person.pavel.name": "Павел Фролов",
+    "person.pavel.surname": "Фролов",
+    "person.pavel.occupation": "Учитель. Готовит уроки и придумывает для учеников задачи с несколькими способами решения.",
+    "person.pavel.biography": "Женат. Ведёт школьный шахматный кружок, увлекается китайской историей. Считает, что любой спор можно решить расписанием – если сначала найти расписание.",
+    "person.pavel.inventory": "Белый накопитель без крышки.\nЖёлтый бумажный браслет.\nДеревянный круглый брелок.\nТёмно-синее пальто.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nКольцо, напев, зонт.",
+    "person.zoya.details.0": "Рост 157 см",
+    "person.zoya.details.1": "Размер обуви 36–37",
+    "person.zoya.details.2": "Среднее телосложение",
+    "person.zoya.details.3": "Седые короткие волосы, без видимых татуировок. Правша",
+    "person.zoya.details.4": "Организовала литературно-музыкальный стол и запись чтения стихов.\n\nВ 02:11 вернула книги, в 02:24 находилась у выхода; промежуток не подтверждён.",
+    "person.zoya.name": "Зоя Зимина",
+    "person.zoya.surname": "Зимина",
+    "person.zoya.occupation": "Библиотекарь. Ведёт каталог и помогает читателям найти книгу, даже если они помнят только сюжет.",
+    "person.zoya.biography": "Вдова. Проводит литературные встречи, пьёт кофе с корицей. Уверена, что библиотечная тишина полезнее большинства музыкальных пауз.",
+    "person.zoya.inventory": "Серебристая флешка с синей съёмной крышкой.\nОднотонный серый браслет.\nДеревянный брелок в форме книги.\nСливовое пальто.\nЗелёная сумка с белой прямоугольной нашивкой.\nМягкие туфли с гладкой подошвой.\n\nКофе, кольцо, зонт.",
+    "person.lina.details.0": "Рост 171 см",
+    "person.lina.details.1": "Размер обуви 38–39",
+    "person.lina.details.2": "Худощавое телосложение",
+    "person.lina.details.3": "Без видимых татуировок, небольшое кольцо в ухе. Левша",
+    "person.lina.details.4": "Сшила сувенирные чехлы и помогала продавать мерч.\n\nЗакрыла стол продаж в 02:12; в 02:22 забрала пакет. Между событиями не наблюдалась.",
+    "person.lina.name": "Лина Миронова",
+    "person.lina.surname": "Миронова",
+    "person.lina.occupation": "Дизайнер. Обсуждает с заказчиками будущий проект и готовит несколько вариантов оформления.",
+    "person.lina.biography": "Не замужем. Шьёт одежду для кукол, интересуется китайской историей. Умеет исправлять чужие костюмы за пять минут, свои – за неделю.",
+    "person.lina.inventory": "Розовая флешка с несъёмным корпусом.\nКрасный тканевый браслет с белой нотой.\nБрелок в форме ножниц.\nСерая куртка с двумя охристыми полосками слева.\nЗелёная сумка с белой прямоугольной нашивкой.\nКроссовки с диагональными канавками.\n\nБлёстки, кольцо, наклейка кота.",
+    "person.nikita.details.0": "Рост 160 см",
+    "person.nikita.details.1": "Размер обуви 39–40",
+    "person.nikita.details.2": "Худощавое телосложение",
+    "person.nikita.details.3": "Без бороды и усов, без видимых татуировок. Правша",
+    "person.nikita.details.4": "Фотографировал вечер под присмотром взрослого; задержался до окончания программы.\n\nВ 02:12 снимал общий зал, в 02:20 выгружал фотографии у стойки; промежуток не подтверждён.",
+    "person.nikita.name": "Никита Белов",
+    "person.nikita.surname": "Белов",
+    "person.nikita.occupation": "Фотограф. Снимает людей и городские события. После съёмки отбирает кадры и выравнивает цвет.",
+    "person.nikita.biography": "Школьник, начинающий фотограф. Снимает птиц и концерты, любит хоккей. Может ждать нужный кадр час, но не бутерброд.",
+    "person.nikita.inventory": "Чёрная флешка без крышки.\nСиний браслет без символа.\nКвадратный пластмассовый брелок.\nСерая куртка с двумя охристыми полосками слева.\nБежевый фоторюкзак.\nКеды с мелким сетчатым рисунком подошвы.\n\nЧёрные наушники, наклейка кота, зонт.",
+    "person.oleg.details.0": "Рост 195 см",
+    "person.oleg.details.1": "Размер обуви 44–45",
+    "person.oleg.details.2": "Крепкое телосложение",
+    "person.oleg.details.3": "Без видимых татуировок, короткие усы. Левша",
+    "person.oleg.details.4": "Подключал освещение площадки и остался помочь со сворачиванием оборудования.\n\nВ 02:11 сдал инструмент, в 02:22 отмечен у склада; непрерывного подтверждения нет.",
+    "person.oleg.name": "Олег Зайцев",
+    "person.oleg.surname": "Зайцев",
+    "person.oleg.occupation": "Электрик. Прокладывает кабель, устанавливает светильники и проверяет состояние проводки.",
+    "person.oleg.biography": "Женат. Мастерит деревянные модели, интересуется историей и хоккеем. Чинит чужие вещи сразу, свои – когда они уже начинают напоминать музейные экспонаты.",
+    "person.oleg.inventory": "Красная флешка без съёмной крышки.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСиняя рабочая куртка.\nЗелёная сумка с белой прямоугольной нашивкой.\nРабочие ботинки с крупными прямыми шашками.\n\nСкрип обуви, кольцо, кофе.",
+    "person.maya.details.0": "Рост 164 см",
+    "person.maya.details.1": "Размер обуви 37–38",
+    "person.maya.details.2": "Стройное телосложение",
+    "person.maya.details.3": "Без видимых татуировок, носит круглые серьги. Правша",
+    "person.maya.details.4": "Иллюстрировала афишу, затем участвовала в записанном мастер-классе.\n\nПодтверждённое алиби: 02:13–02:21 непрерывно видна на видеозаписи демонстрации рисования в отдельной комнате.",
+    "person.maya.name": "Майя Новикова",
+    "person.maya.surname": "Новикова",
+    "person.maya.occupation": "Художник. Работает над картинами по собственным эскизам. Перед началом работы пробует сочетания красок на бумаге.",
+    "person.maya.biography": "Не замужем. Иллюстрирует сказки и читает о китайской истории. Любит рисовать людей, которые не просят «сделать ещё чуть-чуть покрасивее».",
+    "person.maya.inventory": "Серебристая флешка с синей съёмной крышкой.\nФиолетовая лента.\nКруглый брелок с котом.\nБирюзовый кардиган.\nЗелёная сумка с белой прямоугольной нашивкой.\nКеды с ровной подошвой.\n\nБлёстки, наклейка кота, цитрусовый запах.",
+    "person.diana.details.0": "Рост 168 см",
+    "person.diana.details.1": "Размер обуви 39–40",
+    "person.diana.details.2": "Стройное телосложение",
+    "person.diana.details.3": "Тёмная кожа с тёплым коричневым подтоном, короткие чёрные пружинистые кудри, карие глаза, очков нет, нет видимых татуировок. Левша",
+    "person.diana.details.4": "Брала интервью о местных музыкантах, оставалась после концерта.\n\nЗакончила интервью в 02:12, следующая отметка у стойки в 02:21. Алиби на весь интервал нет.",
+    "person.diana.name": "Диана Ларина",
+    "person.diana.surname": "Ларина",
+    "person.diana.occupation": "Журналист. Берёт интервью и проверяет детали будущей статьи по нескольким источникам.",
+    "person.diana.biography": "Живёт одна. Ведёт колонку о путешествиях, любит городские легенды и хоккей. В блокноте всегда есть запасной вопрос и ни одной свободной страницы.",
+    "person.diana.inventory": "Красный накопитель с поворотной крышкой.\nЗелёный браслет.\nТреугольный медно-цветный брелок с чёрной вставкой.\nСерая куртка с двумя охристыми полосками слева.\nКоричневая кожаная сумка.\nКроссовки с диагональными канавками.\n\nКофе, зонт, чёрные наушники.",
+    "person.brad.details.0": "Рост 183 см",
+    "person.brad.details.1": "Размер обуви 43–44",
+    "person.brad.details.2": "Крупное телосложение",
+    "person.brad.details.3": "Светлая кожа, короткие светло-рыжие волосы, серо-голубые глаза, чисто выбрит, веснушки, без видимых татуировок. Правша",
+    "person.brad.details.4": "Согласовывал аренду оборудования; принёс пластинки для музыкальной выставки.\n\nВ 02:10 разговаривал с организатором, в 02:23 вернулся за пластинками. Промежуток не подтверждён.",
+    "person.brad.name": "Брэд Паркер",
+    "person.brad.surname": "Паркер",
+    "person.brad.occupation": "Менеджер. Распределяет задачи в команде и договаривается с заказчиками о сроках.",
+    "person.brad.biography": "Женат. Коллекционирует винил и смотрит хоккей. Умеет обсуждать бюджет так долго, что плейлист успевает закончиться дважды.",
+    "person.brad.inventory": "Чёрный накопитель с поворотным корпусом.\nКрасный тканевый браслет с белой нотой.\nТреугольный медно-цветный брелок с чёрной вставкой.\nТёмно-коричневая куртка.\nЗелёная сумка с белой прямоугольной нашивкой.\nКожаные ботинки с гладкой пяткой.\n\nКольцо, кофе, скрип обуви.",
+    "person.karina.details.0": "Рост 169 см",
+    "person.karina.details.1": "Размер обуви 39–40",
+    "person.karina.details.2": "Среднее телосложение",
+    "person.karina.details.3": "Светлая кожа с веснушками, медно-рыжее каре до подбородка, голубые глаза, без видимых татуировок. Правша",
+    "person.karina.details.4": "Привезла десерты и помогала на заключительной дегустации.\n\nПодтверждённое алиби: 02:13–02:22 непрерывно видна на видео дегустации в отдельной комнате, не покидает стол.",
+    "person.karina.name": "Карина Мирская",
+    "person.karina.surname": "Мирская",
+    "person.karina.occupation": "Кондитер. Готовит десерты на заказ и рисует эскизы украшений для тортов.",
+    "person.karina.biography": "Живёт с партнёром. Готовит десерты для городских ярмарок, увлекается китайской историей. Всегда берёт запас печенья, потому что «на пробу» уходит половина.",
+    "person.karina.inventory": "Серебристая флешка с синей съёмной крышкой.\nКрасный тканевый браслет с белой нотой.\nКруглый брелок в форме печенья.\nСерая куртка с двумя охристыми полосками слева.\nКремовый короб для заказов вместо зелёной сумки.\nКроссовки с диагональными канавками.\n\nЦитрусовый запах, кольцо, напев.",
+    "evidence.studio-incident-report.title": "Цифровой отчёт",
+    "evidence.studio-incident-report.description": "Отчёт о состоянии проекта «Север – дебютный альбом» и снимок пустой временной шкалы. Время сверено с системой здания.",
+    "evidence.studio-incident-report.miss": "Дополнительных различимых деталей нет.",
+    "evidence.studio-incident-report.ruler": "Измерить можно лист, но не момент удаления. Время уже указано в отчёте.",
+    "evidence.studio-incident-report.microscope": "Распечатка не хранит данные проекта. Микроскоп покажет волокна бумаги, но не действия посетителя.",
+    "evidence.studio-incident-report.internet": "Название редактора не устанавливает личность посетителя. Для этого нужны материалы конкретного происшествия.",
+    "evidence.studio-incident-report.u1a.title": "Дорожки удалены",
+    "evidence.studio-incident-report.u1a.description": "В 02:13 было 18 дорожек. Отчёт фиксирует удаление дорожек активного проекта, а не скрытие или отключение звука. В 02:25 дорожек не осталось.",
+    "evidence.studio-incident-report.u1b.title": "Время сверено",
+    "evidence.studio-incident-report.u1b.description": "02:17. Время сверено с единой системой здания.",
+    "evidence.studio-camera-sheet.title": "Кадры наблюдения",
+    "evidence.studio-camera-sheet.description": "Подборка кадров с камер у пультовой, рабочего стола и гардероба. На исходной непрерывной записи лицо посетителя не видно.",
+    "evidence.studio-camera-sheet.miss": "Дополнительных различимых деталей нет.",
+    "evidence.studio-camera-sheet.ruler": "Перспектива не позволяет измерить предмет. Нужна мерная отметка в кадре.",
+    "evidence.studio-camera-sheet.microscope": "Это кадры, а не образцы ткани или металла. Больше информации в пикселях не появится.",
+    "evidence.studio-camera-sheet.internet": "Нужен читаемый рисунок.",
+    "evidence.studio-camera-sheet.u2a.title": "Серебристая флешка",
+    "evidence.studio-camera-sheet.u2a.description": "Серебристый корпус, ярко-синяя крышка лежит отдельно.",
+    "evidence.studio-camera-sheet.u2b.title": "Сувенирный браслет",
+    "evidence.studio-camera-sheet.u2b.description": "По каталогу фестиваля красный браслет с белой нотой свободно продавался как сувенир. Официальный пропуск – белая карточка с текстом.",
+    "evidence.studio-camera-sheet.u2b.previewTitle": "Белая нота",
+    "evidence.studio-camera-sheet.u2b.preview": "На красном браслете белая нота. Можно проверить рисунок по каталогу фестиваля.",
+    "evidence.studio-camera-sheet.u2c.title": "Полоски на рукаве",
+    "evidence.studio-camera-sheet.u2c.description": "Две короткие охристые полоски на левом рукаве серой куртки.",
+    "evidence.studio-camera-sheet.u2d.title": "Зелёная сумка",
+    "evidence.studio-camera-sheet.u2d.description": "Тёмно-зелёная ткань, белая прямоугольная нашивка без текста.",
+    "evidence.studio-camera-sheet.u2e.title": "Рост 166–184 см",
+    "evidence.studio-camera-sheet.u2e.description": "С учётом метки, обуви и погрешности перспективы рост ориентировочно 166–184 см.",
+    "evidence.studio-camera-sheet.u2e.previewTitle": "Мерная шкала",
+    "evidence.studio-camera-sheet.u2e.preview": "На дверном проёме есть мерная шкала.",
+    "evidence.studio-camera-sheet.u2f.title": "Непрерывная запись",
+    "evidence.studio-camera-sheet.u2f.description": "02:14–02:19. На непрерывной записи один посетитель. Он проходит по участку со следом, при выходе у стойки падает брелок.",
+    "evidence.studio-keyring.title": "Брелок у гардероба",
+    "evidence.studio-keyring.description": "Под металлической стойкой найден плоский треугольный брелок. Специалист передал обзорную фотографию и макроснимок повреждённого края.",
+    "evidence.studio-keyring.miss": "Дополнительных различимых деталей нет.",
+    "evidence.studio-keyring.ruler": "Ширина около 35 мм. Размер обычен для сувенирного брелока, владельца не установить.",
+    "evidence.studio-keyring.microscope": "Для сравнения материала нужен повреждённый край.",
+    "evidence.studio-keyring.internet": "Похожие треугольные брелоки продавались на музыкальном фестивале. Серия массовая, сведений об отдельных покупателях нет.",
+    "evidence.studio-keyring.u3a.title": "Треугольный брелок",
+    "evidence.studio-keyring.u3a.description": "Треугольник медного цвета, чёрная вставка, разомкнувшееся кольцо. Совпадает с предметом на кадре по форме.",
+    "evidence.studio-keyring.u3b.title": "Слой под покрытием",
+    "evidence.studio-keyring.u3b.description": "На краю виден тёмный полимерный слой под покрытием. Предмет не выглядит цельным куском меди. Точный состав металлической части не установлен.",
+    "evidence.studio-keyring.u3b.previewTitle": "Повреждённый край",
+    "evidence.studio-keyring.u3b.preview": "Покрытие на углу повреждено. Можно изучить макроснимок края.",
+    "evidence.studio-footprint.title": "След у пультовой",
+    "evidence.studio-footprint.description": "На только что протёртом участке пола остался свежий отпечаток обуви. Место закрыли до повторного прохода посетителей.",
+    "evidence.studio-footprint.miss": "Дополнительных различимых деталей нет.",
+    "evidence.studio-footprint.ruler": "Для измерения нужен масштаб в плоскости следа.",
+    "evidence.studio-footprint.microscope": "Есть фотография, а не образец грязи. Химический состав по увеличению не установить.",
+    "evidence.studio-footprint.internet": "Подобный рисунок встречается у нескольких моделей. По нему нельзя определить марку или конкретного владельца.",
+    "evidence.studio-footprint.u4a.title": "Диагональные канавки",
+    "evidence.studio-footprint.u4a.description": "Крупные диагональные канавки. Такой рисунок распространён у городских кроссовок.",
+    "evidence.studio-footprint.u4b.title": "Частичный след",
+    "evidence.studio-footprint.u4b.description": "Сохранилось около 19 см следа. Пятка не отпечаталась, поэтому полную длину подошвы и размер обуви установить нельзя.",
+    "evidence.studio-footprint.u4b.previewTitle": "Шкала на плитке",
+    "evidence.studio-footprint.u4b.preview": "Рядом со следом лежит масштабная линейка."
+  },
+  "en": {
+    "title": "Silence in the Studio",
+    "difficulty": "Hard",
+    "description": "The debut album recording is gone. Who left the studio in silence?",
+    "briefing": "After a late-night session, every track on Sever's debut album vanished from the project. No second copy of the final recording had been made yet. The control room was left open during cleaning. One visitor went in and left shortly afterwards. Nobody got a good look at their face.\n\nYou have a digital report, camera footage, a lost key fob and a fresh shoe print. Check the statements, reconstruct events and study the participants' files. The musicians hoped to make a big noise with their debut. So far it's suspiciously quiet.",
+    "when": "24 Oct 2026, 02:25",
+    "where": "Take Three",
+    "setting.0": "Control room, Take Three studio, City Music Centre. Night of 23–24 October 2026, 02:10–02:25.",
+    "wrongExplanation": "The person you chose may match some details, but those similarities don't prove involvement. Check the sources and times. Don't mistake a souvenir for a pass, colour for material or a missing alibi for proof of guilt.",
+    "explanation": "Case solved! Marina Vlasova was responsible. Sever haven't released their debut album yet, but they've already booked another session. From now on a backup will be almost as important a member of the band as the drummer.\n\nThe footage confirmed a silver USB drive with a blue cap, a red wristband with a note and a triangular fob. Its shape and black insert matched the recovered item, but the colour didn't prove its composition. The jacket, green bag, estimated height and tread all matched Marina's file. Irina matched the objects and physical clues too, but continuous footage in another hall ruled her out between 02:14 and 02:19.\n\nMarina felt her contribution to the album hadn't been properly recognised. Instead of discussing it she decided to derail the release. Further investigation confirmed her involvement and she confessed. The credits dispute will be settled separately. Recovery of the recording isn't guaranteed.\n\nThe coffee and umbrella were in the shared lobby. The lemon scent came from cleaning and the glitter from the decorations. The humming, headphones, ring, possible cat sticker, squeak and hand holding the drive identify nobody reliably. They don't establish marital status, occupation or handedness.",
+    "facts.blue-usb-cap.label": "Silver drive with detachable blue cap",
+    "facts.red-note-band.label": "Red fabric wristband with a white note",
+    "facts.triangle-keyring.label": "Copper-coloured triangular fob with black insert",
+    "facts.double-sleeve-stripe.label": "Two ochre stripes on the left sleeve of a grey jacket",
+    "facts.green-tote.label": "Dark green tote with white rectangular patch",
+    "facts.height-compatible.label": "Height 166–184 cm",
+    "facts.studio-shoe.label": "Broad diagonal grooves on the sole",
+    "facts.time-compatible.label": "No continuous alibi for 02:14–02:19",
+    "question.erased-debut:artem:a1": "What did you see?",
+    "answer.erased-debut:artem:a1": "Through the glass I saw someone in a grey hooded jacket walk up to the computer and put something small on the desk. I was more worried about my tangled cables at the time.",
+    "note.erased-debut:artem:a1": "Visitor approached the computer and set something on the desk.",
+    "question.erased-debut:artem:a2": "What were you doing then?",
+    "answer.erased-debut:artem:a2": "Coiling cables in the next room. I could see the edge of the desk and the monitor through the glass. The visitor was facing away, hair hidden under the hood.",
+    "note.erased-debut:artem:a2": "Face unidentified.",
+    "question.erased-debut:artem:a3": "What was on the screen?",
+    "answer.erased-debut:artem:a3": "At first I could see the tracks. When I went back for a cable, the timeline was empty. I think the visitor just collapsed the tracks. That editor has so many buttons I once managed to switch off my own confidence.",
+    "note.erased-debut:artem:a3": "Empty timeline. Artyom thinks the tracks were hidden.",
+    "question.erased-debut:artem:a4": "What was that thing on the desk?",
+    "answer.erased-debut:artem:a4": "A silver USB drive. I saw the person take off its bright blue cap and set it down beside it. They took both the cap and the drive with them.",
+    "note.erased-debut:artem:a4": "Silver USB drive with a detachable blue cap.",
+    "question.erased-debut:artem:a5": "Is that the same drive in the picture?",
+    "answer.erased-debut:artem:a5": "Yes, there's the blue cap next to the silver casing. I have a similar one, only orange. Seeing a drive and knowing what someone did with it are two different things.",
+    "note.erased-debut:artem:a5": "Drive confirmed on camera. Purpose unknown.",
+    "question.erased-debut:artem:a6": "Can you estimate their height?",
+    "answer.erased-debut:artem:a6": "Average or just above, but not very tall. Judging by the marks in the picture, about 166–184 cm. I couldn't have been that precise by eye.",
+    "note.erased-debut:artem:a6": "Estimated height 166–184 cm.",
+    "question.erased-debut:artem:a7": "Anything unusual about their clothes?",
+    "answer.erased-debut:artem:a7": "Grey jacket, hood up. I caught a glimpse of light stripes on a sleeve, but I can't remember how many.",
+    "note.erased-debut:artem:a7": "Grey jacket with stripes on a sleeve.",
+    "question.erased-debut:artem:a8": "Was the visitor wearing headphones?",
+    "answer.erased-debut:artem:a8": "Something black and round around the neck, possibly headphones. Half the people here have some. The other half have lost theirs.",
+    "note.erased-debut:artem:a8": "Possibly black headphones around the neck.",
+    "question.erased-debut:artem:a9": "Did you notice which hand they used?",
+    "answer.erased-debut:artem:a9": "They held the drive in their left hand. But I've never seen which hand they write with. Even I switch hands when I coil cables.",
+    "note.erased-debut:artem:a9": "Item held in left hand. Dominant hand unknown.",
+    "question.erased-debut:artem:a10": "The report confirms the tracks were deleted, not hidden. Could you have been mistaken?",
+    "answer.erased-debut:artem:a10": "Yes, I only saw the screen. I assumed the tracks were hidden. If the report confirms they were deleted, my first explanation was wrong. I didn't see exactly what the visitor did.",
+    "note.erased-debut:artem:a10": "Tracks deleted. Artyom misinterpreted what he saw.",
+    "witness.artem.name": "Artyom",
+    "witness.artem.surname": "Sokolov",
+    "witness.artem.role": "Trainee sound engineer",
+    "witness.artem.interviewTitle": "Interview with Artyom",
+    "witness.artem.introduction": "I was coiling cables behind the glass in the next room. When the visitor approached the computer, the tracks were still on screen. I thought they'd come for their files.",
+    "question.erased-debut:valentina:g1": "What happened by the control room?",
+    "answer.erased-debut:valentina:g1": "I was cleaning by the door. Someone came up, leaned towards the lamp and went inside. There was a red band with a white design on their wrist.",
+    "note.erased-debut:valentina:g1": "Red wristband with a white design.",
+    "question.erased-debut:valentina:g2": "What did you hear?",
+    "answer.erased-debut:valentina:g2": "Someone quietly humming two or three notes. Then keys tapping behind the door. I didn't hear any loud arguments.",
+    "note.erased-debut:valentina:g2": "Humming. Typing doesn't prove deletion.",
+    "question.erased-debut:valentina:g3": "Did you see anyone else nearby?",
+    "answer.erased-debut:valentina:g3": "People were standing in the lobby with coffee. Someone was drying an umbrella. I asked them not to put cups on the mixing desk. Expensive desk, cheap coffee, very expensive combination.",
+    "note.erased-debut:valentina:g3": "Coffee and a wet umbrella in the lobby.",
+    "question.erased-debut:valentina:g4": "What was on the wristband?",
+    "answer.erased-debut:valentina:g4": "A white musical note. Red fabric tied in a knot. I thought it was a performer's pass, what with the musical note and all.",
+    "note.erased-debut:valentina:g4": "Red wristband with a note, possibly a pass.",
+    "question.erased-debut:valentina:g5": "Could you make out the sleeve?",
+    "answer.erased-debut:valentina:g5": "Two short ochre stripes near the left wrist. They're just the same in the picture by the door. The light fell straight on the arm.",
+    "note.erased-debut:valentina:g5": "Grey jacket with two ochre stripes on the left.",
+    "question.erased-debut:valentina:g6": "The catalogue lists the band as a souvenir, not a pass. Are you sure about your explanation?",
+    "answer.erased-debut:valentina:g6": "Oh, no. I recognised the note and guessed what it meant. So guests could buy it too. We can't give studio keys to everyone with a note!",
+    "note.erased-debut:valentina:g6": "The wristband with a note is a souvenir, not a pass.",
+    "question.erased-debut:valentina:g7": "Who could enter the control room?",
+    "answer.erased-debut:valentina:g7": "The door from the lobby was open while I cleaned. I finished and went to the utility room. I didn't give anyone permission to use the computer.",
+    "note.erased-debut:valentina:g7": "Door open for cleaning. Access not authorised by Galina.",
+    "question.erased-debut:valentina:g8": "Do you remember any smells?",
+    "answer.erased-debut:valentina:g8": "Something citrusy. But I'd just wiped the handle with lemon-scented cleaner. Hardly a reason to hunt down an orange lover.",
+    "note.erased-debut:valentina:g8": "Citrus scent, probably cleaning fluid.",
+    "question.erased-debut:valentina:g9": "Did you hear shoes squeaking?",
+    "answer.erased-debut:valentina:g9": "One short squeak as the person passed. Could have been a sole or the door. Even our cupboard speaks up sometimes.",
+    "note.erased-debut:valentina:g9": "Squeak in the passage. Source unknown.",
+    "question.erased-debut:valentina:g10": "Could someone have come through after you?",
+    "answer.erased-debut:valentina:g10": "The footage shows one visitor passing through in that interval. I didn't come back after cleaning. Stanislav came later.",
+    "note.erased-debut:valentina:g10": "An eyewitness account can't replace continuous footage.",
+    "witness.valentina.name": "Galina",
+    "witness.valentina.surname": "Belova",
+    "witness.valentina.role": "Night attendant",
+    "witness.valentina.interviewTitle": "Interview with Galina",
+    "witness.valentina.introduction": "I was wiping the door handle when someone asked me to turn on the desk lamp. I saw the arm clearly, but the hood hid the face. I used to teach music. Now I try to keep even the doors from squeaking in time.",
+    "question.erased-debut:elena:e1": "What did you notice at the cloakroom?",
+    "answer.erased-debut:elena:e1": "Someone came out of the control room carrying a bag. As they took out their keys, they clinked against the stand. Something triangular and copper-coloured was dangling from them.",
+    "note.erased-debut:elena:e1": "Triangular copper-coloured object on the keys.",
+    "question.erased-debut:elena:e2": "Why were you there?",
+    "answer.erased-debut:elena:e2": "Waiting for a taxi and looking for a glove. Then I heard the project was empty. I didn't even get to say goodbye to the album.",
+    "note.erased-debut:elena:e2": "Elena was at the cloakroom.",
+    "question.erased-debut:elena:e3": "Did you get a good look at the person?",
+    "answer.erased-debut:elena:e3": "No. Hood up, head turned away, and the stand blocked part of the face too. I had a much better view of the hands and bag.",
+    "note.erased-debut:elena:e3": "Appearance insufficient to identify visitor.",
+    "question.erased-debut:elena:e4": "What did the key fob look like?",
+    "answer.erased-debut:elena:e4": "A flat triangle, warm copper colour, with a black bit by the edge. Probably copper – it looked like an old coin.",
+    "note.erased-debut:elena:e4": "Copper-coloured triangular fob with black insert. Material only a guess.",
+    "question.erased-debut:elena:e5": "What did the bag look like?",
+    "answer.erased-debut:elena:e5": "Dark green fabric. A white rectangular patch on the side. You can see it better on the cloakroom camera than I could at the time.",
+    "note.erased-debut:elena:e5": "Green fabric bag with a white rectangular patch.",
+    "question.erased-debut:elena:e6": "The fob has a plastic edge. Could you have mistaken the coating for copper?",
+    "answer.erased-debut:elena:e6": "Yes. I remembered the colour and guessed the material. That's the triangle with the black insert that swung from the keys. You can see it fall by the stand in the footage.",
+    "note.erased-debut:elena:e6": "Copper-coloured fob with black insert. Alloy unknown.",
+    "question.erased-debut:elena:e7": "Anything else on the hand?",
+    "answer.erased-debut:elena:e7": "A ring, maybe a signet ring, flashed on the right hand. I couldn't see which finger. It could have been decorative or a wedding ring.",
+    "note.erased-debut:elena:e7": "Ring or signet ring. Finger and marital status unknown.",
+    "question.erased-debut:elena:e8": "Did you notice a phone?",
+    "answer.erased-debut:elena:e8": "For a moment I saw a case in a pocket with what looked like a cat. Now I'm not sure. It might just have been a white design.",
+    "note.erased-debut:elena:e8": "Possible cat sticker on the phone case.",
+    "question.erased-debut:elena:e9": "Was there anything else on the bag?",
+    "answer.erased-debut:elena:e9": "There seemed to be tiny sparkles on the fabric. Glitter was everywhere after the concert. Even on my coat, and I hadn't ordered any.",
+    "note.erased-debut:elena:e9": "Possible glitter on bag. Origin unknown.",
+    "question.erased-debut:elena:e10": "Was anyone unhappy about the album?",
+    "answer.erased-debut:elena:e10": "We argued about the artwork, deadlines and credits. Marina, Irina and Brad discussed their contributions, and Viktor complained about late payment. Disagreements don't mean any of them erased the recording.",
+    "note.erased-debut:elena:e10": "Several participants argued about the work. Motive alone proves nothing.",
+    "witness.elena.name": "Elena",
+    "witness.elena.surname": "Krylova",
+    "witness.elena.role": "Lead singer of Sever",
+    "witness.elena.interviewTitle": "Interview with Elena",
+    "witness.elena.introduction": "I was waiting for a taxi at the cloakroom. Someone came out of the control room and their keys clinked against the stand. Minutes later Stas told me the project was empty. I really hope it's just a bad prank.",
+    "question.erased-debut:stanislav:s1": "When did you notice the recording was gone?",
+    "answer.erased-debut:stanislav:s1": "At 02:25. I returned to the control room, saw an empty project and stopped work. At first I thought someone had opened the wrong session, but the name matched.",
+    "note.erased-debut:stanislav:s1": "Loss discovered at 02:25.",
+    "question.erased-debut:stanislav:s2": "Who was involved in the recording?",
+    "answer.erased-debut:stanislav:s2": "Musicians, assistants, designers and workshop guests. Several contributions were under discussion for the final credits. Nobody had permission to change the project after the session.",
+    "note.erased-debut:stanislav:s2": "Attending the event didn't authorise changes to the recording.",
+    "question.erased-debut:stanislav:s3": "What do you know about the computer?",
+    "answer.erased-debut:stanislav:s3": "I saved the current project before leaving. The report shows a change in its contents. We hadn't made an archive copy of the album yet. An empty timeline alone explains nothing.",
+    "note.erased-debut:stanislav:s3": "Need the digital report, not a guess based on the screen.",
+    "question.erased-debut:stanislav:s4": "The report shows deletion at 02:17. Can we trust that time?",
+    "answer.erased-debut:stanislav:s4": "Yes. The times in the report have already been checked against the building clock. At 02:13 the project had 18 tracks. At 02:17 they were deleted. At 02:25 there were none left. The report doesn't name anyone.",
+    "note.erased-debut:stanislav:s4": "Deletion confirmed at 02:17. No display error.",
+    "question.erased-debut:stanislav:s5": "Does the drive prove it was used to delete the recording?",
+    "answer.erased-debut:stanislav:s5": "No. The visitor might have needed it for their own material. The report can't establish its role. Let's not turn every flash drive into a villain.",
+    "note.erased-debut:stanislav:s5": "No established link between drive and deletion.",
+    "question.erased-debut:stanislav:s6": "Could someone else have left the print in the corridor?",
+    "answer.erased-debut:stanislav:s6": "The floor was mopped at 02:10. The camera shows just one visitor crossing that spot at 02:14. I came back from the other side, over the mat. The print was photographed before anyone else passed. The scale lets us estimate the width of the surviving section and the tread lets us compare soles. We can't tell the shoe size.",
+    "note.erased-debut:stanislav:s6": "Fresh print with broad diagonal grooves. Size unknown.",
+    "question.erased-debut:stanislav:s7": "What time interval matters for alibis?",
+    "answer.erased-debut:stanislav:s7": "The synchronised footage shows the visitor entering at 02:14 and leaving at 02:19. The deletion at 02:17 falls within that window. Anyone continuously elsewhere couldn't have been that visitor.",
+    "note.erased-debut:stanislav:s7": "Critical interval 02:14–02:19.",
+    "question.erased-debut:stanislav:s8": "Where were you yourself?",
+    "answer.erased-debut:stanislav:s8": "At reception. Footage from 02:12 to 02:22 shows me sorting invoices without leaving. Artyom was behind the glass, Galina went to the utility room and Elena waited by the cloakroom. Their separate locations were verified too.",
+    "note.erased-debut:stanislav:s8": "All four witnesses accounted for and outside the candidate list.",
+    "question.erased-debut:stanislav:s9": "Can the album be recovered?",
+    "answer.erased-debut:stanislav:s9": "There's no finished copy. Specialists still have to check whether recovery is possible. The musicians have drafts and some rehearsal recordings, but that's a different album.",
+    "note.erased-debut:stanislav:s9": "Only final recording lost. Recovery uncertain.",
+    "question.erased-debut:stanislav:s10": "What does the triangle prove?",
+    "answer.erased-debut:stanislav:s10": "It links the departing visitor to a souvenir key fob. Lots of people have one just like it. Only a comparison with the files and the timeline will give us a sensible theory.",
+    "note.erased-debut:stanislav:s10": "Mass-produced souvenir. No single item identifies its owner.",
+    "witness.stanislav.name": "Stanislav",
+    "witness.stanislav.surname": "Ryabov",
+    "witness.stanislav.role": "Studio sound engineer",
+    "witness.stanislav.interviewTitle": "Interview with Stanislav",
+    "witness.stanislav.introduction": "I finished the session and went to sort out invoices at reception. When I returned, there was silence on the screen instead of our album. Usually silence on a recording is free. Today it cost us dearly.",
+    "person.dmitry.details.0": "Height 178 cm",
+    "person.dmitry.details.1": "Shoe size 42–43",
+    "person.dmitry.details.2": "Strong build",
+    "person.dmitry.details.3": "Short beard and moustache, no visible tattoos. Right-handed",
+    "person.dmitry.details.4": "Adjusted the equipment trolley and stayed for the open late-night programme.\n\nSeen at the equipment stand at 02:12 and again at 02:21. No confirmation in between.",
+    "person.dmitry.name": "Dmitry Kuznetsov",
+    "person.dmitry.surname": "Kuznetsov",
+    "person.dmitry.occupation": "Mechanic. He can recognise many engine faults by ear and always runs diagnostics before a repair.",
+    "person.dmitry.biography": "Lives with his fiancée. Restores bicycles, enjoys Chinese history and watches hockey. Has more patience with machines than with instructions.",
+    "person.dmitry.inventory": "Silver USB drive with a detachable blue cap.\nPlain blue cord instead of a wristband.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nCoffee, ring, black headphones.",
+    "person.andrey.details.0": "Height 181 cm",
+    "person.andrey.details.1": "Shoe size 43–44",
+    "person.andrey.details.2": "Fit build",
+    "person.andrey.details.3": "Clean-shaven, no visible tattoos. Left-handed",
+    "person.andrey.details.4": "Delivered decorating materials and waited for a receipt.\n\nDelivery signed for at 02:09. Went outside at 02:23. Whereabouts in between unknown.",
+    "person.andrey.name": "Andrey Volkov",
+    "person.andrey.surname": "Volkov",
+    "person.andrey.occupation": "Courier. He delivers parcels and calls ahead to agree on a convenient time.",
+    "person.andrey.biography": "Single. Hikes at weekends and supports Mayak Hockey Club. Replaces his backpack about once every three promises.",
+    "person.andrey.inventory": "Black USB drive without a detachable cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nHiking trainers with diagonal grooves.\n\nUmbrella, squeaky shoes.",
+    "person.viktor.details.0": "Height 182 cm",
+    "person.viktor.details.1": "Shoe size 43–44",
+    "person.viktor.details.2": "Average build",
+    "person.viktor.details.3": "Short fair beard and moustache, no visible tattoos. Right-handed",
+    "person.viktor.details.4": "Invited to discuss the acoustic layout and attended the music evening.\n\nPicked up a folder at registration at 02:11 and called a taxi at 02:22. Whereabouts in between unknown.",
+    "person.viktor.name": "Viktor Orlov",
+    "person.viktor.surname": "Orlov",
+    "person.viktor.occupation": "Architect. He designs buildings and checks how people will move between rooms before finalising a layout.",
+    "person.viktor.biography": "Divorced. Draws cityscapes and reads about Chinese history. Sketches interiors even when invited to listen to music.",
+    "person.viktor.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nRound wooden fob.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nCitrus scent, umbrella.",
+    "person.sergey.details.0": "Height 176 cm",
+    "person.sergey.details.1": "Shoe size 41–42",
+    "person.sergey.details.2": "Average build",
+    "person.sergey.details.3": "Short brown beard and moustache, no visible tattoos. Right-handed",
+    "person.sergey.details.4": "Exhibited restored furniture and took part in the evening workshop.\n\nLobby camera recorded him at 02:10 and 02:20. Off camera during the critical interval.",
+    "person.sergey.name": "Sergey Morozov",
+    "person.sergey.surname": "Morozov",
+    "person.sergey.occupation": "Restorer. He examines materials and records damage before restoration to preserve as much of the original work as possible.",
+    "person.sergey.biography": "Married. Restores furniture, plays board games and likes history. Says an old chair can be more temperamental than a client.",
+    "person.sergey.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nGrey jacket with plain sleeves.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nRing, glitter, coffee.",
+    "person.fatima.details.0": "Height 174 cm",
+    "person.fatima.details.1": "Shoe size 38–39",
+    "person.fatima.details.2": "Average build",
+    "person.fatima.details.3": "Wears reading glasses, no visible tattoos. Right-handed",
+    "person.fatima.details.4": "Played piano during the amateur concert.\n\nLeft the lounge at 02:08 and was at registration at 02:23. No continuous footage.",
+    "person.fatima.name": "Fatima Alieva",
+    "person.fatima.surname": "Alieva",
+    "person.fatima.occupation": "Doctor. She sees patients and explains their test results in plain language.",
+    "person.fatima.biography": "Married. Plays piano and likes quiet walks and short to-do lists. Always arrives early for rehearsals.",
+    "person.fatima.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nBurgundy bag without a patch.\nTrainers with diagonal grooves.\n\nRing, citrus scent, humming.",
+    "person.anna.details.0": "Height 162 cm",
+    "person.anna.details.1": "Shoe size 37–38",
+    "person.anna.details.2": "Slim build",
+    "person.anna.details.3": "Small earrings, no visible tattoos. Left-handed",
+    "person.anna.details.4": "Helped translate booklet copy and stayed for the participants' meeting.\n\nSent a translation at 02:10. The email doesn't establish her whereabouts over the next few minutes.",
+    "person.anna.name": "Anna Lebedeva",
+    "person.anna.surname": "Lebedeva",
+    "person.anna.occupation": "Translator. She translates texts and checks tricky phrases against the original, taking particular care with dialogue.",
+    "person.anna.biography": "Married. Translates children's books and likes Chinese history. Collects curious typos but keeps quiet about other people's mistakes.",
+    "person.anna.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nUmbrella, ring, cat sticker.",
+    "person.denis.details.0": "Height 172 cm",
+    "person.denis.details.1": "Shoe size 41–42",
+    "person.denis.details.2": "Stocky build",
+    "person.denis.details.3": "Short stubble, no visible tattoos. Right-handed",
+    "person.denis.details.4": "Ran the late-night buffet and attended the group music workshop.\n\nFinished serving orders at 02:11. Next seen at 02:24. Nobody can place him between 02:14 and 02:19.",
+    "person.denis.name": "Denis Danilov",
+    "person.denis.surname": "Danilov",
+    "person.denis.occupation": "Cook. He cooks to order and times each dish so everyone at a table gets their main course together.",
+    "person.denis.biography": "Married. Bakes bread for friends and keeps recipes in a separate folder. Believes a fresh bun is the best accompaniment to a song.",
+    "person.denis.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nWide canvas shoes with flat soles and transverse stripes.\n\nCoffee, ring, humming.",
+    "person.irina.details.0": "Height 176 cm",
+    "person.irina.details.1": "Shoe size 39–40",
+    "person.irina.details.2": "Average build",
+    "person.irina.details.3": "Small musical note tattoo on right forearm. Right-handed",
+    "person.irina.details.4": "Kept the event accounts and played in the ensemble.\n\nConfirmed alibi. Continuous footage from 02:13 to 02:21 shows her counting the takings in a separate hall with just one exit. She never left the table.",
+    "person.irina.name": "Irina Petrova",
+    "person.irina.surname": "Petrova",
+    "person.irina.occupation": "Accountant. She reconciles payments with invoices and prepares reports, spotting even small discrepancies.",
+    "person.irina.biography": "Divorced. Plays in an amateur orchestra and likes Chinese history. Loves precise schedules and hates the phrase “give or take”.",
+    "person.irina.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nRing, coffee, humming.",
+    "person.marina.details.0": "Height 173 cm",
+    "person.marina.details.1": "Shoe size 38–39",
+    "person.marina.details.2": "Slim build",
+    "person.marina.details.3": "Long purple hair, no visible tattoos. Right-handed",
+    "person.marina.details.4": "Decorated the stage and helped with an early demo for the band.\n\nSeen at the decoration table at 02:11 and in the main lobby at 02:22. Says she was resting. No continuous confirmation.",
+    "person.marina.name": "Marina Vlasova",
+    "person.marina.surname": "Vlasova",
+    "person.marina.occupation": "Florist. She arranges bouquets and selects plants for venues. She knows which flowers last longest out of water.",
+    "person.marina.biography": "Lives with her partner. Grows orchids, likes Chinese history and supports Mayak. Composes tunes and records sketches in her spare time.",
+    "person.marina.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert (visible in registration photo, not presented after the incident).\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nCitrus scent, coffee, ring, cat sticker.",
+    "person.mikhail.details.0": "Height 177 cm",
+    "person.mikhail.details.1": "Shoe size 42–43",
+    "person.mikhail.details.2": "Average build",
+    "person.mikhail.details.3": "Rectangular glasses, no visible tattoos. Right-handed",
+    "person.mikhail.details.4": "Demonstrated acoustic measuring equipment.\n\nAt the stand at 02:12, collected his coat at 02:20. Unaccounted for in between.",
+    "person.mikhail.name": "Mikhail Smirnov",
+    "person.mikhail.surname": "Smirnov",
+    "person.mikhail.occupation": "Engineer. He checks calculations and drawings and revises designs after testing.",
+    "person.mikhail.biography": "Married. Cares for houseplants and enjoys puzzles. At home the words “one more pot” are considered a threat to the remaining space.",
+    "person.mikhail.inventory": "Silver USB drive with a detachable blue cap.\nGrey fabric band.\nRectangular metal fob.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nCoffee, umbrella, black headphones.",
+    "person.alex.details.0": "Height 175 cm",
+    "person.alex.details.1": "Shoe size 41–42",
+    "person.alex.details.2": "Lean build",
+    "person.alex.details.3": "Thin round glasses, no visible tattoos. Right-handed",
+    "person.alex.details.4": "Helped with scheduling and the screen in the main hall.\n\nAt the projector at 02:10 and back on camera at 02:20. No record in between.",
+    "person.alex.name": "Alex Miller",
+    "person.alex.surname": "Miller",
+    "person.alex.occupation": "Programmer. He writes software and investigates bug reports, first trying to reproduce each issue himself.",
+    "person.alex.biography": "Single. Studies astronomy and watches hockey. Prefers dry humour and black coffee, ideally without a mid-task update.",
+    "person.alex.inventory": "Black drive with retractable connector.\nRed fabric wristband with a white note.\nRound rubber fob.\nGrey jacket with two ochre stripes on the left sleeve.\nBlack backpack.\nTrainers with diagonal grooves.\n\nCoffee, black headphones, cat sticker.",
+    "person.pavel.details.0": "Height 180 cm",
+    "person.pavel.details.1": "Shoe size 43–44",
+    "person.pavel.details.2": "Average build",
+    "person.pavel.details.3": "Grey temples and a thin moustache, no visible tattoos. Right-handed",
+    "person.pavel.details.4": "Brought a school ensemble to the afternoon rehearsal and stayed for the adults' evening concert.\n\nConfirmed alibi. Continuously taking part in a recorded discussion in the interview room with a single entrance from 02:13 to 02:20.",
+    "person.pavel.name": "Pavel Frolov",
+    "person.pavel.surname": "Frolov",
+    "person.pavel.occupation": "Teacher. He prepares lessons and sets his pupils problems that can be solved in several ways.",
+    "person.pavel.biography": "Married. Runs a school chess club and likes Chinese history. Thinks a timetable can settle any argument, if you can find it first.",
+    "person.pavel.inventory": "White drive without a cap.\nYellow paper band.\nRound wooden fob.\nNavy coat.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nRing, humming, umbrella.",
+    "person.zoya.details.0": "Height 157 cm",
+    "person.zoya.details.1": "Shoe size 36–37",
+    "person.zoya.details.2": "Short, average build",
+    "person.zoya.details.3": "Short grey hair, no visible tattoos. Right-handed",
+    "person.zoya.details.4": "Organised a literature and music stand and a poetry recording.\n\nReturned books at 02:11, seen by the exit at 02:24. Unaccounted for in between.",
+    "person.zoya.name": "Zoya Zimina",
+    "person.zoya.surname": "Zimina",
+    "person.zoya.occupation": "Librarian. She maintains the catalogue and helps readers find a book even when all they remember is the plot.",
+    "person.zoya.biography": "Widowed. Hosts literary gatherings and drinks coffee with cinnamon. Considers library silence more useful than most musical rests.",
+    "person.zoya.inventory": "Silver USB drive with a detachable blue cap.\nPlain grey band.\nWooden book-shaped fob.\nPlum coat.\nGreen bag with white rectangular patch.\nSoft shoes with smooth soles.\n\nCoffee, ring, umbrella.",
+    "person.lina.details.0": "Height 171 cm",
+    "person.lina.details.1": "Shoe size 38–39",
+    "person.lina.details.2": "Lean build",
+    "person.lina.details.3": "Small hoop earring, no visible tattoos. Left-handed",
+    "person.lina.details.4": "Sewed souvenir cases and helped sell merchandise.\n\nClosed the sales stand at 02:12 and collected a bag at 02:22. Unseen in between.",
+    "person.lina.name": "Lina Mironova",
+    "person.lina.surname": "Mironova",
+    "person.lina.occupation": "Designer. She discusses each project with the client and prepares several design options.",
+    "person.lina.biography": "Single. Sews doll clothes and likes Chinese history. Can fix other people's costumes in five minutes and her own in a week.",
+    "person.lina.inventory": "Pink one-piece USB drive.\nRed fabric wristband with a white note.\nScissors-shaped fob.\nGrey jacket with two ochre stripes on the left sleeve.\nGreen bag with white rectangular patch.\nTrainers with diagonal grooves.\n\nGlitter, ring, cat sticker.",
+    "person.nikita.details.0": "Height 160 cm",
+    "person.nikita.details.1": "Shoe size 39–40",
+    "person.nikita.details.2": "Lean build",
+    "person.nikita.details.3": "Clean-shaven, no visible tattoos. Right-handed",
+    "person.nikita.details.4": "Photographed the event under adult supervision and stayed until the programme ended.\n\nTaking pictures in the main hall at 02:12 and uploading them at the desk at 02:20. No confirmation in between.",
+    "person.nikita.name": "Nikita Belov",
+    "person.nikita.surname": "Belov",
+    "person.nikita.occupation": "Photographer. He photographs people and local events, then selects the best shots and adjusts the colours.",
+    "person.nikita.biography": "School student and budding photographer. Photographs birds and concerts and loves hockey. Can wait an hour for a shot, but not for a sandwich.",
+    "person.nikita.inventory": "Black USB drive without a cap.\nBlue band without symbols.\nSquare plastic fob.\nGrey jacket with two ochre stripes on the left sleeve.\nBeige camera backpack.\nCanvas shoes with fine mesh tread.\n\nBlack headphones, cat sticker, umbrella.",
+    "person.oleg.details.0": "Height 195 cm",
+    "person.oleg.details.1": "Shoe size 44–45",
+    "person.oleg.details.2": "Strong build",
+    "person.oleg.details.3": "Short moustache, no visible tattoos. Left-handed",
+    "person.oleg.details.4": "Connected the venue lighting and stayed to help pack up.\n\nReturned a tool at 02:11 and seen near storage at 02:22. No continuous confirmation.",
+    "person.oleg.name": "Oleg Zaytsev",
+    "person.oleg.surname": "Zaytsev",
+    "person.oleg.occupation": "Electrician. He lays cables, installs light fittings and checks wiring.",
+    "person.oleg.biography": "Married. Makes wooden models and likes history and hockey. Repairs other people's things at once and his own when they begin to resemble museum pieces.",
+    "person.oleg.inventory": "Red USB drive without a detachable cap.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nBlue work jacket.\nGreen bag with white rectangular patch.\nWork boots with large straight tread blocks.\n\nSqueaky shoes, ring, coffee.",
+    "person.maya.details.0": "Height 164 cm",
+    "person.maya.details.1": "Shoe size 37–38",
+    "person.maya.details.2": "Slim build",
+    "person.maya.details.3": "Round earrings, no visible tattoos. Right-handed",
+    "person.maya.details.4": "Illustrated the poster and took part in a recorded workshop.\n\nConfirmed alibi. Continuously visible in a video of a drawing demonstration in another room from 02:13 to 02:21.",
+    "person.maya.name": "Maya Novikova",
+    "person.maya.surname": "Novikova",
+    "person.maya.occupation": "Artist. She paints from her own sketches, testing colour combinations on paper before starting a canvas.",
+    "person.maya.biography": "Single. Illustrates fairy tales and reads about Chinese history. Likes drawing people who don't ask her to “make it just a bit prettier”.",
+    "person.maya.inventory": "Silver USB drive with a detachable blue cap.\nPurple ribbon.\nRound cat fob.\nTurquoise cardigan.\nGreen bag with white rectangular patch.\nFlat-soled canvas shoes.\n\nGlitter, cat sticker, citrus scent.",
+    "person.diana.details.0": "Height 168 cm",
+    "person.diana.details.1": "Shoe size 39–40",
+    "person.diana.details.2": "Slim build",
+    "person.diana.details.3": "Deep warm brown skin, short tight black curls, brown eyes, no glasses, no visible tattoos. Left-handed",
+    "person.diana.details.4": "Conducted interviews about local musicians and stayed after the concert.\n\nFinished an interview at 02:12. Next seen at the desk at 02:21. No alibi covering the whole interval.",
+    "person.diana.name": "Diana Larina",
+    "person.diana.surname": "Larina",
+    "person.diana.occupation": "Journalist. She interviews people and checks details against several sources before filing a story.",
+    "person.diana.biography": "Lives alone. Writes a travel column and loves urban legends and hockey. Always has a spare question in her notebook and never a spare page.",
+    "person.diana.inventory": "Red drive with swivel cover.\nGreen wristband.\nTriangular copper-coloured fob with black insert.\nGrey jacket with two ochre stripes on the left sleeve.\nBrown leather bag.\nTrainers with diagonal grooves.\n\nCoffee, umbrella, black headphones.",
+    "person.brad.details.0": "Height 183 cm",
+    "person.brad.details.1": "Shoe size 43–44",
+    "person.brad.details.2": "Large build",
+    "person.brad.details.3": "Fair skin, short strawberry blond hair, grey-blue eyes, freckles, clean-shaven, no visible tattoos. Right-handed",
+    "person.brad.details.4": "Arranged equipment rental and brought records for the music exhibition.\n\nSpoke with the organiser at 02:10 and returned for the records at 02:23. Unaccounted for in between.",
+    "person.brad.name": "Brad Parker",
+    "person.brad.surname": "Parker",
+    "person.brad.occupation": "Manager. He assigns tasks to his team and agrees on deadlines with clients.",
+    "person.brad.biography": "Married. Collects vinyl and watches hockey. Can discuss a budget so long the playlist finishes twice.",
+    "person.brad.inventory": "Black swivel USB drive.\nRed fabric wristband with a white note.\nTriangular copper-coloured fob with black insert.\nDark brown jacket.\nGreen bag with white rectangular patch.\nLeather boots with smooth heels.\n\nRing, coffee, squeaky shoes.",
+    "person.karina.details.0": "Height 169 cm",
+    "person.karina.details.1": "Shoe size 39–40",
+    "person.karina.details.2": "Average build",
+    "person.karina.details.3": "Fair freckled skin, chin-length copper bob, blue eyes, no visible tattoos. Right-handed",
+    "person.karina.details.4": "Delivered desserts and helped with the final tasting.\n\nConfirmed alibi. Continuously visible at a tasting in a separate room from 02:13 to 02:22. Never left the table.",
+    "person.karina.name": "Karina Mirskaya",
+    "person.karina.surname": "Mirskaya",
+    "person.karina.occupation": "Pastry chef. She makes desserts to order and sketches designs for cake decorations.",
+    "person.karina.biography": "Lives with her partner. Makes desserts for city fairs and likes Chinese history. Always packs extra cookies because half disappear as “samples”.",
+    "person.karina.inventory": "Silver USB drive with a detachable blue cap.\nRed fabric wristband with a white note.\nRound cookie fob.\nGrey jacket with two ochre stripes on the left sleeve.\nCream order box instead of a green bag.\nTrainers with diagonal grooves.\n\nCitrus scent, ring, humming.",
+    "evidence.studio-incident-report.title": "Digital report",
+    "evidence.studio-incident-report.description": "Project status for Sever’s debut album and a screenshot of the empty timeline. Times were checked against the building clock.",
+    "evidence.studio-incident-report.miss": "No further details are visible.",
+    "evidence.studio-incident-report.ruler": "You can measure the paper, but the time of deletion is already in the report.",
+    "evidence.studio-incident-report.microscope": "The printout holds no project data. A microscope would show paper fibres, not the visitor’s actions.",
+    "evidence.studio-incident-report.internet": "The editor’s name cannot identify the visitor. We need evidence from this incident.",
+    "evidence.studio-incident-report.u1a.title": "Tracks deleted",
+    "evidence.studio-incident-report.u1a.description": "There were 18 tracks at 02:13. The report confirms deletion from the active project, not hiding or muting. At 02:25 no tracks remained.",
+    "evidence.studio-incident-report.u1b.title": "Time verified",
+    "evidence.studio-incident-report.u1b.description": "02:17. Time verified against the building clock.",
+    "evidence.studio-camera-sheet.title": "Camera footage",
+    "evidence.studio-camera-sheet.description": "Frames from the control room, desk and cloakroom cameras. The visitor’s face is obscured throughout the continuous recording.",
+    "evidence.studio-camera-sheet.miss": "No further details are visible.",
+    "evidence.studio-camera-sheet.ruler": "Perspective prevents measurement. Find a calibrated mark in the frame.",
+    "evidence.studio-camera-sheet.microscope": "These are images, not fabric or metal samples. The pixels contain no further information.",
+    "evidence.studio-camera-sheet.internet": "You need a clear view of the design.",
+    "evidence.studio-camera-sheet.u2a.title": "Silver USB drive",
+    "evidence.studio-camera-sheet.u2a.description": "Silver casing with the bright blue cap lying separately.",
+    "evidence.studio-camera-sheet.u2b.title": "Souvenir wristband",
+    "evidence.studio-camera-sheet.u2b.description": "The festival catalogue lists the red band with a white note as a souvenir anyone could buy. The official pass was a white card with text.",
+    "evidence.studio-camera-sheet.u2b.previewTitle": "White note",
+    "evidence.studio-camera-sheet.u2b.preview": "A white note on a red band. Check the design in the festival catalogue.",
+    "evidence.studio-camera-sheet.u2c.title": "Sleeve stripes",
+    "evidence.studio-camera-sheet.u2c.description": "Two short ochre stripes on the left sleeve of a grey jacket.",
+    "evidence.studio-camera-sheet.u2d.title": "Green tote",
+    "evidence.studio-camera-sheet.u2d.description": "Dark green fabric with a plain white rectangular patch.",
+    "evidence.studio-camera-sheet.u2e.title": "Height 166–184 cm",
+    "evidence.studio-camera-sheet.u2e.description": "Allowing for footwear and perspective, the marks indicate a height of roughly 166–184 cm.",
+    "evidence.studio-camera-sheet.u2e.previewTitle": "Height scale",
+    "evidence.studio-camera-sheet.u2e.preview": "The doorway has a calibrated scale.",
+    "evidence.studio-camera-sheet.u2f.title": "Continuous recording",
+    "evidence.studio-camera-sheet.u2f.description": "02:14–02:19. Continuous footage shows one visitor crossing the spot where the print was found and dropping the fob at the stand on the way out.",
+    "evidence.studio-keyring.title": "Cloakroom key fob",
+    "evidence.studio-keyring.description": "A flat triangular key fob was found under a metal stand. A specialist provided an overview and a macro photo of the damaged edge.",
+    "evidence.studio-keyring.miss": "No further details are visible.",
+    "evidence.studio-keyring.ruler": "About 35 mm wide. A common souvenir size that cannot identify its owner.",
+    "evidence.studio-keyring.microscope": "Find the damaged edge to examine the material.",
+    "evidence.studio-keyring.internet": "Similar triangular fobs were sold at the music festival. Mass-produced, with no records of individual buyers.",
+    "evidence.studio-keyring.u3a.title": "Triangular fob",
+    "evidence.studio-keyring.u3a.description": "Copper-coloured triangle, black insert and open ring. The shape matches the object in the footage.",
+    "evidence.studio-keyring.u3b.title": "Layer beneath the coating",
+    "evidence.studio-keyring.u3b.description": "A dark polymer layer shows beneath the coating. The fob does not appear to be solid copper. The exact metal composition is unknown.",
+    "evidence.studio-keyring.u3b.previewTitle": "Chipped edge",
+    "evidence.studio-keyring.u3b.preview": "The coating is chipped at the corner. A macro photo is available for analysis.",
+    "evidence.studio-footprint.title": "Control room footprint",
+    "evidence.studio-footprint.description": "A fresh shoe print was left on a newly mopped patch of floor. The area was closed before anyone else passed.",
+    "evidence.studio-footprint.miss": "No further details are visible.",
+    "evidence.studio-footprint.ruler": "Find a scale in the same plane as the print.",
+    "evidence.studio-footprint.microscope": "We have a photograph, not a dirt sample. Magnification cannot establish its chemical composition.",
+    "evidence.studio-footprint.internet": "Several models use this pattern. It cannot identify a brand or an owner.",
+    "evidence.studio-footprint.u4a.title": "Diagonal grooves",
+    "evidence.studio-footprint.u4a.description": "Broad diagonal grooves. A common tread on everyday trainers.",
+    "evidence.studio-footprint.u4b.title": "Partial print",
+    "evidence.studio-footprint.u4b.description": "About 19 cm of the print remain. The heel left no impression, so the full sole length and shoe size are unknown.",
+    "evidence.studio-footprint.u4b.previewTitle": "Scale on the tile",
+    "evidence.studio-footprint.u4b.preview": "A scale lies alongside the print."
+  },
+  "assets": {
+    "silent-studio": "8f33418c6eb1de2761784ccf945b2fa97eb96061114e207c6a2d46b07c2ae9c7",
+    "erased-debut-artem": "91db5d685153db04f4cf3c1176274a9ed438fa4a75b2528c7a8971937ade6fa9",
+    "erased-debut-valentina": "46c3c683fda160622bd5cabede66b11d26c73bbe9b6f772e32f5a18c83f32929",
+    "erased-debut-elena": "aa3d4a71eb014e2d105b003b5fec6b7c67b50cb87ce60b5239919759c76bd1a7",
+    "erased-debut-stanislav": "b3825c27e0b71ba372588b3e4960c451f6bf36c9267ae2c3dd7467d6413fc073",
+    "erased-debut-dmitry": "75ff12caa8bf13d87c8095602b759cac52ec0024c8fe78b157c8f78bc396cb5d",
+    "erased-debut-andrey": "44b6329d9ac872d588ed9d785d1945413058e63693c0384ec63409c3b3dc260e",
+    "erased-debut-viktor": "1c97d952e91024c96152f39c6cf0b11cac0b1cb2a42239fe492d7277c10e1a39",
+    "erased-debut-sergey": "10c7d97f8d2cbb6c00bb628ec2f3ae45d9351bfcf4c6b9164d7496ce0b122962",
+    "erased-debut-fatima": "307273e7a622c67e974d4a03f6fe369372e2517b936257c885f8b653c5702273",
+    "erased-debut-anna": "4d5e042f559452a9fc89b75c9ca44b4423ec4ccb5c1252f3c836e3ca18a66510",
+    "erased-debut-denis": "286a7932c2fe72aa79dc5c8cfd469588cd6302afe29fdf93f65b670bed639362",
+    "erased-debut-irina": "fe5566b9f52a24aae0b19ee5faf4ee52e36193bd22f1fb895c609570fef0780c",
+    "erased-debut-marina": "eb7586f7b490a583474c5215cea405ca9dca507366dda9fc1ef9f160d5d64135",
+    "erased-debut-mikhail": "c3e57a1e288a9113beb97e1857c43b5bd5891c9c65e9b84e883106fbdca12955",
+    "erased-debut-alex": "ca73e4557a64e336cd96f1a0a17bedeb02438c77093d042f02ac88962e61840f",
+    "erased-debut-pavel": "077edfd966fbce83e849bbc837e8a8a3b3e6febc3955d644f3f3ebeaa40d387e",
+    "erased-debut-zoya": "663e90f2485b161c26fa558ac0045b61c7a7981bc3c6e8221d7bc5535c7a21ac",
+    "erased-debut-lina": "185b59520b8e293249e0cf57816420799ac4d6df77e7e82069cafd74b7667c54",
+    "erased-debut-nikita": "b7fc42fba615f30ef751bc404170538769d07083e15ed180338ec1c6526d29c4",
+    "erased-debut-oleg": "46c596e5536e8f6ec997ed2cdf22976387a7ffb83c71ed6aec5d8cb96589fff7",
+    "erased-debut-maya": "450f292770c8c4110e4ee342db526fa208cf141d3acdcff2158bea4228e26352",
+    "erased-debut-diana": "e01f7c8ff7eaf74009fc1c81ef18f51a0afb5855e6a10c7900e85e08e937bfa3",
+    "erased-debut-brad": "75bf4561e15a477fefe64d58edb52b7ada0d4543818abe9b4bda57a35663c1fd",
+    "erased-debut-karina": "5e968b31ee035c990ca8d39b27b64836ecc90ee0b42076e336e725855ef19c5b",
+    "studio-incident-report": "c1e90353a9b33f3206d41f31ca7a273f9f7a3c865c638288eef1625a54216cfe",
+    "studio-incident-report-en": "78bc6672ab994d75eb98b6ffc6977813dace1917e5caf9aff644e287aa46ccf5",
+    "studio-camera-sheet": "d7614b7a7163a73fe418d65dfb799c65ced1ba893783efde54deb969dbf0da87",
+    "studio-camera-sheet-en": "651edc4103d5d7ef5db0405f044bc798e0eac4a8b245754cab81edaff451d27e",
+    "studio-keyring": "6d76e2ec23c3208b86b53a0f2f33105cd3a5461e084fb4fe42d46abfc5a7af34",
+    "studio-macro": "730b9ee7124becb2bfe72ea15eda6d1d59ea2ee53d63cd4d4064244fea5980c5",
+    "studio-footprint": "df2c1dd155432a2c75574de4592b6328c57ae990e50d3149c0bb5e5487d81543"
+  }
+}
